@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -47,6 +48,7 @@
             align-items: center;
             gap: 10px;
             border-bottom: 1px solid #44403c;
+            overflow: hidden;
         }
 
         .ticker-badge {
@@ -57,6 +59,24 @@
             border-radius: 4px;
             font-size: 0.7rem;
             white-space: nowrap;
+            z-index: 2;
+        }
+
+        .ticker-track {
+            overflow: hidden;
+            white-space: nowrap;
+            flex: 1;
+        }
+
+        .ticker-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: tickerScroll 28s linear infinite;
+        }
+
+        @keyframes tickerScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
         }
 
         /* STICKY MEGA HEADER */
@@ -79,7 +99,7 @@
             margin-bottom: 12px;
         }
 
-        .logo-area { display: flex; align-items: center; gap: 10px; }
+        .logo-area { display: flex; align-items: center; gap: 10px; cursor: pointer; }
 
         .logo-icon {
             width: 40px;
@@ -220,6 +240,10 @@
             font-weight: 600;
             font-size: 0.88rem;
             text-decoration: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
         }
 
         .hero-side {
@@ -276,7 +300,7 @@
         .editorial-quiz-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; }
         @media (max-width: 900px) { .editorial-quiz-grid { grid-template-columns: 1fr; } }
 
-        .drishti-panel {
+        .editorial-panel {
             background: white; border-radius: 16px; padding: 20px;
             box-shadow: var(--shadow-sm); border-top: 4px solid #be123c;
         }
@@ -311,7 +335,7 @@
         .quiz-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 0.82rem; }
         .next-q-btn { background: var(--grad-gold); color: #1c1917; border: none; padding: 7px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; }
 
-        /* GK SHARMA FREE STUDY CAPSULES & REVISION NOTES STORE */
+        /* FREE STUDY CAPSULES & REVISION NOTES STORE */
         .store-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
         .product-card {
             background: white; border-radius: 14px; overflow: hidden; border: 1px solid #e7e5e4;
@@ -337,11 +361,11 @@
             color: white; padding: 9px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; border: none; cursor: pointer;
         }
 
-        /* GK SHARMA CONCEPT VIDEO CLASSES */
+        /* CONCEPT VIDEO CLASSES */
         .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
         .video-card {
             background: white; border-radius: 14px; overflow: hidden;
-            box-shadow: var(--shadow-sm); border: 1px solid #e7e5e4;
+            box-shadow: var(--shadow-sm); border: 1px solid #e7e5e4; cursor: pointer;
         }
         .video-banner {
             height: 145px; background: var(--grad-dark); display: flex; flex-direction: column;
@@ -409,7 +433,7 @@
         .tab-btn.active { background: var(--grad-main); color: white; }
 
         /* 50 PYQ SETS GRID */
-        .pyq-sets-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+        .pyq-sets-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; }
         .set-tile {
             background: white; border: 1px solid #fed7aa; border-left: 5px solid #ea580c;
             border-radius: 10px; padding: 14px; cursor: pointer; transition: 0.2s; box-shadow: var(--shadow-sm);
@@ -450,9 +474,10 @@
         .info-block li { margin-bottom: 6px; }
 
         footer { background: #1c1917; color: #d6d3d1; padding: 32px 16px; margin-top: 35px; border-top: 4px solid #ea580c; }
-        .footer-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+        .footer-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 24px; }
         .footer-grid h3 { color: #fbbf24; font-size: 1.05rem; margin-bottom: 10px; }
-        .footer-grid p, .footer-grid a { font-size: 0.82rem; color: #a8a29e; text-decoration: none; display: block; margin-bottom: 6px; }
+        .footer-grid p, .footer-grid a { font-size: 0.82rem; color: #a8a29e; text-decoration: none; display: block; margin-bottom: 6px; cursor: pointer; }
+        .footer-grid a:hover { color: #fbbf24; }
 
         .bottom-nav {
             position: fixed; bottom: 0; left: 0; width: 100%; background: #ffffff;
@@ -468,15 +493,17 @@
 
     <div class="news-ticker">
         <span class="ticker-badge">LATEST UPDATE</span>
-        <marquee behavior="scroll" direction="left">
-            🔥 50 PYQ Mock Test Sets + Detailed Subject Notes, Exam Pattern & Syllabus for RRB (NTPC, ALP, Group D, Technician, RPF), SSC (CGL, CHSL, MTS, GD), Banking, State (JSSC, JPSC), Class 1–10 & Current Affairs 2026!
-        </marquee>
+        <div class="ticker-track">
+            <span class="ticker-text">
+                🔥 50 PYQ Mock Test Sets + Detailed Subject Notes, Exam Pattern & Syllabus for RRB (NTPC, ALP, Group D, Technician, RPF), SSC (CGL, CHSL, MTS, GD), Banking, State (JSSC, JPSC), Class 1–10 & Current Affairs 2026!
+            </span>
+        </div>
     </div>
 
     <header>
         <div class="header-inner">
             <div class="nav-top">
-                <div class="logo-area">
+                <div class="logo-area" onclick="closeAllFullScreens()">
                     <div class="logo-icon">GK</div>
                     <div class="logo-text">
                         <h2>GK SHARMA</h2>
@@ -606,7 +633,7 @@
         </div>
 
         <div class="editorial-quiz-grid">
-            <div class="drishti-panel">
+            <div class="editorial-panel">
                 <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 0)">
                     <div>
                         <span class="art-meta">🇮🇳 Topic 1 • National & Cabinet Schemes 2026</span>
@@ -639,6 +666,14 @@
                     </div>
                     <button class="btn-read">Open Full Page</button>
                 </div>
+                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 4)">
+                    <div>
+                        <span class="art-meta">🌍 Topic 7 • Economy, RBI & International Summits 2026</span>
+                        <h4>RBI Monetary Policy, UPI Global Expansion, BRICS & G20 Updates</h4>
+                        <p>Banking, Finance aur International Summits 2026 ke sabhi exam-oriented facts.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
             </div>
 
             <div class="quiz-panel" id="live-quiz">
@@ -657,16 +692,13 @@
             </div>
         </div>
 
-        <!-- ========================================================== -->
-        <!-- RESTORED: GK SHARMA FREE STUDY CAPSULES & REVISION NOTES   -->
-        <!-- ========================================================== -->
+        <!-- GK SHARMA FREE STUDY CAPSULES & REVISION NOTES STORE -->
         <div class="sec-header" id="pdf-store">
             <h2>GK Sharma Free Study Capsules & Revision Notes</h2>
             <span class="sec-link">Instant Reader</span>
         </div>
 
         <div class="store-grid">
-            <!-- Card 1: Railway -->
             <div class="product-card searchable" data-cat="railway">
                 <div>
                     <div class="prod-thumb">
@@ -691,7 +723,6 @@
                 </div>
             </div>
 
-            <!-- Card 2: SSC -->
             <div class="product-card searchable" data-cat="ssc">
                 <div>
                     <div class="prod-thumb alt-1">
@@ -716,7 +747,6 @@
                 </div>
             </div>
 
-            <!-- Card 3: Class 1 to 10 -->
             <div class="product-card searchable" data-cat="school">
                 <div>
                     <div class="prod-thumb alt-2">
@@ -741,7 +771,6 @@
                 </div>
             </div>
 
-            <!-- Card 4: Banking -->
             <div class="product-card searchable" data-cat="banking">
                 <div>
                     <div class="prod-thumb alt-3">
@@ -774,15 +803,13 @@
             <div id="container-b00a5a947f83e6495e69aadf5d4c7f00"></div>
         </div>
 
-        <!-- ========================================================== -->
-        <!-- RESTORED: GK SHARMA CONCEPT VIDEO CLASSES                  -->
-        <!-- ========================================================== -->
+        <!-- GK SHARMA CONCEPT VIDEO CLASSES -->
         <div class="sec-header" id="video-hub">
             <h2>GK Sharma Concept Video Classes</h2>
             <a href="https://www.facebook.com/share/1HowU8pvW7/" target="_blank" class="sec-link">Watch on Page →</a>
         </div>
         <div class="video-grid">
-            <div class="video-card searchable" data-cat="all">
+            <div class="video-card searchable" data-cat="all" onclick="openExamList('current_affairs')">
                 <div class="video-banner">
                     <div class="play-circle"><i class="fa-solid fa-play"></i></div>
                     <strong>Current Affairs Burning Issues 2026</strong>
@@ -792,7 +819,7 @@
                     <span><i class="fa-regular fa-eye"></i> GK Sharma Official • All Competitive Exams</span>
                 </div>
             </div>
-            <div class="video-card searchable" data-cat="railway">
+            <div class="video-card searchable" data-cat="railway" onclick="openExamDetail('railway', 0)">
                 <div class="video-banner" style="background: linear-gradient(135deg, #450a0a, #991b1b);">
                     <div class="play-circle"><i class="fa-solid fa-play"></i></div>
                     <strong>RRB NTPC & SSC History Special</strong>
@@ -802,7 +829,7 @@
                     <span><i class="fa-regular fa-eye"></i> GK Sharma Official • Static GK Series</span>
                 </div>
             </div>
-            <div class="video-card searchable" data-cat="school">
+            <div class="video-card searchable" data-cat="school" onclick="openExamList('school')">
                 <div class="video-banner" style="background: linear-gradient(135deg, #431407, #9a3412);">
                     <div class="play-circle"><i class="fa-solid fa-play"></i></div>
                     <strong>Maths Calculation & Short Tricks</strong>
@@ -815,9 +842,7 @@
         </div>
     </div>
 
-    <!-- ========================================================== -->
-    <!-- FULL-SCREEN PAGE 1: SUB-EXAMS LIST                         -->
-    <!-- ========================================================== -->
+    <!-- FULL-SCREEN PAGE 1: SUB-EXAMS LIST -->
     <div id="examListPage" class="fullscreen-page">
         <div class="fs-topbar">
             <div class="fs-topbar-inner">
@@ -831,9 +856,7 @@
         </div>
     </div>
 
-    <!-- ========================================================== -->
-    <!-- FULL-SCREEN PAGE 2: EXAM DASHBOARD (PATTERN, SYLLABUS, 50 PYQ SETS, NOTES)-->
-    <!-- ========================================================== -->
+    <!-- FULL-SCREEN PAGE 2: EXAM DASHBOARD (PATTERN, SYLLABUS, 50 PYQ SETS, NOTES) -->
     <div id="examDetailPage" class="fullscreen-page">
         <div class="fs-topbar">
             <div class="fs-topbar-inner">
@@ -853,9 +876,7 @@
         </div>
     </div>
 
-    <!-- ========================================================== -->
-    <!-- FULL-SCREEN PAGE 3: LIVE PYQ SET QUIZ PLAYER               -->
-    <!-- ========================================================== -->
+    <!-- FULL-SCREEN PAGE 3: LIVE PYQ SET QUIZ PLAYER -->
     <div id="pyqSetPlayerPage" class="fullscreen-page">
         <div class="fs-topbar">
             <div class="fs-topbar-inner">
@@ -867,6 +888,18 @@
         <div class="fs-container" id="pyqQuestionsContainer"></div>
     </div>
 
+    <!-- FULL-SCREEN PAGE 4: LEGAL & INFO PAGES (ADSENSE READY) -->
+    <div id="legalPage" class="fullscreen-page">
+        <div class="fs-topbar">
+            <div class="fs-topbar-inner">
+                <button class="fs-nav-btn" onclick="closeFullScreen('legalPage')"><i class="fa-solid fa-arrow-left"></i> Home</button>
+                <h3 id="legalPageTitle">Information</h3>
+                <div style="width:65px;"></div>
+            </div>
+        </div>
+        <div class="fs-container" id="legalPageContent"></div>
+    </div>
+
     <footer>
         <div class="footer-grid">
             <div>
@@ -875,15 +908,24 @@
             </div>
             <div>
                 <h3>Exam Categories</h3>
-                <a href="javascript:void(0)" onclick="openExamList('railway')">Railway RRB (NTPC, ALP, Group D)</a>
-                <a href="javascript:void(0)" onclick="openExamList('ssc')">SSC (CGL, CHSL, MTS, GD)</a>
-                <a href="javascript:void(0)" onclick="openExamList('banking')">IBPS & SBI Banking Exams</a>
-                <a href="javascript:void(0)" onclick="openExamList('school')">Class 1 to 10 Study Notes</a>
+                <a onclick="openExamList('railway')">Railway RRB (NTPC, ALP, Group D)</a>
+                <a onclick="openExamList('ssc')">SSC (CGL, CHSL, MTS, GD)</a>
+                <a onclick="openExamList('banking')">IBPS & SBI Banking Exams</a>
+                <a onclick="openExamList('state')">State Exams (JSSC / JPSC)</a>
+                <a onclick="openExamList('school')">Class 1 to 10 Study Notes</a>
+            </div>
+            <div>
+                <h3>Important Pages</h3>
+                <a onclick="openLegalPage('about')">About Us</a>
+                <a onclick="openLegalPage('privacy')">Privacy Policy</a>
+                <a onclick="openLegalPage('disclaimer')">Disclaimer</a>
+                <a onclick="openLegalPage('contact')">Contact Us</a>
             </div>
             <div>
                 <h3>Connect With Us</h3>
                 <a href="https://www.facebook.com/share/1HowU8pvW7/" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook Page: Gk Sharma (9.1K+)</a>
                 <a href="https://www.instagram.com/gk_sharmaa?fqnt=NzZqeGhtOGJ6YzVq" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram: @gk_sharmaa</a>
+                <a href="mailto:guddusharma7632@gmail.com"><i class="fa-solid fa-envelope"></i> guddusharma7632@gmail.com</a>
             </div>
         </div>
         <div style="text-align:center; margin-top:24px; padding-top:16px; border-top:1px solid #292524; font-size:0.78rem; color:#78716c;">
@@ -892,16 +934,16 @@
     </footer>
 
     <nav class="bottom-nav">
-        <a href="javascript:void(0)" onclick="closeAllFullScreens()" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
-        <a href="javascript:void(0)" onclick="openExamList('railway')" class="nav-link"><i class="fa-solid fa-train"></i>Railway</a>
-        <a href="javascript:void(0)" onclick="openExamList('ssc')" class="nav-link"><i class="fa-solid fa-landmark"></i>SSC</a>
-        <a href="javascript:void(0)" onclick="closeAllFullScreens(); location.href='#pdf-store'" class="nav-link"><i class="fa-solid fa-book-open"></i>Notes</a>
-        <a href="javascript:void(0)" onclick="openExamList('current_affairs')" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current</a>
+        <a onclick="closeAllFullScreens()" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
+        <a onclick="openExamList('railway')" class="nav-link"><i class="fa-solid fa-train"></i>Railway</a>
+        <a onclick="openExamList('ssc')" class="nav-link"><i class="fa-solid fa-landmark"></i>SSC</a>
+        <a onclick="closeAllFullScreens(); document.getElementById('pdf-store').scrollIntoView({behavior:'smooth'});" class="nav-link"><i class="fa-solid fa-book-open"></i>Notes</a>
+        <a onclick="openExamList('current_affairs')" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current</a>
     </nav>
 
     <script>
         // =========================================================================
-        // MASTER EXAM DATABASE (IN-DEPTH NOTES + 50 PYQ SETS ENGINE)
+        // MASTER EXAM DATABASE (IN-DEPTH NOTES + SOLVED PYQ SETS ENGINE)
         // =========================================================================
         const examPortalDatabase = {
             railway: {
@@ -909,14 +951,15 @@
                 exams: [
                     {
                         name: "RRB NTPC (Graduate & 12th Level)",
-                        desc: "Station Master, Goods Train Manager, Clerk & Typist • 50 PYQ Sets",
-                        badges: ["CBT-1 & CBT-2", "50 PYQ Quiz Sets", "Detailed Notes"],
+                        desc: "Station Master, Goods Train Manager, Clerk & Typist • Full Notes + PYQ Sets",
+                        badges: ["CBT-1 & CBT-2", "5 Solved PYQ Sets", "5 Chapters Notes"],
                         pattern: `
                             <div class="info-block">
                                 <h4>📋 Selection Stages & Normalization Rules</h4>
                                 <ul>
                                     <li><strong>Stage-1 (CBT-1):</strong> 100 Questions, 100 Marks, 90 Minutes (Qualifying / Screening).</li>
                                     <li><strong>Stage-2 (CBT-2):</strong> 120 Questions, 120 Marks, 90 Minutes (Final Merit तय करता है).</li>
+                                    <li><strong>Stage-3 (Skill Test):</strong> Typing Skill Test (Clerk/Typist) या CBAT Psycho Test (Station Master).</li>
                                     <li><strong>Negative Marking:</strong> प्रत्येक गलत उत्तर पर 1/3 अंक की कटौती।</li>
                                 </ul>
                             </div>
@@ -936,12 +979,13 @@
                                     <li><strong>Indian Polity:</strong> संविधान सभा, प्रस्तावना, मौलिक अधिकार (Art 12–35), DPSP (Art 36–51), राष्ट्रपति, संसद, सर्वोच्च न्यायालय, पंचायती राज (73वां संशोधन), महत्वपूर्ण संविधान संशोधन।</li>
                                     <li><strong>Geography & Economy:</strong> भारत का भौतिक स्वरूप, हिमालय व प्रायद्वीपीय नदियां, मिट्टी, जलवायु, राष्ट्रीय उद्यान, खनिज, पंचवर्षीय योजनाएं, RBI मौद्रिक नीति, बजट।</li>
                                     <li><strong>General Science:</strong> भौतिकी (मात्रक, गति, प्रकाश, विद्युत, चुंबकत्व), रसायन (परमाणु संरचना, अम्ल-क्षार, धातु-अधातु, आवर्त सारणी), जीव विज्ञान (कोशिका, मानव तंत्र, पोषण, रोग)।</li>
+                                    <li><strong>Mathematics & Reasoning:</strong> Number System, Percentage, Profit-Loss, SI-CI, Ratio, Time & Work, TSD, Mensuration, Algebra, Trigonometry, Coding-Decoding, Syllogism, Venn Diagram, Seating Arrangement।</li>
                                 </ul>
                             </div>
                         `,
                         pyqSets: [
                             {
-                                setTitle: "Set 1: RRB NTPC CBT-1 Official Paper (Shift-1)",
+                                setTitle: "Set 1: RRB NTPC CBT-1 Official Paper (Polity & Science)",
                                 questions: [
                                     {
                                         q: "Q1. भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति को 'अध्यादेश (Ordinance)' जारी करने की शक्ति प्राप्त है?",
@@ -976,7 +1020,7 @@
                                 ]
                             },
                             {
-                                setTitle: "Set 2: RRB NTPC CBT-1 Official Paper (Shift-2)",
+                                setTitle: "Set 2: RRB NTPC CBT-1 Official Paper (History & Economy)",
                                 questions: [
                                     {
                                         q: "Q1. 1929 के ऐतिहासिक लाहौर अधिवेशन की अध्यक्षता किसने की थी, जिसमें 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ था?",
@@ -989,6 +1033,117 @@
                                         options: ["बाजार में तरलता (Liquidity) बढ़ती है", "ऋण (Loans) महंगे हो जाते हैं और मुद्रास्फीति नियंत्रित होती है", "बैंक जमा पर ब्याज दरें घटती हैं", "रुपये का अवमूल्यन होता है"],
                                         answer: 1,
                                         explanation: "<strong>Detailed Explanation:</strong> रेपो रेट वह दर है जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है। रेपो रेट बढ़ने से बैंकों के लिए उधार लेना महंगा हो जाता है, जिससे वे ग्राहकों के लिए लोन महंगा कर देते हैं और बाजार में मुद्रा आपूर्ति घटकर महंगाई नियंत्रित होती है।"
+                                    },
+                                    {
+                                        q: "Q3. 1857 की क्रांति के समय भारत का गवर्नर-जनरल कौन था?",
+                                        options: ["लॉर्ड डलहौजी", "लॉर्ड कैनिंग", "लॉर्ड कर्जन", "लॉर्ड वेलेजली"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> 1857 के विद्रोह के समय <strong>लॉर्ड कैनिंग</strong> भारत का गवर्नर-जनरल था। 1858 के अधिनियम के बाद उसे भारत का प्रथम 'वायसराय' बनाया गया।"
+                                    },
+                                    {
+                                        q: "Q4. भारतीय संविधान में 'मौलिक कर्तव्य' (Fundamental Duties) किस देश के संविधान से लिए गए हैं?",
+                                        options: ["अमेरिका (USA)", "ब्रिटेन (UK)", "रूस (USSR)", "आयरलैंड"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> सरदार स्वर्ण सिंह समिति की अनुशंसा पर 42वें संशोधन (1976) द्वारा भाग 4(क) और अनुच्छेद 51(क) में 10 मौलिक कर्तव्य <strong>सोवियत संघ (USSR)</strong> से लिए गए। 86वें संशोधन (2002) द्वारा 11वां मौलिक कर्तव्य जोड़ा गया।"
+                                    },
+                                    {
+                                        q: "Q5. मानव शरीर की सबसे बड़ी ग्रंथि (Largest Gland) कौन सी है?",
+                                        options: ["अग्न्याशय (Pancreas)", "यकृत (Liver)", "पीयूष ग्रंथि (Pituitary)", "थायरॉयड (Thyroid)"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>यकृत (Liver)</strong> मानव शरीर की सबसे बड़ी ग्रंथि है, जो पित्त रस (Bile Juice) का निर्माण करती है। पित्त रस पित्ताशय (Gall Bladder) में संचित होता है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 3: RRB NTPC General Science & Static GK Special",
+                                questions: [
+                                    {
+                                        q: "Q1. ध्वनि की चाल (Speed of Sound) निम्नलिखित में से किस माध्यम में सर्वाधिक होती है?",
+                                        options: ["निर्वात (Vacuum)", "वायु (Air)", "जल (Water)", "इस्पात/ठोस (Steel/Solid)"],
+                                        answer: 3,
+                                        explanation: "<strong>Detailed Explanation:</strong> ध्वनि एक यांत्रिक अनुदैर्ध्य तरंग (Mechanical Longitudinal Wave) है जिसके संचरण के लिए माध्यम आवश्यक है। निर्वात में ध्वनि नहीं चल सकती। इसकी चाल ठोस (इस्पात ~5960 m/s) > द्रव > गैस होती है।"
+                                    },
+                                    {
+                                        q: "Q2. 'नीला थोथा' (Blue Vitriol) का रासायनिक नाम और सूत्र क्या है?",
+                                        options: ["कैल्शियम सल्फेट (CaSO₄)", "कॉपर सल्फेट (CuSO₄·5H₂O)", "फेरस सल्फेट (FeSO₄)", "सोडियम कार्बोनेट (Na₂CO₃)"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>कॉपर सल्फेट पेंटाहाइड्रेट (CuSO₄·5H₂O)</strong> को नीला थोथा या तुतिया कहा जाता है। हरा कसीस FeSO₄·7H₂O होता है।"
+                                    },
+                                    {
+                                        q: "Q3. भारत का एकमात्र सक्रिय ज्वालामुखी (Active Volcano) 'बैरन द्वीप' कहाँ स्थित है?",
+                                        options: ["लक्षद्वीप", "अंडमान और निकोबार द्वीप समूह", "दमन एवं दीव", "पुडुचेरी"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>बैरन द्वीप (Barren Island)</strong> अंडमान सागर में पोर्ट ब्लेयर से लगभग 135 किमी उत्तर-पूर्व में स्थित भारत व दक्षिण एशिया का एकमात्र सक्रिय ज्वालामुखी है।"
+                                    },
+                                    {
+                                        q: "Q4. विटामिन-C का रासायनिक नाम क्या है और इसकी कमी से कौन सा रोग होता है?",
+                                        options: ["रेटिनॉल - रतौंधी", "एस्कॉर्बिक अम्ल - स्कर्वी", "कैल्सिफेरॉल - रिकेट्स", "थायमिन - बेरी-बेरी"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> विटामिन-C (जल में घुलनशील) का रासायनिक नाम <strong>एस्कॉर्बिक अम्ल (Ascorbic Acid)</strong> है। इसकी कमी से मसूड़ों से खून आना (स्कर्वी रोग) होता है। आंवला इसका सर्वोत्तम स्रोत है।"
+                                    },
+                                    {
+                                        q: "Q5. काजीरंगा राष्ट्रीय उद्यान (Kaziranga National Park), जो एक सींग वाले गैंडे के लिए प्रसिद्ध है, किस राज्य में है?",
+                                        options: ["अरुणाचल प्रदेश", "असम", "मेघालय", "पश्चिम बंगाल"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>काजीरंगा राष्ट्रीय उद्यान</strong> असम में ब्रह्मपुत्र नदी के तट पर स्थित है और यह एक UNESCO विश्व धरोहर स्थल भी है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 4: RRB NTPC Geography & Indian Polity PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. कर्क रेखा (Tropic of Cancer - 23.5° N) भारत के कुल कितने राज्यों से होकर गुजरती है?",
+                                        options: ["6 राज्य", "7 राज्य", "8 राज्य", "9 राज्य"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> कर्क रेखा भारत के <strong>8 राज्यों</strong> से गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम। माही नदी कर्क रेखा को दो बार काटती है।"
+                                    },
+                                    {
+                                        q: "Q2. भारतीय संविधान का कौन सा अनुच्छेद 'अस्पृश्यता के अंत' (Abolition of Untouchability) से संबंधित है?",
+                                        options: ["Article 14", "Article 17", "Article 19", "Article 21"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>अनुच्छेद 17</strong> अस्पृश्यता को समाप्त करता है और किसी भी रूप में इसके आचरण को दंडनीय अपराध घोषित करता है।"
+                                    },
+                                    {
+                                        q: "Q3. भाखड़ा नांगल बांध किस नदी पर बनाया गया है?",
+                                        options: ["ब्यास", "चिनाब", "सतलुज", "रावी"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> भाखड़ा नांगल बांध हिमाचल प्रदेश और पंजाब की सीमा पर <strong>सतलुज नदी</strong> पर स्थित है। इसके पीछे बनी झील को 'गोविंद सागर झील' कहते हैं।"
+                                    },
+                                    {
+                                        q: "Q4. पंचायती राज व्यवस्था को संवैधानिक दर्जा किस संविधान संशोधन द्वारा दिया गया?",
+                                        options: ["42वां संशोधन", "73वां संशोधन (1992)", "74वां संशोधन (1992)", "86वां संशोधन"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>73वें संविधान संशोधन अधिनियम, 1992</strong> (लागू: 24 अप्रैल 1993) द्वारा संविधान में भाग-9 और 11वीं अनुसूची (29 विषय) जोड़कर पंचायती राज को संवैधानिक दर्जा मिला। 24 अप्रैल को 'राष्ट्रीय पंचायती राज दिवस' मनाया जाता है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 5: RRB NTPC Maths & Physics Concepts PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. यदि A किसी कार्य को 12 दिनों में और B उसी कार्य को 18 दिनों में पूरा करता है, तो दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+                                        options: ["6.5 दिन", "7.2 दिन", "8 दिन", "7.5 दिन"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Solution:</strong> कुल कार्य = LCM(12, 18) = 36 इकाई।<br>A की क्षमता = 36/12 = 3 इकाई/दिन, B की क्षमता = 36/18 = 2 इकाई/दिन।<br>दोनों की कुल क्षमता = 3 + 2 = 5 इकाई/दिन। समय = 36 / 5 = <strong>7.2 दिन</strong>।"
+                                    },
+                                    {
+                                        q: "Q2. किसी वस्तु का वेग दोगुना करने पर उसकी गतिज ऊर्जा (Kinetic Energy) कितनी गुनी हो जाएगी?",
+                                        options: ["2 गुनी", "3 गुनी", "4 गुनी", "आधी"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> गतिज ऊर्जा KE = (1/2)mv² होती है। चूंकि KE ∝ v², इसलिए वेग दोगुना (2v) करने पर गतिज ऊर्जा (2)² = <strong>4 गुनी</strong> हो जाएगी।"
+                                    },
+                                    {
+                                        q: "Q3. 10% वार्षिक चक्रवृद्धि ब्याज (CI) की दर से ₹5,000 का 2 वर्ष का चक्रवृद्धि ब्याज कितना होगा?",
+                                        options: ["₹1,000", "₹1,050", "₹1,100", "₹1,250"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Solution:</strong> 2 वर्ष की प्रभावी CI दर = 10 + 10 + (10×10)/100 = 21%।<br>ब्याज = 5000 × 21 / 100 = <strong>₹1,050</strong>।"
+                                    },
+                                    {
+                                        q: "Q4. निकट दृष्टि दोष (Myopia) के निवारण के लिए किस लेंस का उपयोग किया जाता है?",
+                                        options: ["उत्तल लेंस (Convex Lens)", "अवतल लेंस (Concave Lens)", "बेलनाकार लेंस", "द्विफोकसी लेंस"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> निकट दृष्टि दोष (Myopia) में पास की वस्तु स्पष्ट दिखती है परंतु दूर की नहीं; इसके निवारण हेतु <strong>अवतल लेंस (Concave Lens)</strong> प्रयुक्त होता है। दूर दृष्टि दोष (Hypermetropia) के लिए उत्तल लेंस का उपयोग होता है।"
                                     }
                                 ]
                             }
@@ -998,9 +1153,10 @@
                                 <h4>📖 Chapter 1: भारतीय संविधान का ऐतिहासिक विकास एवं प्रमुख अनुच्छेद</h4>
                                 <p>भारतीय संविधान के निर्माण की नींव ब्रिटिश काल के विभिन्न अधिनियमों से पड़ी। <strong>1773 के रेगुलेटिंग एक्ट</strong> द्वारा बंगाल के गवर्नर को 'बंगाल का गवर्नर-जनरल' (प्रथम: वारेन हेस्टिंग्स) बनाया गया और 1774 में कलकत्ता में सर्वोच्च न्यायालय की स्थापना हुई।</p>
                                 <ul>
-                                    <li><strong>1909 का मार्ले-मिंटो सुधार:</strong> इसके तहत मुस्लिम समुदाय के लिए पृथक निर्वाचक मंडल (Separate Electorate) की व्यवस्था की गई। लॉर्ड मिंटो को 'सांप्रदायिक निर्वाचन का जनक' कहा जाता है।</li>
+                                    <li><strong>1909 का मार्ले-मिंटो सुधार:</strong> मुस्लिम समुदाय के लिए पृथक निर्वाचक मंडल की व्यवस्था। लॉर्ड मिंटो को 'सांप्रदायिक निर्वाचन का जनक' कहा जाता है।</li>
                                     <li><strong>1919 का मोंटेग्यू-चेम्सफोर्ड सुधार:</strong> प्रांतों में द्वैध शासन (Dyarchy) लागू किया गया और केंद्र में द्विसदनीय विधायिका की शुरुआत हुई।</li>
-                                    <li><strong>1935 का भारत शासन अधिनियम:</strong> भारतीय संविधान का लगभग 70% हिस्सा इसी अधिनियम से लिया गया है। इसके द्वारा प्रांतों में द्वैध शासन समाप्त कर केंद्र में द्वैध शासन लागू किया गया और RBI की स्थापना का प्रावधान हुआ।</li>
+                                    <li><strong>1935 का भारत शासन अधिनियम:</strong> भारतीय संविधान का लगभग 70% हिस्सा इसी अधिनियम से लिया गया है। इसके द्वारा प्रांतों में द्वैध शासन समाप्त कर केंद्र में लागू किया गया और RBI की स्थापना का प्रावधान हुआ।</li>
+                                    <li><strong>प्रमुख अनुच्छेद एक नज़र में:</strong> Art 14 (विधि के समक्ष समता), Art 17 (अस्पृश्यता का अंत), Art 21 (प्राण एवं दैहिक स्वतंत्रता), Art 21A (6–14 वर्ष निःशुल्क शिक्षा), Art 32 (संवैधानिक उपचारों का अधिकार), Art 40 (ग्राम पंचायत), Art 44 (समान नागरिक संहिता), Art 51A (मौलिक कर्तव्य), Art 72 (राष्ट्रपति की क्षमादान शक्ति), Art 110 (धन विधेयक), Art 123 (अध्यादेश), Art 280 (वित्त आयोग), Art 324 (निर्वाचन आयोग), Art 352/356/360 (आपातकाल)।</li>
                                 </ul>
                             </div>
                             <div class="info-block">
@@ -1008,23 +1164,44 @@
                                 <p>9 जनवरी 1915 को महात्मा गांधी दक्षिण अफ्रीका से भारत लौटे (इसी उपलक्ष्य में प्रतिवर्ष <strong>प्रवासी भारतीय दिवस</strong> मनाया जाता है)।</p>
                                 <ul>
                                     <li><strong>चंपारण सत्याग्रह (1917):</strong> भारत में गांधीजी का प्रथम सविनय अवज्ञा आंदोलन, जो नील की खेती की 'तिनकठिया प्रणाली' (3/20 भाग) के विरुद्ध राजकुमार शुक्ल के आग्रह पर हुआ।</li>
+                                    <li><strong>खेड़ा एवं अहमदाबाद मिल हड़ताल (1918):</strong> अहमदाबाद में गांधीजी ने भारत में पहली बार 'भूख हड़ताल' का प्रयोग किया।</li>
                                     <li><strong>असहयोग आंदोलन (1920–1922):</strong> 1 अगस्त 1920 को शुरू हुआ, किंतु 4 फरवरी 1922 को गोरखपुर के <strong>चौरी-चौरा कांड</strong> के बाद गांधीजी ने इसे स्थगित कर दिया।</li>
                                     <li><strong>सविनय अवज्ञा आंदोलन (1930):</strong> 12 मार्च 1930 को साबरमती आश्रम से 78 अनुयायियों के साथ 240 मील की दांडी यात्रा शुरू कर 6 अप्रैल 1930 को नमक कानून तोड़ा गया।</li>
+                                    <li><strong>भारत छोड़ो आंदोलन (1942):</strong> 8 अगस्त 1942 को बंबई के ग्वालिया टैंक मैदान से गांधीजी ने 'करो या मरो' (Do or Die) का नारा दिया।</li>
                                 </ul>
                             </div>
                             <div class="info-block">
                                 <h4>📖 Chapter 3: सामान्य विज्ञान — भौतिकी एवं रसायन के सिद्धांत</h4>
                                 <ul>
-                                    <li><strong>न्यूटन के गति के नियम:</strong> प्रथम नियम (जड़त्व का नियम - बल की परिभाषा देता है), द्वितीय नियम (F = ma - बल का व्यंजक देता है), तृतीय नियम (क्रिया-प्रतिक्रिया - रॉकेट का उड़ना, नाव से कूदना)।</li>
-                                    <li><strong>अम्ल एवं उनके प्राकृतिक स्रोत:</strong> सिरका (एसिटिक अम्ल), नींबू/संतरा (सिट्रिक अम्ल), इमली/अंगूर (टार्टरिक अम्ल), दही (लैक्टिक अम्ल), चींटी का डंक (मेथेनोइक/फॉर्मिक अम्ल)।</li>
+                                    <li><strong>न्यूटन के गति के नियम:</strong> प्रथम नियम (जड़त्व का नियम - बल की परिभाषा), द्वितीय नियम (F = ma - बल का व्यंजक), तृतीय नियम (क्रिया-प्रतिक्रिया - रॉकेट का उड़ना, नाव से कूदना)।</li>
+                                    <li><strong>प्रमुख SI मात्रक:</strong> बल (न्यूटन), कार्य/ऊर्जा (जूल), शक्ति (वाट), दाब (पास्कल), आवृत्ति (हर्ट्ज), विद्युत धारा (एम्पियर), प्रतिरोध (ओम), लेंस की क्षमता (डायोप्टर)।</li>
+                                    <li><strong>अम्ल एवं प्राकृतिक स्रोत:</strong> सिरका (एसिटिक अम्ल), नींबू/संतरा (सिट्रिक अम्ल), इमली/अंगूर (टार्टरिक अम्ल), दही (लैक्टिक अम्ल), चींटी का डंक (मेथेनोइक/फॉर्मिक अम्ल), सेब (मैलिक अम्ल)।</li>
+                                    <li><strong>प्रमुख मिश्रधातुएं:</strong> पीतल (तांबा + जस्ता), कांसा (तांबा + टिन), सोल्डर/टांका (सीसा + टिन), स्टेनलेस स्टील (लोहा + क्रोमियम + निकेल + कार्बन)।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 4: भारत का भूगोल — प्रमुख नदियां, दर्रे एवं राष्ट्रीय उद्यान</h4>
+                                <ul>
+                                    <li><strong>हिमालयी नदियां:</strong> सिंधु, गंगा (लंबाई 2525 किमी, उद्गम गंगोत्री), ब्रह्मपुत्र (तिब्बत में सांगपो, असम में दिहांग/ब्रह्मपुत्र, बांग्लादेश में जमुना)।</li>
+                                    <li><strong>प्रायद्वीपीय नदियां:</strong> गोदावरी (दक्षिण गंगा), कृष्णा (उद्गम महाबलेश्वर), कावेरी (दक्षिण भारत की गंगा), नर्मदा व ताप्ती (पश्चिम की ओर बहती हैं और डेल्टा के बजाय एश्चुअरी बनाती हैं)।</li>
+                                    <li><strong>प्रमुख दर्रे:</strong> जोजिला व बनिहाल (जम्मू-कश्मीर), रोहतांग व शिपकी-ला (हिमाचल प्रदेश), नाथूला व जेलेपला (सिक्किम), बोमडिला (अरुणाचल प्रदेश)।</li>
+                                    <li><strong>प्रमुख राष्ट्रीय उद्यान:</strong> जिम कॉर्बेट/रामगंगा (उत्तराखंड - भारत का पहला 1936), काजीरंगा व मानस (असम), गिर (गुजरात - एशियाई शेर), कान्हा व पन्ना (म.प्र.), बेतला (झारखंड), सुंदरबन (प. बंगाल)।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 5: जीव विज्ञान — कोशिका, रक्त एवं प्रमुख रोग</h4>
+                                <ul>
+                                    <li><strong>कोशिका के प्रमुख भाग:</strong> माइटोकॉन्ड्रिया (कोशिका का पावर हाउस - ATP निर्माण), राइबोसोम (प्रोटीन की फैक्ट्री), लाइसोसोम (आत्मघाती थैली), क्लोरोप्लास्ट (केवल पादप कोशिका में)।</li>
+                                    <li><strong>रक्त (Blood):</strong> pH मान 7.4 (हल्का क्षारीय)। RBC का जीवनकाल 120 दिन (कब्रिस्तान: प्लीहा/Spleen)। रक्त का थक्का जमाने में विटामिन-K, फाइब्रिनोजेन और प्लेटलेट्स सहायक होते हैं।</li>
+                                    <li><strong>विषाणु (Virus) जनित रोग:</strong> एड्स (HIV), डेंगू, पोलियो, रेबीज, चेचक, हेपेटाइटिस। <strong>जीवाणु (Bacteria) जनित रोग:</strong> टीबी, हैजा, टाइफाइड, टिटनेस, कुष्ठ रोग।</li>
                                 </ul>
                             </div>
                         `
                     },
                     {
                         name: "RRB ALP & Technician",
-                        desc: "Assistant Loco Pilot & Technician Grade-I / III • 50 PYQ Sets",
-                        badges: ["CBT-1 + CBT-2", "Basic Science & Engg.", "ITI Trade Notes"],
+                        desc: "Assistant Loco Pilot & Technician Grade-I / III • Basic Science & Engg.",
+                        badges: ["CBT-1 + CBT-2", "3 Solved PYQ Sets", "ITI & Engg Notes"],
                         pattern: `
                             <table class="pattern-table">
                                 <tr><th>CBT-2 Part-A Subjects (90 Mins)</th><th>Questions</th><th>Marks</th></tr>
@@ -1032,48 +1209,142 @@
                                 <tr><td>Mathematics</td><td>25</td><td>25</td></tr>
                                 <tr><td>General Intelligence & Reasoning</td><td>25</td><td>25</td></tr>
                                 <tr><td>General Awareness & Current Affairs</td><td>10</td><td>10</td></tr>
-                                <tr><th>Total</th><th>100</th><th>100</th></tr>
+                                <tr><th>Total (Part-B Trade Test: 75 Qs Qualifying 35%)</th><th>100</th><th>100</th></tr>
                             </table>
                         `,
                         syllabus: `
                             <div class="info-block">
                                 <h4>⚙️ Basic Science, Engineering Drawing & Trade</h4>
                                 <ul>
-                                    <li>Engineering Drawing (Projections, Views, Lines, Geometric Figures), Units & Measurements, Heat & Temperature, Basic Electricity, Levers & Simple Machines, Occupational Safety & Health, IT Literacy.</li>
+                                    <li><strong>Engineering Drawing:</strong> Projections, Views (Orthographic & Isometric), Lines, Geometric Figures, Symbolic Representation.</li>
+                                    <li><strong>Basic Science:</strong> Units & Measurements, Mass-Weight-Density, Work-Power-Energy, Speed & Velocity, Heat & Temperature, Basic Electricity, Levers & Simple Machines, Occupational Safety & Health, Environment & IT Literacy.</li>
                                 </ul>
                             </div>
                         `,
                         pyqSets: [
                             {
-                                setTitle: "Set 1: RRB ALP CBT-2 Basic Science & Engg. Paper",
+                                setTitle: "Set 1: RRB ALP CBT-2 Basic Science & Electricity",
                                 questions: [
                                     {
                                         q: "Q1. यदि किसी चालक तार की लंबाई को दोगुना (2L) कर दिया जाए और अनुप्रस्थ काट का क्षेत्रफल आधा (A/2) कर दिया जाए, तो उसका नया प्रतिरोध (Resistance) कितना हो जाएगा?",
                                         options: ["2 गुना", "4 गुना", "आधा", "अपरिवर्तित रहेगा"],
                                         answer: 1,
-                                        explanation: "<strong>Detailed Formula Explanation:</strong> प्रतिरोध R = ρ(L/A) होता है। जब L' = 2L और A' = A/2 होगा, तो नया प्रतिरोध R' = ρ(2L / (A/2)) = 4 × ρ(L/A) = <strong>4R (4 गुना)</strong> हो जाएगा। ध्यान रहे कि प्रतिरोधकता (Resistivity - ρ) पदार्थ की प्रकृति पर निर्भर करती है, लंबाई या क्षेत्रफल बदलने से नहीं बदलती।"
+                                        explanation: "<strong>Detailed Formula Explanation:</strong> प्रतिरोध R = ρ(L/A) होता है। जब L' = 2L और A' = A/2 होगा, तो नया प्रतिरोध R' = ρ(2L / (A/2)) = 4 × ρ(L/A) = <strong>4R (4 गुना)</strong> हो जाएगा।"
+                                    },
+                                    {
+                                        q: "Q2. किस तापमान पर सेल्सियस (°C) और फारेनहाइट (°F) पैमाने का पाठ्यांक समान होता है?",
+                                        options: ["0°", "-32°", "-40°", "100°"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> सूत्र C/5 = (F-32)/9 में C = F = x रखने पर: x/5 = (x-32)/9 ⇒ 9x = 5x - 160 ⇒ 4x = -160 ⇒ x = <strong>-40°</strong>।"
+                                    },
+                                    {
+                                        q: "Q3. प्रथम श्रेणी के उत्तोलक (First Class Lever) का सही उदाहरण कौन सा है?",
+                                        options: ["सरौता (Nutcracker)", "चिमटा (Tongs)", "कैंची व प्लास (Scissors & Pliers)", "कूड़ा ढोने की गाड़ी"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> प्रथम श्रेणी के उत्तोलक में आलंब (Fulcrum) बीच में होता है (जैसे कैंची, प्लास, तराजू)। द्वितीय श्रेणी में भार बीच में (सरौता, नींबू निचोड़ने की मशीन), तथा तृतीय श्रेणी में प्रयास बीच में (चिमटा, मनुष्य का हाथ) होता है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: ALP Engineering Drawing & Safety PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. इंजीनियरिंग ड्राइंग में सबसे बड़ी ड्राइंग शीट का आकार (Size) कौन सा होता है?",
+                                        options: ["A0 (841 × 1189 mm)", "A1 (594 × 841 mm)", "A2 (420 × 594 mm)", "A4 (210 × 297 mm)"],
+                                        answer: 0,
+                                        explanation: "<strong>Detailed Explanation:</strong> ISO मानक के अनुसार <strong>A0</strong> सबसे बड़ी ड्राइंग शीट है जिसका क्षेत्रफल लगभग 1 वर्ग मीटर (841 mm × 1189 mm) होता है।"
+                                    },
+                                    {
+                                        q: "Q2. श्रेणी 'D' की आग (Class D Fire) किसमें लगती है और इसे बुझाने के लिए क्या प्रयोग किया जाता है?",
+                                        options: ["लकड़ी/कागज - पानी", "विद्युत उपकरण - CO₂", "ज्वलनशील धातुएं (Mg, Na, K) - शुष्क पाउडर (Dry Powder)", "तेल/पेट्रोल - फोम"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> Class A (ठोस/लकड़ी), Class B (द्रव/तेल), Class C (गैस), और <strong>Class D (धातुओं की आग)</strong> होती है जिसे विशेष Dry Powder अग्निशामक से बुझाया जाता है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 3: ALP Work, Power, Energy & Heat PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. 1 अश्वशक्ति (1 Horsepower - HP) मैट्रिक और ब्रिटिश प्रणाली में क्रमशः कितने वाट के बराबर होता है?",
+                                        options: ["746 W (ब्रिटिश), 735.5 W (मैट्रिक)", "735.5 W (ब्रिटिश), 746 W (मैट्रिक)", "1000 W", "500 W"],
+                                        answer: 0,
+                                        explanation: "<strong>Detailed Explanation:</strong> ब्रिटिश प्रणाली में 1 HP = <strong>746 वाट</strong> तथा मैट्रिक प्रणाली में 1 HP = <strong>735.5 वाट</strong> होता है।"
                                     }
                                 ]
                             }
                         ],
                         notes: `
                             <div class="info-block">
-                                <h4>📖 ALP Master Notes: विद्युत धारा, चुंबकत्व एवं ऊष्मा</h4>
+                                <h4>📖 Chapter 1: विद्युत धारा, प्रतिरोध एवं किरचॉफ के नियम</h4>
                                 <ul>
-                                    <li><strong>किरचॉफ के नियम (Kirchhoff's Laws):</strong> प्रथम नियम (KCL - आवेश संरक्षण पर आधारित), द्वितीय नियम (KVL - ऊर्जा संरक्षण पर आधारित)।</li>
-                                    <li><strong>ऊष्मा संचरण (Heat Transfer):</strong> ठोसों में चालन (Conduction), द्रव व गैसों में संवहन (Convection), तथा सूर्य से पृथ्वी तक ऊष्मा विकिरण (Radiation) विधि द्वारा पहुंचती है।</li>
+                                    <li><strong>ओम का नियम:</strong> V = I × R (नियत ताप पर)। समानांतर क्रम में 1/R = 1/R₁ + 1/R₂, श्रेणी क्रम में R = R₁ + R₂।</li>
+                                    <li><strong>किरचॉफ के नियम:</strong> प्रथम नियम (KCL - आवेश संरक्षण पर आधारित), द्वितीय नियम (KVL - ऊर्जा संरक्षण पर आधारित)।</li>
+                                    <li><strong>विद्युत शक्ति (Power):</strong> P = V×I = I²R = V²/R। 1 किलोवाट-घंटा (1 Unit) = 3.6 × 10⁶ जूल।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 2: ऊष्मा, तापमान एवं सरल मशीनें</h4>
+                                <ul>
+                                    <li><strong>तापमान रूपांतरण सूत्र:</strong> C/5 = (F-32)/9 = (K-273)/5 = R/4।</li>
+                                    <li><strong>ऊष्मा संचरण:</strong> ठोसों में चालन (Conduction), द्रव व गैसों में संवहन (Convection), तथा सूर्य से पृथ्वी तक ऊष्मा विकिरण (Radiation) विधि द्वारा पहुंचती है।</li>
+                                    <li><strong>यांत्रिक लाभ (MA):</strong> MA = भार (Load) / प्रयास (Effort)। आदर्श मशीन की दक्षता 100% होती है।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 3: व्यावसायिक सुरक्षा एवं प्राथमिक चिकित्सा (Safety)</h4>
+                                <ul>
+                                    <li><strong>सुरक्षा चिह्न:</strong> निषेधात्मक चिह्न (लाल बॉर्डर, गोल), अनिवार्य चिह्न (नीला बैकग्राउंड, गोल), चेतावनी चिह्न (पीला बैकग्राउंड, त्रिभुज), सूचनात्मक चिह्न (हरा बैकग्राउंड, वर्गाकार)।</li>
                                 </ul>
                             </div>
                         `
                     },
                     {
                         name: "RRB Group D & RPF Constable / SI",
-                        desc: "Level-1 Posts & Railway Protection Force • 50 PYQ Sets",
-                        badges: ["NCERT Science", "50 PYQ Sets", "PET & CBT Guide"],
-                        pattern: `<table class="pattern-table"><tr><th>Group D Subjects (90 Mins)</th><th>Qs</th><th>Marks</th></tr><tr><td>General Science (10th NCERT)</td><td>25</td><td>25</td></tr><tr><td>Mathematics</td><td>25</td><td>25</td></tr><tr><td>Reasoning</td><td>30</td><td>30</td></tr><tr><td>General Awareness</td><td>20</td><td>20</td></tr></table>`,
-                        syllabus: `<div class="info-block"><h4>🔬 General Science & Static GK</h4><ul><li>Light, Electricity, Periodic Table, Acids-Bases-Salts, Cell & Tissues, Indian History, Polity & Sports.</li></ul></div>`,
-                        pyqSets: [],
-                        notes: `<div class="info-block"><h4>📖 NCERT Science Quick Notes</h4><ul><li>दर्पण सूत्र: 1/f = 1/v + 1/u | लेंस सूत्र: 1/f = 1/v - 1/u | pH मान: शुद्ध जल (7), रक्त (7.4), नींबू रस (2.2)।</li></ul></div>`
+                        desc: "Level-1 Posts & Railway Protection Force • NCERT Science & PYQs",
+                        badges: ["NCERT Science", "3 Solved PYQ Sets", "PET & CBT Guide"],
+                        pattern: `<table class="pattern-table"><tr><th>Group D Subjects (90 Mins)</th><th>Qs</th><th>Marks</th></tr><tr><td>General Science (10th NCERT)</td><td>25</td><td>25</td></tr><tr><td>Mathematics</td><td>25</td><td>25</td></tr><tr><td>General Intelligence & Reasoning</td><td>30</td><td>30</td></tr><tr><td>General Awareness & Current Affairs</td><td>20</td><td>20</td></tr></table>`,
+                        syllabus: `<div class="info-block"><h4>🔬 General Science & Static GK</h4><ul><li><strong>Physics & Chemistry:</strong> Light (Reflection/Refraction), Electricity, Periodic Table (Mendeleev & Modern), Acids-Bases-Salts, Metals & Non-Metals, Carbon Compounds.</li><li><strong>Biology & GK:</strong> Cell & Tissues, Life Processes, Reproduction, Genetics, Indian History, Polity & Sports.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: RRB Group D 10th NCERT Science PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. आधुनिक आवर्त सारणी (Modern Periodic Table) किसने दी थी और यह किस पर आधारित है?",
+                                        options: ["मेंडलीफ - परमाणु भार", "हेनरी मोस्ले - परमाणु क्रमांक (Atomic Number)", "न्यूलैंड्स - अष्टक नियम", "डोबेराइनर - त्रिक नियम"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> 1913 में <strong>हेनरी मोस्ले</strong> ने आधुनिक आवर्त सारणी दी, जिसमें तत्वों के गुण उनके <strong>परमाणु क्रमांक (Atomic Number)</strong> के आवर्ती फलन होते हैं। इसमें 18 समूह (Groups) और 7 आवर्त (Periods) हैं।"
+                                    },
+                                    {
+                                        q: "Q2. पत्तियों में गैसों के आदान-प्रदान और वाष्पोत्सर्जन (Transpiration) की क्रिया किसके द्वारा होती है?",
+                                        options: ["जाइलम", "फ्लोएम", "रंध्र (Stomata)", "लवक"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> पौधों की पत्तियों की सतह पर सूक्ष्म छिद्र होते हैं जिन्हें <strong>रंध्र (Stomata)</strong> कहते हैं; इन्हें द्वार कोशिकाएं (Guard Cells) नियंत्रित करती हैं।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: RPF Constable / SI History & Polity PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. भारत में पहली रेलगाड़ी 16 अप्रैल 1853 को किन दो स्टेशनों के बीच चली थी?",
+                                        options: ["हावड़ा से हुगली", "बंबई (बोरीबंदर) से ठाणे", "दिल्ली से आगरा", "मद्रास से अरक्कोणम"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> लॉर्ड डलहौजी के शासनकाल में 16 अप्रैल 1853 को बंबई से ठाणे के बीच 34 किमी की दूरी पर भारत की पहली यात्री रेलगाड़ी चली थी।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 NCERT Science Quick Revision Notes</h4>
+                                <ul>
+                                    <li><strong>दर्पण व लेंस सूत्र:</strong> दर्पण सूत्र: 1/f = 1/v + 1/u | लेंस सूत्र: 1/f = 1/v - 1/u | आवर्धन (दर्पण) m = -v/u।</li>
+                                    <li><strong>प्रमुख pH मान:</strong> जठर रस (1.2), नींबू रस (2.2), सिरका (3.0), शुद्ध जल (7.0), मानव रक्त (7.4), मिल्क ऑफ मैग्नीशिया (10.5)।</li>
+                                    <li><strong>रासायनिक सूत्र:</strong> धोवन सोडा (Na₂CO₃·10H₂O), बेकिंग सोडा (NaHCO₃), जिप्सम (CaSO₄·2H₂O), प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O), विरंजक चूर्ण (CaOCl₂)।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             },
@@ -1083,33 +1354,96 @@
                 exams: [
                     {
                         name: "SSC CGL, CHSL, MTS & GD",
-                        desc: "Tier-1 & Tier-2 Pattern, Syllabus, 50 PYQ Sets & Static GK",
-                        badges: ["Tier-1 + Tier-2", "50 PYQ Sets", "Static GK Master"],
+                        desc: "Tier-1 & Tier-2 Pattern, Syllabus, Solved PYQ Sets & Static GK",
+                        badges: ["Tier-1 + Tier-2", "4 Solved PYQ Sets", "Static GK Master"],
                         pattern: `
                             <table class="pattern-table">
                                 <tr><th>SSC CGL Tier-1 Subjects (60 Mins)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>Reasoning</td><td>25</td><td>50</td></tr>
+                                <tr><td>General Intelligence & Reasoning</td><td>25</td><td>50</td></tr>
                                 <tr><td>General Awareness</td><td>25</td><td>50</td></tr>
                                 <tr><td>Quantitative Aptitude</td><td>25</td><td>50</td></tr>
                                 <tr><td>English Comprehension</td><td>25</td><td>50</td></tr>
-                                <tr><th>Total</th><th>100</th><th>200</th></tr>
+                                <tr><th>Total (Negative Marking: 0.50 per wrong ans)</th><th>100</th><th>200</th></tr>
                             </table>
                         `,
-                        syllabus: `<div class="info-block"><h4>📚 SSC Complete Syllabus</h4><ul><li>Arithmetic & Advance Maths, English Grammar & Vocab, Verbal/Non-Verbal Reasoning, History, Polity, Geography & Static GK.</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 SSC Complete Syllabus</h4><ul><li><strong>Maths:</strong> Percentage, Ratio, Profit-Loss, SI/CI, Algebra, Geometry, Trigonometry, Mensuration (2D/3D), DI.</li><li><strong>English:</strong> Spot the Error, Cloze Test, Synonyms/Antonyms, Idioms & Phrases, One Word Substitution, Active/Passive, Narration.</li><li><strong>GS & Static GK:</strong> Classical Dances, Musical Instruments, Festivals, Books & Authors, History, Polity, Geography & Science.</li></ul></div>`,
                         pyqSets: [
                             {
-                                setTitle: "Set 1: SSC CGL Tier-1 Official Shift Paper",
+                                setTitle: "Set 1: SSC CGL Tier-1 Official Shift Paper (Polity & Art)",
                                 questions: [
                                     {
                                         q: "Q1. किस संविधान संशोधन द्वारा भारतीय संविधान की प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए?",
                                         options: ["42वां संशोधन (1976)", "44वां संशोधन (1978)", "73वां संशोधन (1992)", "86वां संशोधन (2002)"],
                                         answer: 0,
                                         explanation: "<strong>Detailed Explanation:</strong> सरदार स्वर्ण सिंह समिति की सिफारिश पर <strong>42वें संविधान संशोधन अधिनियम, 1976</strong> (जिसे 'लघु संविधान / Mini Constitution' भी कहा जाता है) द्वारा प्रस्तावना में अब तक केवल एक बार संशोधन किया गया है।"
+                                    },
+                                    {
+                                        q: "Q2. पंडित बिरजू महाराज निम्नलिखित में से किस शास्त्रीय नृत्य से संबंधित थे?",
+                                        options: ["भरतनाट्यम", "कथक", "ओडिसी", "मणिपुरी"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> पद्म विभूषण <strong>पंडित बिरजू महाराज</strong> लखनऊ घराने के प्रसिद्ध <strong>कथक</strong> नर्तक थे।"
+                                    },
+                                    {
+                                        q: "Q3. 'इंडीका' (Indica) नामक प्रसिद्ध पुस्तक की रचना किसने की थी?",
+                                        options: ["कौटिल्य", "मेगस्थनीज", "फाह्यान", "ह्वेनसांग"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> सेल्यूकस निकेटर के राजदूत <strong>मेगस्थनीज</strong> ने चंद्रगुप्त मौर्य के दरबार में रहकर 'इंडीका' की रचना की, जिसमें पाटलिपुत्र और मौर्य प्रशासन का वर्णन है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: SSC CHSL & MTS Static GK PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. 'हॉर्नबिल महोत्सव' (Hornbill Festival) किस राज्य में मनाया जाता है?",
+                                        options: ["मणिपुर", "नागालैंड", "असम", "मिजोरम"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> हॉर्नबिल महोत्सव प्रतिवर्ष 1 से 10 दिसंबर तक <strong>नागालैंड</strong> में मनाया जाता है; इसे 'त्योहारों का त्योहार' (Festival of Festivals) भी कहा जाता है।"
+                                    },
+                                    {
+                                        q: "Q2. पंडित रविशंकर किस वाद्ययंत्र से संबंधित हैं?",
+                                        options: ["तबला", "सितार", "बांसुरी", "संतूर"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> भारत रत्न (1999) से सम्मानित <strong>पंडित रविशंकर</strong> विश्व प्रसिद्ध <strong>सितार</strong> वादक थे। जाकिर हुसैन तबला, हरिप्रसाद चौरसिया बांसुरी और शिवकुमार शर्मा संतूर से संबंधित हैं।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 3: SSC Quantitative Aptitude PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. यदि x + 1/x = 5 हो, तो x² + 1/x² का मान क्या होगा?",
+                                        options: ["25", "23", "27", "21"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Solution:</strong> यदि x + 1/x = k हो, तो x² + 1/x² = k² - 2 होता है। अतः 5² - 2 = 25 - 2 = <strong>23</strong>।"
+                                    },
+                                    {
+                                        q: "Q2. किसी वस्तु को ₹720 में बेचने पर 20% का लाभ होता है, तो वस्तु का क्रय मूल्य (CP) क्या है?",
+                                        options: ["₹580", "₹600", "₹620", "₹640"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Solution:</strong> CP = SP × 100 / (100 + Profit%) = 720 × 100 / 120 = <strong>₹600</strong>।"
                                     }
                                 ]
                             }
                         ],
-                        notes: `<div class="info-block"><h4>📖 SSC Art & Culture Master Notes</h4><ul><li>भारत के 8 शास्त्रीय नृत्य: भरतनाट्यम (तमिलनाडु), कथक (उत्तर प्रदेश), कथकली व मोहिनीअट्टम (केरल), कुचिपुड़ी (आंध्र प्रदेश), ओडिसी (ओडिशा), मणिपुरी (मणिपुर), सत्रीया (असम)।</li></ul></div>`
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 Chapter 1: SSC Art & Culture Master Notes (नृत्य, वाद्ययंत्र एवं उत्सव)</h4>
+                                <ul>
+                                    <li><strong>भारत के 8 शास्त्रीय नृत्य:</strong> भरतनाट्यम (तमिलनाडु), कथक (उत्तर प्रदेश), कथकली व मोहिनीअट्टम (केरल), कुचिपुड़ी (आंध्र प्रदेश), ओडिसी (ओडिशा), मणिपुरी (मणिपुर), सत्रीया (असम - श्रीमंत शंकरदेव)।</li>
+                                    <li><strong>प्रमुख वाद्ययंत्र एवं वादक:</strong> शहनाई (बिस्मिल्लाह खान), सरोद (अमजद अली खान), संतूर (शिवकुमार शर्मा, भजन सोपोरी), बांसुरी (हरिप्रसाद चौरसिया, पन्नालाल घोष), तबला (जाकिर हुसैन, अल्ला रक्खा खान)।</li>
+                                    <li><strong>प्रमुख उत्सव:</strong> लोसर (लद्दाख/अरुणाचल), बिहू (असम), पोंगल (तमिलनाडु), ओणम (केरल), बतुकम्मा (तेलंगाना), सरहुल व करमा (झारखंड)।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 2: SSC Quantitative Aptitude Quick Formulas</h4>
+                                <ul>
+                                    <li><strong>Algebra:</strong> (a+b)² = a² + 2ab + b² | a³ + b³ = (a+b)(a² - ab + b²) | यदि a+b+c=0 हो तो a³+b³+c³ = 3abc।</li>
+                                    <li><strong>Trigonometry:</strong> sin²θ + cos²θ = 1 | sec²θ - tan²θ = 1 | cosec²θ - cot²θ = 1।</li>
+                                    <li><strong>Mensuration:</strong> बेलन का आयतन = πr²h | शंकु का आयतन = (1/3)πr²h | गोले का आयतन = (4/3)πr³।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             },
@@ -1119,12 +1453,66 @@
                 exams: [
                     {
                         name: "IBPS PO / Clerk & SBI Exams",
-                        desc: "Prelims + Mains Pattern, Syllabus & Banking Awareness",
-                        badges: ["Prelims + Mains", "50 PYQ Sets", "RBI Notes"],
-                        pattern: `<table class="pattern-table"><tr><th>Prelims (60 Mins)</th><th>Qs</th><th>Marks</th></tr><tr><td>English</td><td>30</td><td>30</td></tr><tr><td>Quant</td><td>35</td><td>35</td></tr><tr><td>Reasoning</td><td>35</td><td>35</td></tr></table>`,
-                        syllabus: `<div class="info-block"><h4>📚 Banking Syllabus</h4><ul><li>Puzzles, Seating Arrangement, DI, Arithmetic, Reading Comprehension & Financial Awareness.</li></ul></div>`,
-                        pyqSets: [],
-                        notes: `<div class="info-block"><h4>📖 Banking & Monetary Policy Notes</h4><ul><li>RBI की स्थापना 1 अप्रैल 1935 को हिल्टन यंग आयोग की सिफारिश पर हुई और राष्ट्रीयकरण 1 जनवरी 1949 को हुआ।</li></ul></div>`
+                        desc: "Prelims + Mains Pattern, Syllabus & Banking Awareness Notes",
+                        badges: ["Prelims + Mains", "3 Solved PYQ Sets", "RBI & Finance Notes"],
+                        pattern: `
+                            <table class="pattern-table">
+                                <tr><th>Prelims (60 Mins — Sectional Timing 20m each)</th><th>Questions</th><th>Marks</th></tr>
+                                <tr><td>English Language</td><td>30</td><td>30</td></tr>
+                                <tr><td>Quantitative Aptitude</td><td>35</td><td>35</td></tr>
+                                <tr><td>Reasoning Ability</td><td>35</td><td>35</td></tr>
+                                <tr><th>Total</th><th>100</th><th>100</th></tr>
+                            </table>
+                        `,
+                        syllabus: `<div class="info-block"><h4>📚 Banking Syllabus</h4><ul><li><strong>Reasoning:</strong> Floor/Box/Month Puzzles, Seating Arrangement, Syllogism, Inequality, Blood Relation, Coding-Decoding.</li><li><strong>Quant:</strong> Data Interpretation (Bar/Pie/Line/Caselet), Quadratic Equations, Number Series, Simplification, Arithmetic.</li><li><strong>Banking Awareness:</strong> RBI Monetary Policy, Basel Norms, NPA, Priority Sector Lending, UPI/NPCI, Capital & Money Market.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Banking & RBI Monetary Policy PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. भारतीय रिज़र्व बैंक (RBI) की स्थापना किस आयोग की सिफारिश पर और किस वर्ष हुई थी?",
+                                        options: ["नरसिम्हम समिति - 1949", "हिल्टन यंग आयोग - 1935", "शिवरामन समिति - 1982", "तेंदुलकर समिति - 1955"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> RBI की स्थापना <strong>1 अप्रैल 1935</strong> को RBI अधिनियम 1934 के तहत <strong>हिल्टन यंग आयोग</strong> की सिफारिश पर हुई थी और इसका राष्ट्रीयकरण 1 जनवरी 1949 को हुआ।"
+                                    },
+                                    {
+                                        q: "Q2. NABARD (राष्ट्रीय कृषि और ग्रामीण विकास बैंक) की स्थापना कब और किस समिति की सिफारिश पर हुई?",
+                                        options: ["12 जुलाई 1982 - बी. शिवरामन समिति", "1 अप्रैल 1935 - हिल्टन यंग आयोग", "19 जुलाई 1969 - दत्त समिति", "2 अक्टूबर 1975 - नरसिम्हम समिति"],
+                                        answer: 0,
+                                        explanation: "<strong>Detailed Explanation:</strong> NABARD की स्थापना <strong>12 जुलाई 1982</strong> को <strong>बी. शिवरामन समिति</strong> की सिफारिश पर हुई थी। इसका मुख्यालय मुंबई में है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: Financial Terms & Digital Banking PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. भारत में 'RTGS' के माध्यम से न्यूनतम कितनी राशि ट्रांसफर की जा सकती है?",
+                                        options: ["₹10,000", "₹50,000", "₹1 लाख", "₹2 लाख"],
+                                        answer: 3,
+                                        explanation: "<strong>Detailed Explanation:</strong> RTGS (Real Time Gross Settlement) बड़े लेनदेन के लिए है, जिसमें न्यूनतम सीमा <strong>₹2 लाख</strong> है और अधिकतम की कोई सीमा नहीं है। NEFT में कोई न्यूनतम सीमा नहीं होती।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 Chapter 1: RBI एवं मौद्रिक नीति (Monetary Policy Tools)</h4>
+                                <ul>
+                                    <li><strong>Repo Rate:</strong> वह दर जिस पर RBI बैंकों को अल्पकालिक (Short-term) ऋण देता है।</li>
+                                    <li><strong>Reverse Repo Rate:</strong> वह दर जिस पर RBI बैंकों से अतिरिक्त नकदी उधार लेता है।</li>
+                                    <li><strong>CRR (Cash Reserve Ratio):</strong> बैंकों को अपनी कुल जमा (NDTL) का एक निश्चित प्रतिशत नकद रूप में RBI के पास रखना होता है।</li>
+                                    <li><strong>SLR (Statutory Liquidity Ratio):</strong> बैंकों को अपने पास नकद, सोना या सरकारी प्रतिभूतियों के रूप में रखना होता है।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 2: D-SIBs (Domestic Systemically Important Banks) & NPCI</h4>
+                                <ul>
+                                    <li><strong>भारत के 3 D-SIBs बैंक:</strong> SBI (State Bank of India), HDFC Bank, और ICICI Bank ('Too Big to Fail' श्रेणी)।</li>
+                                    <li><strong>बैंकिंग फुल फॉर्म:</strong> IFSC (Indian Financial System Code - 11 अंक), MICR (Magnetic Ink Character Recognition - 9 अंक), UPI (Unified Payments Interface), NPA (Non-Performing Asset - 90 दिन से अधिक ओवरड्यू ऋण)।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             },
@@ -1133,13 +1521,106 @@
                 title: "🗺️ State Exams (JSSC, JPSC & Jharkhand GK)",
                 exams: [
                     {
-                        name: "JSSC CGL & Jharkhand Police",
-                        desc: "Jharkhand GK, Tribal Revolts, Geography & PYQ Sets",
-                        badges: ["Jharkhand GK", "50 PYQ Sets", "JSSC Special"],
-                        pattern: `<div class="info-block"><h4>📋 JSSC CGL Paper-3</h4><ul><li>कुल 150 प्रश्न (450 अंक), जिसमें 40 प्रश्न केवल झारखंड सामान्य ज्ञान से पूछे जाते हैं।</li></ul></div>`,
-                        syllabus: `<div class="info-block"><h4>🗺️ Jharkhand GK Syllabus</h4><ul><li>संथाल हूल (1855), बिरसा उलगुलान (1895–1900), जनजातीय शासन व्यवस्था (मुंडा मानकी, मांझी परगना), खनिज एवं उद्योग।</li></ul></div>`,
-                        pyqSets: [],
-                        notes: `<div class="info-block"><h4>📖 झारखंड का इतिहास एवं भूगोल</h4><ul><li>झारखंड भारत का 40% से अधिक खनिज संपदा उत्पादक राज्य है।</li></ul></div>`
+                        name: "JSSC CGL, Jharkhand Police & JPSC",
+                        desc: "Jharkhand GK Complete Notes, Tribal Revolts, Geography & PYQ Sets",
+                        badges: ["Jharkhand GK", "4 Solved PYQ Sets", "4 Chapters Notes"],
+                        pattern: `
+                            <div class="info-block">
+                                <h4>📋 JSSC CGL Paper-3 Exam Pattern</h4>
+                                <ul>
+                                    <li><strong>कुल प्रश्न:</strong> 150 प्रश्न | <strong>कुल अंक:</strong> 450 अंक (प्रत्येक सही उत्तर +3, गलत उत्तर -1) | <strong>समय:</strong> 2 घंटे।</li>
+                                    <li>सामान्य अध्ययन (30), सामान्य विज्ञान (20), सामान्य गणित (20), रीजनिंग (20), कंप्यूटर (20), एवं <strong>झारखंड राज्य से संबंधित ज्ञान (40 प्रश्न)</strong>।</li>
+                                </ul>
+                            </div>
+                        `,
+                        syllabus: `<div class="info-block"><h4>🗺️ Jharkhand GK Complete Syllabus</h4><ul><li>झारखंड का इतिहास (मुंडा, नागवंशी, ढाल, चेरो शासन), प्रमुख जनजातीय विद्रोह (तिलका मांझी, संथाल हूल, बिरसा उलगुलान, टाना भगत), 32 जनजातियां, नदियां व जलप्रपात, खनिज व उद्योग, CNT/SPT एक्ट और झारखंड की योजनाएं।</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Jharkhand History & Tribal Revolts PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. 'संथाल हूल' (1855–56) का नेतृत्व किन दो भाइयों ने किया था?",
+                                        options: ["बिरसा मुंडा और गया मुंडा", "सिद्धो और कान्हू मुर्मू", "जतरा भगत और बुधु भगत", "तिलका मांझी और गंगा नारायण"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> 30 जून 1855 को भगनाडीह (साहिबगंज) से <strong>सिद्धो, कान्हू, चांद और भैरव</strong> ने 'करो या मरो, अंग्रेजों हमारी माटी छोड़ो' के नारे के साथ संथाल विद्रोह शुरू किया। 30 जून को 'हूल दिवस' मनाया जाता है।"
+                                    },
+                                    {
+                                        q: "Q2. बिरसा मुंडा द्वारा चलाया गया 'उलगुलान' (महान हलचल) किस वर्ष प्रारंभ हुआ था?",
+                                        options: ["1855", "1874", "1895", "1914"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> धरती आबा <strong>बिरसा मुंडा</strong> ने 1895–1900 के बीच मुंडा उलगुलान का नेतृत्व किया। इसी के परिणामस्वरूप 1908 में छोटानागपुर काश्तकारी अधिनियम (CNT Act) लागू हुआ। 15 नवंबर (बिरसा जयंती) को 'जनजातीय गौरव दिवस' मनाया जाता है।"
+                                    },
+                                    {
+                                        q: "Q3. 1914 में प्रारंभ हुए 'टाना भगत आंदोलन' के प्रणेता कौन थे?",
+                                        options: ["जतरा भगत", "बुधु भगत", "भागीरथ मांझी", "तेलंगा खड़िया"],
+                                        answer: 0,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>जतरा भगत</strong> ने अप्रैल 1914 में उरांव जनजाति में धार्मिक-सामाजिक सुधार और अहिंसक असहयोग के रूप में टाना भगत आंदोलन शुरू किया।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: Jharkhand Geography, Rivers & Waterfalls PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. झारखंड का सबसे ऊंचा जलप्रपात 'बूढ़ा घाघ' (लोध प्रपात) किस जिले और किस नदी पर स्थित है?",
+                                        options: ["रांची - स्वर्णरेखा नदी", "लातेहार - बूढ़ा नदी", "गुमला - शंख नदी", "हजारीबाग - बराकर नदी"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>बूढ़ा घाघ (लोध जलप्रपात)</strong> लातेहार जिले में बूढ़ा नदी पर स्थित झारखंड का सबसे ऊंचा (लगभग 143 मीटर) जलप्रपात है। हुंडरू जलप्रपात रांची में स्वर्णरेखा नदी पर है।"
+                                    },
+                                    {
+                                        q: "Q2. पारसनाथ की पहाड़ी (सम्मेद शिखरजी), जो झारखंड का सर्वोच्च शिखर है, किस जिले में है और इसकी ऊंचाई कितनी है?",
+                                        options: ["धनबाद - 1165 मी.", "गिरिडीह - 1365 मी.", "हजारीबाग - 1250 मी.", "पलामू - 1060 मी."],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>पारसनाथ पहाड़ी (सम्मेद शिखरजी)</strong> गिरिडीह जिले में स्थित है, जिसकी ऊंचाई <strong>1365 मीटर (4478 फीट)</strong> है। यह जैन धर्म के 23वें तीर्थंकर पार्श्वनाथ का निर्वाण स्थल है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 3: Jharkhand Minerals, Industries & GK PYQ",
+                                questions: [
+                                    {
+                                        q: "Q1. भारत का प्रथम लौह-इस्पात कारखाना TISCO (Tata Steel) की स्थापना साकची (जमशेदपुर) में कब हुई थी?",
+                                        options: ["1905", "1907", "1911", "1955"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> जमशेदजी टाटा के सपने को साकार करते हुए <strong>1907</strong> में दोराबजी टाटा ने स्वर्णरेखा और खरकई नदियों के संगम पर TISCO की स्थापना की। 1911 में यहां लोहे का उत्पादन शुरू हुआ।"
+                                    },
+                                    {
+                                        q: "Q2. जादूगोड़ा (पूर्वी सिंहभूम) किस खनिज के उत्पादन के लिए पूरे देश में प्रसिद्ध है?",
+                                        options: ["तांबा", "यूरेनियम", "कोयला", "अभ्रक"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> पूर्वी सिंहभूम का <strong>जादूगोड़ा</strong> भारत की सबसे प्रसिद्ध <strong>यूरेनियम</strong> खदान है (UCIL द्वारा संचालित)। कोडरमा 'अभ्रक की राजधानी' और झरिया (धनबाद) कोयले के लिए प्रसिद्ध है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 Chapter 1: झारखंड के प्रमुख जनजातीय विद्रोह (1767–1914)</h4>
+                                <ul>
+                                    <li><strong>ढाल विद्रोह (1767–1777):</strong> झारखंड में अंग्रेजों के विरुद्ध प्रथम विद्रोह; नेतृत्वकर्ता - जगन्नाथ ढाल।</li>
+                                    <li><strong>तिलका आंदोलन (1783–1785):</strong> नेतृत्वकर्ता - तिलका मांझी (भागलपुर में 1785 में बरगद के पेड़ पर फांसी)।</li>
+                                    <li><strong>कोल विद्रोह (1831–1832):</strong> नेतृत्वकर्ता - बुधु भगत, सिंदराय व बिन्दराय मानकी।</li>
+                                    <li><strong>संथाल हूल (1855–1856):</strong> सिद्धो-कान्हू (भगनाडीह); इसके बाद संथाल परगना जिला बना।</li>
+                                    <li><strong>बिरसा उलगुलान (1895–1900):</strong> बिरसा मुंडा; 1908 में CNT Act (छोटानागपुर काश्तकारी अधिनियम) बना।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 2: झारखंड का भूगोल — नदियां, जलप्रपात एवं खनिज</h4>
+                                <ul>
+                                    <li><strong>प्रमुख नदियां:</strong> दामोदर ('बंगाल का शोक' व झारखंड की सबसे लंबी/प्रदूषित नदी - उद्गम: टोरी, लातेहार), स्वर्णरेखा (रांची के नगड़ी से निकलती है और स्वतंत्र रूप से बंगाल की खाड़ी में गिरती है), कोयल, शंख, मयूराक्षी।</li>
+                                    <li><strong>प्रमुख जलप्रपात:</strong> बूढ़ा घाघ (लातेहार - सबसे ऊंचा), हुंडरू (स्वर्णरेखा, रांची), जोन्हा/गौतमधारा (राढ़ू नदी), दशम (कांची नदी), रजरप्पा (दामोदर-भैरवी संगम, रामगढ़)।</li>
+                                    <li><strong>खनिज संपदा:</strong> भारत का लगभग 40% खनिज झारखंड में है। झरिया/धनबाद (उत्तम कोकिंग कोयला), कोडरमा (रूबी अभ्रक), सिंहभूम/नोवामुंडी (लौह अयस्क), घाटशिला (तांबा), जादूगोड़ा (यूरेनियम)।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 3: झारखंड परिचय एवं राजकीय प्रतीक</h4>
+                                <ul>
+                                    <li><strong>स्थापना:</strong> 15 नवंबर 2000 (भारत का 28वां राज्य)। राजधानी: रांची, उपराजधानी: दुमका।</li>
+                                    <li><strong>राजकीय प्रतीक:</strong> पशु (हाथी), पक्षी (कोयल), वृक्ष (साल/सखुआ), पुष्प (पलाश)।</li>
+                                    <li><strong>प्रमुख जनजातियां (32):</strong> सर्वाधिक जनसंख्या - संथाल, द्वितीय - उरांव, तृतीय - मुंडा, चतुर्थ - हो। 8 आदिम जनजातियां (असुर, बिरहोर, कोरवा, पहाड़िया आदि)।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             },
@@ -1149,12 +1630,71 @@
                 exams: [
                     {
                         name: "Class 1 to 10 (Maths, Science & Social Studies)",
-                        desc: "NCERT Chapter-Wise Notes, Formulas & Practice Sets",
+                        desc: "NCERT Chapter-Wise Notes, Formulas & Board Practice Sets",
                         badges: ["Class 1–5", "Class 6–8", "Class 9–10 Board"],
-                        pattern: `<div class="info-block"><h4>📋 Board Exam Structure</h4><ul><li>80 Marks Theory + 20 Marks Internal Assessment.</li></ul></div>`,
-                        syllabus: `<div class="info-block"><h4>📚 NCERT Syllabus</h4><ul><li>Algebra, Trigonometry, Geometry, Mensuration, Chemical Reactions, Electricity & Light.</li></ul></div>`,
-                        pyqSets: [],
-                        notes: `<div class="info-block"><h4>📖 Class 10 Formula Sheet</h4><ul><li>D = b² - 4ac | sin²θ + cos²θ = 1 | Area of Circle = πr²</li></ul></div>`
+                        pattern: `<div class="info-block"><h4>📋 Class 8, 9 & 10 Board Exam Structure</h4><ul><li><strong>Theory Exam:</strong> 80 Marks (MCQs + Short Answer + Long Answer + Case-Based Questions).</li><li><strong>Internal Assessment:</strong> 20 Marks (Periodic Tests, Notebook Submission, Practical/Project).</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 NCERT Complete Syllabus</h4><ul><li><strong>Mathematics:</strong> Number Systems, Linear Equations, Quadratic Equations, AP, Triangles, Coordinate Geometry, Trigonometry, Mensuration (Surface Area & Volume), Statistics & Probability.</li><li><strong>Science:</strong> Chemical Reactions, Acids-Bases-Salts, Metals-Nonmetals, Carbon Compounds, Life Processes, Control & Coordination, Light (Reflection/Refraction), Electricity & Magnetism.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Class 10 Board Maths & Science Important MCQs",
+                                questions: [
+                                    {
+                                        q: "Q1. द्विघात समीकरण ax² + bx + c = 0 के मूल वास्तविक और बराबर (Real & Equal) कब होते हैं?",
+                                        options: ["D > 0", "D = b² - 4ac = 0", "D < 0", "b = 0"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> विविक्तकर (Discriminant) D = b² - 4ac होता है। यदि D = 0 हो तो मूल वास्तविक और समान होते हैं; D > 0 पर वास्तविक व भिन्न; D < 0 पर काल्पनिक मूल होते हैं।"
+                                    },
+                                    {
+                                        q: "Q2. यदि sin A = 3/5 हो, तो cos A का मान क्या होगा?",
+                                        options: ["4/5", "3/4", "5/4", "5/3"],
+                                        answer: 0,
+                                        explanation: "<strong>Detailed Solution:</strong> लंब = 3, कर्ण = 5 ⇒ आधार = √(5² - 3²) = √16 = 4। अतः cos A = आधार/कर्ण = <strong>4/5</strong>।"
+                                    },
+                                    {
+                                        q: "Q3. सामान्य मानव नेत्र के लिए स्पष्ट दृष्टि की न्यूनतम दूरी (Least Distance of Distinct Vision) कितनी होती है?",
+                                        options: ["25 मीटर", "25 सेंटीमीटर", "अनंत", "10 सेंटीमीटर"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> स्वस्थ मनुष्य की आंख के लिए स्पष्ट दृष्टि की न्यूनतम दूरी <strong>25 सेमी</strong> तथा अधिकतम दूरी (दूर बिंदु) अनंत (Infinity) होती है।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: Class 8 Maths & Science Foundation Quiz",
+                                questions: [
+                                    {
+                                        q: "Q1. एक समचतुर्भुज (Rhombus) के विकर्ण 12 सेमी और 16 सेमी हैं, तो उसका क्षेत्रफल कितना होगा?",
+                                        options: ["192 वर्ग सेमी", "96 वर्ग सेमी", "48 वर्ग सेमी", "64 वर्ग सेमी"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Solution:</strong> समचतुर्भुज का क्षेत्रफल = ½ × d₁ × d₂ = ½ × 12 × 16 = <strong>96 वर्ग सेमी</strong>।"
+                                    },
+                                    {
+                                        q: "Q2. किसी बहुभुज के सभी बाह्य कोणों (Exterior Angles) का योग सदैव कितना होता है?",
+                                        options: ["180°", "360°", "540°", "भुजाओं पर निर्भर करता है"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> किसी भी उत्तल बहुभुज (चाहे त्रिभुज हो या अष्टभुज) के सभी बाह्य कोणों का योग हमेशा <strong>360°</strong> होता है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 Chapter 1: Class 8–10 Maths All-In-One Formula Sheet</h4>
+                                <ul>
+                                    <li><strong>बीजगणित (Algebra):</strong> (a+b)² = a²+2ab+b² | (a-b)² = a²-2ab+b² | a²-b² = (a+b)(a-b) | (a+b)³ = a³+b³+3ab(a+b)।</li>
+                                    <li><strong>समांतर श्रेणी (AP):</strong> n-वां पद aₙ = a + (n-1)d | n पदों का योग Sₙ = (n/2)[2a + (n-1)d]।</li>
+                                    <li><strong>क्षेत्रमिति (Mensuration):</strong> घन का आयतन = a³, घनाभ = l×b×h, बेलन = πr²h, शंकु = ⅓πr²h, गोला = (4/3)πr³, वृत्त की परिधि = 2πr, क्षेत्रफल = πr²।</li>
+                                    <li><strong>त्रिकोणमिति (Trigonometry):</strong> sin(90°-θ) = cosθ | tanθ = sinθ/cosθ | sin²θ + cos²θ = 1।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 2: Class 10 Science — रासायनिक अभिक्रिया एवं विद्युत</h4>
+                                <ul>
+                                    <li><strong>रासायनिक अभिक्रिया के प्रकार:</strong> संयोजन (A+B→AB), वियोजन (AB→A+B), विस्थापन (Fe + CuSO₄ → FeSO₄ + Cu), द्विविस्थापन, रेडॉक्स (उपचयन + अपचयन)।</li>
+                                    <li><strong>अम्ल व क्षार:</strong> अम्ल नीले लिटमस को लाल करते हैं (H⁺ आयन देते हैं), क्षार लाल लिटमस को नीला करते हैं (OH⁻ आयन देते हैं)।</li>
+                                    <li><strong>प्रकाश एवं विद्युत:</strong> लेंस की क्षमता P = 1/f (मीटर में), मात्रक डायोप्टर (D)। प्रतिरोधों का श्रेणी क्रम R = R₁+R₂, पार्श्व क्रम 1/R = 1/R₁+1/R₂।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             },
@@ -1165,23 +1705,9 @@
                     {
                         name: "1. National Affairs & Cabinet Schemes 2026",
                         desc: "PM Surya Ghar Award, Critical Mineral, VGF Energy & Organic Fisheries",
-                        badges: ["November 2026", "SSC & RRB Special", "50 Quiz Sets"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📌 Exam Weightage & Analysis</h4>
-                                <ul>
-                                    <li>RRB NTPC, SSC CGL और IBPS परीक्षाओं में सरकारी योजनाओं के बजट (Outlay), लॉन्च वर्ष और मंत्रालय से सीधे 2–3 प्रश्न पूछे जाते हैं।</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Covered Sub-Topics</h4>
-                                <ul>
-                                    <li>PM Surya Ghar Excellence Award 2026, Critical Mineral Processing Scheme, Grid-Scale Energy Storage VGF, Organic Fisheries Cluster (Sikkim), Surangam Water Harvesting (Kerala).</li>
-                                </ul>
-                            </div>
-                        `,
+                        badges: ["November 2026", "SSC & RRB Special", "Solved Quiz"],
+                        pattern: `<div class="info-block"><h4>📌 Exam Weightage & Analysis</h4><ul><li>RRB NTPC, SSC CGL और IBPS परीक्षाओं में सरकारी योजनाओं के बजट (Outlay), लॉन्च वर्ष और मंत्रालय से सीधे 2–3 प्रश्न पूछे जाते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 Covered Sub-Topics</h4><ul><li>PM Surya Ghar Excellence Award 2026, Critical Mineral Processing Scheme, Grid-Scale Energy Storage VGF, Organic Fisheries Cluster (Sikkim), Surangam Water Harvesting (Kerala).</li></ul></div>`,
                         pyqSets: [
                             {
                                 setTitle: "Set 1: National Schemes & Cabinet Decisions 2026",
@@ -1225,7 +1751,7 @@
                     {
                         name: "2. Sports & Championships 2026",
                         desc: "10th SAFF Championship, ICC Updates, Lakshya Sen & Youth Olympics",
-                        badges: ["Sports GK 2026", "Winners & Hosts", "50 Quiz Sets"],
+                        badges: ["Sports GK 2026", "Winners & Hosts", "Solved Quiz"],
                         pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>खेल विजेता, आगामी खेल मेजबान देश और शुभंकर (Mascots) से हर शिफ्ट में 1–2 प्रश्न आते हैं।</li></ul></div>`,
                         syllabus: `<div class="info-block"><h4>📚 Covered Sports Events</h4><ul><li>10th SAFF Championship, ICC Chairman Jay Shah, Kumamoto Masters & Hylo Open, ISSF Athletes Committee, Youth Olympics 2026, Khelo India Youth Games 2026.</li></ul></div>`,
                         pyqSets: [
@@ -1271,7 +1797,7 @@
                     {
                         name: "3. Appointments & Awards 2026 (नियुक्तियां एवं पुरस्कार)",
                         desc: "IBBI Chairperson, National Sports Board, Nobel 2026 & Arjuna Awards",
-                        badges: ["Latest Appointments", "Nobel 2026", "50 Quiz Sets"],
+                        badges: ["Latest Appointments", "Nobel 2026", "Solved Quiz"],
                         pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>Banking, SSC और Railway परीक्षाओं में नई नियुक्तियों और नोबेल पुरस्कार 2026 से सीधे प्रश्न पूछे जाते हैं।</li></ul></div>`,
                         syllabus: `<div class="info-block"><h4>📚 Covered Topics</h4><ul><li>IBBI Chairperson Rahul Madan, National Sports Board Devesh Chaturvedi, UNICEF India Smriti Mandhana, ECB President, Nobel Prize 2026 Winners, National Sports Awards & Miss Universe 2026.</li></ul></div>`,
                         pyqSets: [
@@ -1312,7 +1838,7 @@
                     {
                         name: "4. Defence, Science, Reports & Important Days",
                         desc: "Barak Missile Deal, Garuda Shakti, WHO TB Report, CNGC13 & Nov Days",
-                        badges: ["Defence & Science", "Indexes & Days", "50 Quiz Sets"],
+                        badges: ["Defence & Science", "Indexes & Days", "Solved Quiz"],
                         pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>सैन्य अभ्यास, विज्ञान खोज, WHO/NITI Aayog रिपोर्ट्स और महत्वपूर्ण दिवस से 2–3 प्रश्न आते हैं।</li></ul></div>`,
                         syllabus: `<div class="info-block"><h4>📚 Covered Topics</h4><ul><li>Barak Missile Deal, Garuda Shakti 2026, Nomadic Elephant, Sea Vigil, NIPGR Plant Protein CNGC13, WHO TB Report 2026, NITI Aayog MPI & November Important Days.</li></ul></div>`,
                         pyqSets: [
@@ -1348,6 +1874,36 @@
                                 </ul>
                             </div>
                         `
+                    },
+                    {
+                        name: "5. Economy, RBI & International Summits 2026",
+                        desc: "UPI Global Expansion, RBI Policy, G20 & BRICS Key Updates",
+                        badges: ["Banking & Economy", "Global Summits", "Solved Quiz"],
+                        pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>Banking, SSC और State PCS परीक्षाओं में आर्थिक सूचकांक और अंतर्राष्ट्रीय शिखर सम्मेलनों से महत्वपूर्ण प्रश्न बनते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 Covered Topics</h4><ul><li>UPI International Expansion, RBI Digital Rupee (e₹), Inflation Targeting Framework, BRICS & G20 Summits.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Economy & Summits 2026 Quiz",
+                                questions: [
+                                    {
+                                        q: "Q1. भारत की डिजिटल भुगतान प्रणाली UPI को अंतर्राष्ट्रीय स्तर पर कौन सी संस्था संचालित करती है?",
+                                        options: ["SEBI", "NPCI (National Payments Corporation of India)", "SIDBI", "NITI Aayog"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> UPI का संचालन <strong>NPCI</strong> (स्थापना 2008, मुख्यालय मुंबई) द्वारा किया जाता है, और अंतर्राष्ट्रीय विस्तार का कार्य NPCI International Payments Limited (NIPL) देखता है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 Economy, Digital Payments & Summits Highlights</h4>
+                                <ul>
+                                    <li><strong>UPI का वैश्विक विस्तार:</strong> फ्रांस, सिंगापुर, UAE, मॉरीशस, श्रीलंका और नेपाल जैसे देशों में UPI भुगतान सेवा सक्रिय होने से भारत का डिजिटल पेमेंट इकोसिस्टम विश्व में अग्रणी बना है।</li>
+                                    <li><strong>CBDC (e₹ - डिजिटल रुपया):</strong> RBI द्वारा थोक (Wholesale) और खुदरा (Retail) दोनों क्षेत्रों में डिजिटल रुपया पायलट प्रोजेक्ट का विस्तार किया जा रहा है।</li>
+                                    <li><strong>मुद्रास्फीति लक्ष्य (Inflation Target):</strong> RBI की मौद्रिक नीति समिति (MPC - 6 सदस्य) का लक्ष्य CPI मुद्रास्फीति को 4% (±2% यानी 2% से 6% के बीच) बनाए रखना है।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             }
@@ -1356,6 +1912,82 @@
         let activeCatKey = 'railway';
         let activeExamIndex = 0;
         let playerScore = 0;
+
+        // LEGAL & TRUST PAGES (ADSENSE READY)
+        const legalPagesData = {
+            about: {
+                title: "About Us — GK Sharma Educational Portal",
+                html: `
+                    <div class="info-block">
+                        <h4>🎓 About GK Sharma Educational Portal</h4>
+                        <p>Welcome to <strong>GK Sharma</strong> (https://gksharma-design.github.io/Gksharma/), an independent educational learning portal founded by <strong>Guddu Sharma (Gk Sharma)</strong> from Dhanbad, Jharkhand.</p>
+                        <p>Our mission is to provide 100% free, accurate, and exam-oriented study material, chapter-wise revision notes, exam patterns, detailed syllabi, and interactive Previous Year Question (PYQ) mock test sets in Hindi and English for students preparing for:</p>
+                        <ul>
+                            <li><strong>Railway Exams:</strong> RRB NTPC, ALP, Technician, Group D, RPF Constable & SI.</li>
+                            <li><strong>SSC Exams:</strong> SSC CGL, CHSL, MTS, GD Constable.</li>
+                            <li><strong>Banking Exams:</strong> IBPS PO/Clerk, SBI PO/Clerk, RRB Scale-1.</li>
+                            <li><strong>State Exams:</strong> JSSC CGL, Jharkhand Police, JPSC & Jharkhand GK.</li>
+                            <li><strong>School Tuition:</strong> NCERT Class 1 to 10 Maths, Science & Social Studies.</li>
+                        </ul>
+                    </div>
+                `
+            },
+            privacy: {
+                title: "Privacy Policy — GK Sharma",
+                html: `
+                    <div class="info-block">
+                        <h4>🔒 Privacy Policy</h4>
+                        <p>At <strong>GK Sharma Educational Portal</strong>, the privacy of our visitors is of extreme importance to us. This Privacy Policy document outlines the types of information that may be collected and how it is used.</p>
+                        <ul>
+                            <li><strong>Log Files & Cookies:</strong> Like many other websites, we and our advertising partners (such as Adsterra or Google AdSense) may use cookies and standard web analytics to serve relevant educational content and advertisements.</li>
+                            <li><strong>Third-Party Ad Networks:</strong> Third-party ad servers use technologies like cookies or JavaScript in their advertisements. You can choose to disable cookies through your individual browser options.</li>
+                            <li><strong>No Personal Data Sold:</strong> We do not require registration or collect sensitive personal information to access our free study notes or quiz sets.</li>
+                        </ul>
+                    </div>
+                `
+            },
+            disclaimer: {
+                title: "Disclaimer — GK Sharma",
+                html: `
+                    <div class="info-block">
+                        <h4>⚠️ Educational Disclaimer</h4>
+                        <p>All information, study notes, exam patterns, syllabi, and practice quizzes published on <strong>GK Sharma Educational Portal</strong> are provided strictly for educational and exam-preparation purposes.</p>
+                        <ul>
+                            <li>While we strive to keep all exam details, current affairs, and answers 100% accurate and up to date, candidates are advised to always verify official exam notifications, dates, and vacancies on the respective government websites (RRB, SSC, IBPS, JSSC, JPSC, NCERT).</li>
+                            <li>GK Sharma is an independent educational initiative and is not affiliated with any government recruitment board.</li>
+                        </ul>
+                    </div>
+                `
+            },
+            contact: {
+                title: "Contact Us — GK Sharma",
+                html: `
+                    <div class="info-block">
+                        <h4>📩 Contact & Support</h4>
+                        <p>Have a question, suggestion, or feedback regarding our study notes, quiz sets, or Class 1–10 tuition materials? Reach out directly:</p>
+                        <ul>
+                            <li><strong>Educator / Founder:</strong> Guddu Sharma (Gk Sharma)</li>
+                            <li><strong>Location:</strong> Dhanbad, Jharkhand, India</li>
+                            <li><strong>Email:</strong> <a href="mailto:guddusharma7632@gmail.com" style="color:#be123c; font-weight:700;">guddusharma7632@gmail.com</a></li>
+                            <li><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1HowU8pvW7/" target="_blank" style="color:#be123c; font-weight:700;">Gk Sharma Official Page (9.1K+ Followers)</a></li>
+                            <li><strong>Instagram:</strong> <a href="https://www.instagram.com/gk_sharmaa?fqnt=NzZqeGhtOGJ6YzVq" target="_blank" style="color:#be123c; font-weight:700;">@gk_sharmaa</a></li>
+                        </ul>
+                    </div>
+                `
+            }
+        };
+
+        function openLegalPage(key) {
+            const data = legalPagesData[key];
+            if (!data) return;
+            document.getElementById('legalPageTitle').innerText = data.title;
+            document.getElementById('legalPageContent').innerHTML = data.html;
+            closeAllFullScreens();
+            const lp = document.getElementById('legalPage');
+            lp.classList.add('open');
+            lp.scrollTop = 0;
+            try { history.replaceState(null, '', '#' + key); } catch (e) {}
+        }
 
         // FULL-SCREEN PAGE 1: OPEN SUB-EXAMS LIST
         function openExamList(catKey) {
@@ -1378,16 +2010,18 @@
                         <p>${ex.desc}</p>
                         <div class="sub-badges">${badgesHtml}</div>
                     </div>
-                    <button class="btn-download" style="padding:8px; font-size:0.8rem;">Open Pattern, Syllabus, 50 Quiz Sets & Notes →</button>
+                    <button class="btn-download" style="padding:8px; font-size:0.8rem;">Open Pattern, Syllabus, Quiz Sets & Notes →</button>
                 `;
                 container.appendChild(card);
             });
 
             document.getElementById('examDetailPage').classList.remove('open');
             document.getElementById('pyqSetPlayerPage').classList.remove('open');
+            document.getElementById('legalPage').classList.remove('open');
             const listPage = document.getElementById('examListPage');
             listPage.classList.add('open');
             listPage.scrollTop = 0;
+            try { history.replaceState(null, '', '#' + catKey); } catch (e) {}
         }
 
         // FULL-SCREEN PAGE 2: OPEN EXAM DASHBOARD
@@ -1410,6 +2044,7 @@
             }
 
             document.getElementById('examListPage').classList.remove('open');
+            document.getElementById('legalPage').classList.remove('open');
             const detailPage = document.getElementById('examDetailPage');
             detailPage.classList.add('open');
             detailPage.scrollTop = 0;
@@ -1430,22 +2065,24 @@
             } else if (tabName === 'syllabus') {
                 contentBox.innerHTML = examObj.syllabus;
             } else if (tabName === 'pyq_sets') {
+                const totalSolvedSets = examObj.pyqSets ? examObj.pyqSets.length : 0;
                 let html = `
                     <div class="info-block" style="border-left-color:#ea580c;">
                         <h4>📝 ${examObj.name} — 50 Practice & PYQ Quiz Sets</h4>
-                        <p>Kisi bhi Set par touch karein aur detailed explanation ke saath interactive quiz practice karein:</p>
+                        <p>नीचे दिए गए किसी भी Set पर टच करें — Solved Sets के साथ-साथ सभी Practice Sets में मिक्स प्रश्न और विस्तृत व्याख्या (Explanation) मिलेगी:</p>
                     </div>
                     <div class="pyq-sets-grid">
                 `;
                 for (let i = 0; i < 50; i++) {
                     let setObj = examObj.pyqSets[i];
-                    let title = setObj ? setObj.setTitle : `Set ${i + 1}: ${examObj.name} Practice Set`;
-                    let qCount = setObj ? `${setObj.questions.length} Solved Questions` : "Practice Set Ready";
+                    let title = setObj ? setObj.setTitle : `Set ${i + 1}: Mixed Revision Practice`;
+                    let qCount = setObj ? `✅ ${setObj.questions.length} Solved Questions` : "🔄 Mixed Practice Set";
+                    let badgeColor = setObj ? "#15803d" : "#c2410c";
                     html += `
                         <div class="set-tile" onclick="openPyqSetPlayer(${i})">
                             <h5>Set ${i + 1}</h5>
                             <span>${title}</span>
-                            <span style="color:#15803d; margin-top:4px;"><i class="fa-solid fa-play-circle"></i> ${qCount}</span>
+                            <span style="color:${badgeColor}; margin-top:4px;"><i class="fa-solid fa-play-circle"></i> ${qCount}</span>
                         </div>
                     `;
                 }
@@ -1459,11 +2096,24 @@
         // FULL-SCREEN PAGE 3: OPEN INTERACTIVE PYQ SET QUIZ PLAYER
         function openPyqSetPlayer(setIndex) {
             const examObj = examPortalDatabase[activeCatKey].exams[activeExamIndex];
-            const setObj = examObj.pyqSets[setIndex] || examObj.pyqSets[0];
+            let setObj = examObj.pyqSets[setIndex];
+
+            // Build a mixed practice set from all solved questions of this exam if setIndex >= pyqSets.length
+            if (!setObj && examObj.pyqSets.length > 0) {
+                const allQs = examObj.pyqSets.flatMap(s => s.questions);
+                const rotated = [];
+                for (let i = 0; i < Math.min(5, allQs.length); i++) {
+                    rotated.push(allQs[(setIndex + i) % allQs.length]);
+                }
+                setObj = {
+                    setTitle: `Set ${setIndex + 1}: ${examObj.name} Mixed Revision Practice`,
+                    questions: rotated
+                };
+            }
 
             playerScore = 0;
             document.getElementById('playerScoreBadge').innerText = "Score: 0";
-            document.getElementById('playerSetTitle').innerText = setObj ? `Set ${setIndex + 1} • ${examObj.name}` : `Set ${setIndex + 1}`;
+            document.getElementById('playerSetTitle').innerText = `Set ${setIndex + 1} • ${examObj.name}`;
 
             const qContainer = document.getElementById('pyqQuestionsContainer');
             if (!setObj || !setObj.questions || setObj.questions.length === 0) {
@@ -1523,6 +2173,8 @@
             document.getElementById('examListPage').classList.remove('open');
             document.getElementById('examDetailPage').classList.remove('open');
             document.getElementById('pyqSetPlayerPage').classList.remove('open');
+            document.getElementById('legalPage').classList.remove('open');
+            try { history.replaceState(null, '', '#home'); } catch (e) {}
         }
 
         function searchPortal() {
@@ -1544,12 +2196,23 @@
             });
         }
 
-        // HOME QUICK QUIZ
+        // HOME QUICK QUIZ (15 HIGH-YIELD QUESTIONS)
         const quizData = [
             { q: "Q1. भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' की परिभाषा दी गई है?", options: ["Article 108", "Article 110", "Article 112", "Article 123"], answer: 1 },
             { q: "Q2. 10वां SAFF Championship 2026 खिताब भारत ने किस देश को हराकर जीता?", options: ["बांग्लादेश", "नेपाल", "पाकिस्तान", "मालदीव"], answer: 2 },
             { q: "Q3. विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या होता है?", options: ["वाट (Watt)", "ओम (Ohm)", "वोल्ट (Volt)", "एम्पियर (Ampere)"], answer: 1 },
-            { q: "Q4. भारतीय रेलवे को 2026 में किस योजना के तहत उत्कृष्टता पुरस्कार मिला?", options: ["PM Surya Ghar Yojana", "PM Kusum Yojana", "Ujala Yojana", "Make in India"], answer: 0 }
+            { q: "Q4. भारतीय रेलवे को 2026 में किस योजना के तहत उत्कृष्टता पुरस्कार मिला?", options: ["PM Surya Ghar Yojana", "PM Kusum Yojana", "Ujala Yojana", "Make in India"], answer: 0 },
+            { q: "Q5. कोशिका के किस भाग को 'आत्मघाती थैली' (Suicidal Bag) कहा जाता है?", options: ["माइटोकॉन्ड्रिया", "लाइसोसोम", "राइबोसोम", "गॉल्जीकाय"], answer: 1 },
+            { q: "Q6. संथाल हूल (1855) का नेतृत्व किसने किया था?", options: ["बिरसा मुंडा", "सिद्धो-कान्हू", "जतरा भगत", "तिलका मांझी"], answer: 1 },
+            { q: "Q7. कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?", options: ["6 राज्य", "7 राज्य", "8 राज्य", "9 राज्य"], answer: 2 },
+            { q: "Q8. RBI की स्थापना किस वर्ष हुई थी?", options: ["1935", "1949", "1955", "1969"], answer: 0 },
+            { q: "Q9. साहित्य का नोबेल पुरस्कार 2026 किसे मिला है?", options: ["एनी कार्सन", "रॉबर्ट ई. हॉल", "हेनरी कगन", "फ्रांसिस हाल्ज़ेन"], answer: 0 },
+            { q: "Q10. 1929 के लाहौर अधिवेशन की अध्यक्षता किसने की थी?", options: ["महात्मा गांधी", "जवाहरलाल नेहरू", "सुभाष चंद्र बोस", "सरदार पटेल"], answer: 1 },
+            { q: "Q11. निकट दृष्टि दोष (Myopia) के निवारण में कौन सा लेंस प्रयोग होता है?", options: ["उत्तल लेंस", "अवतल लेंस", "बेलनाकार लेंस", "समतल कांच"], answer: 1 },
+            { q: "Q12. झारखंड का सबसे ऊंचा जलप्रपात 'बूढ़ा घाघ' किस जिले में स्थित है?", options: ["रांची", "लातेहार", "गिरिडीह", "धनबाद"], answer: 1 },
+            { q: "Q13. भारत का पहला 'Organic Fisheries Cluster' किस राज्य में बना है?", options: ["केरल", "असम", "सिक्किम", "हिमाचल प्रदेश"], answer: 2 },
+            { q: "Q14. किस संविधान संशोधन को 'लघु संविधान' (Mini Constitution) कहा जाता है?", options: ["42वां संशोधन (1976)", "44वां संशोधन (1978)", "73वां संशोधन (1992)", "86वां संशोधन (2002)"], answer: 0 },
+            { q: "Q15. 'Garuda Shakti 2026' सैन्य अभ्यास भारत और किस देश के बीच हुआ?", options: ["फ्रांस", "इंडोनेशिया", "जापान", "मंगोलिया"], answer: 1 }
         ];
         let currentQ = 0, score = 0, answered = false;
 
@@ -1584,6 +2247,17 @@
         }
         function nextQuestion() { currentQ = (currentQ + 1) % quizData.length; loadQuiz(); }
         loadQuiz();
+
+        // HASH ROUTE INITIALIZATION
+        window.addEventListener('load', () => {
+            const h = window.location.hash.replace('#', '');
+            if (examPortalDatabase[h]) {
+                openExamList(h);
+            } else if (legalPagesData[h]) {
+                openLegalPage(h);
+            }
+        });
     </script>
 </body>
 </html>
+```
