@@ -1,1654 +1,1346 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gk Sharma — Free Study Notes, Mock Tests &amp; Exam PDFs</title>
-  <meta name="description" content="Gk Sharma by Guddu Sharma — Free study notes, daily current affairs, interactive mock tests, and downloadable PDFs for SSC, Railway, Banking, and School exams." />
-  <style>
-    :root {
-      --blue: #2874F0;
-      --blue-dark: #1C5FD4;
-      --blue-soft: #EFF6FF;
-      --yellow: #FFE500;
-      --orange: #FF9F00;
-      --orange-dark: #E68A00;
-      --green: #388E3C;
-      --green-soft: #DCFCE7;
-      --red: #DC2626;
-      --red-soft: #FEE2E2;
-      --bg: #F1F3F6;
-      --white: #FFFFFF;
-      --text: #1E293B;
-      --muted: #64748B;
-      --border: #E2E8F0;
-      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.07);
-      --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.10);
-      --max: 1260px;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      font-size: 15.5px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    button { font-family: inherit; }
-    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GK SHARMA | India's Complete SSC, Railway, Banking & School Learning Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            /* Rich Multi-Stop Sunset, Crimson & Gold Gradient (No Blue) */
+            --grad-main: linear-gradient(135deg, #881337 0%, #c2410c 50%, #d97706 100%);
+            --grad-dark: linear-gradient(135deg, #1c1917 0%, #292524 60%, #451a03 100%);
+            --grad-card: linear-gradient(180deg, #ffffff 0%, #fffbeb 100%);
+            --grad-gold: linear-gradient(90deg, #f59e0b 0%, #fbbf24 100%);
+            --primary: #be123c;
+            --secondary: #ea580c;
+            --amber: #d97706;
+            --bg-body: #f5f5f4;
+            --text-main: #1c1917;
+            --text-sub: #57534e;
+            --shadow-sm: 0 4px 12px rgba(136, 19, 55, 0.08);
+            --shadow-lg: 0 12px 30px rgba(194, 65, 12, 0.15);
+        }
 
-    /* Top Navigation */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--blue);
-      color: #FFF;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16);
-    }
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      min-height: 64px;
-      padding: 8px 0;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .brand-logo {
-      width: 38px;
-      height: 38px;
-      border-radius: 8px;
-      background: #FFF;
-      color: var(--blue);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1rem;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-    }
-    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-    .brand-name { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; color: #FFF; }
-    .brand-sub { font-size: 0.7rem; font-weight: 700; color: var(--yellow); letter-spacing: 0.03em; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
 
-    .search-bar {
-      flex: 1;
-      max-width: 540px;
-      display: flex;
-      background: #FFF;
-      border-radius: 4px;
-      overflow: hidden;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-    }
-    .search-bar input {
-      flex: 1;
-      border: none;
-      outline: none;
-      padding: 10px 14px;
-      font-size: 0.92rem;
-      color: var(--text);
-      min-width: 0;
-    }
-    .search-bar button {
-      background: #FFF;
-      border: none;
-      padding: 0 14px;
-      color: var(--blue);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-    }
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            padding-bottom: 75px;
+            overflow-x: hidden;
+        }
 
-    .nav-tabs {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      margin-left: auto;
-    }
-    .nav-btn {
-      background: transparent;
-      border: none;
-      color: #FFF;
-      font-size: 0.88rem;
-      font-weight: 700;
-      padding: 8px 13px;
-      border-radius: 6px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-      transition: background 0.18s ease;
-    }
-    .nav-btn:hover, .nav-btn.active { background: rgba(255, 255, 255, 0.2); }
-    .nav-badge {
-      background: var(--yellow);
-      color: #0F172A;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 1px 7px;
-      border-radius: 999px;
-    }
-    .menu-btn {
-      display: none;
-      background: transparent;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      color: #FFF;
-      border-radius: 6px;
-      width: 38px;
-      height: 38px;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      margin-left: auto;
-    }
+        /* TOP BREAKING TICKER (Drishti IAS Style) */
+        .news-ticker {
+            background: #1c1917;
+            color: #fef3c7;
+            font-size: 0.78rem;
+            padding: 6px 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 1px solid #44403c;
+        }
 
-    /* Category Strip */
-    .cat-strip {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
-    }
-    .cat-list {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      overflow-x: auto;
-      padding: 12px 4px;
-      scrollbar-width: none;
-    }
-    .cat-list::-webkit-scrollbar { display: none; }
-    .cat-btn {
-      background: transparent;
-      border: none;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      min-width: 98px;
-      cursor: pointer;
-      color: var(--text);
-      font-size: 0.82rem;
-      font-weight: 700;
-      flex-shrink: 0;
-      padding: 4px 6px;
-      border-radius: 8px;
-    }
-    .cat-ico {
-      width: 46px;
-      height: 46px;
-      border-radius: 50%;
-      background: var(--blue-soft);
-      color: var(--blue);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid #DBEAFE;
-      transition: all 0.2s ease;
-    }
-    .cat-btn:hover .cat-ico, .cat-btn.active .cat-ico {
-      background: var(--blue);
-      color: #FFF;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 10px rgba(40, 116, 240, 0.25);
-    }
-    .cat-btn.active { color: var(--blue); }
+        .ticker-badge {
+            background: var(--grad-gold);
+            color: #1c1917;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            white-space: nowrap;
+        }
 
-    /* Live Updates Strip */
-    .ticker-bar {
-      background: #E0F2FE;
-      border-bottom: 1px solid #BAE6FD;
-      color: #0C4A6E;
-      font-size: 0.83rem;
-      font-weight: 600;
-      padding: 7px 0;
-      margin-bottom: 16px;
-    }
-    .ticker-inner { display: flex; align-items: center; gap: 10px; overflow: hidden; }
-    .ticker-tag {
-      background: var(--blue);
-      color: #FFF;
-      font-size: 0.7rem;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 3px;
-      text-transform: uppercase;
-      flex-shrink: 0;
-    }
+        /* STICKY MEGA HEADER (Flipkart + Adda247 Style) */
+        header {
+            background: var(--grad-main);
+            color: white;
+            padding: 14px 16px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
 
-    /* Hero Banner */
-    .hero-card {
-      background: linear-gradient(100deg, #FFFFFF 0%, #EFF6FF 60%, #DBEAFE 100%);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 26px 28px;
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      box-shadow: var(--shadow-sm);
-    }
-    .hero-pill {
-      display: inline-block;
-      background: var(--green-soft);
-      color: #166534;
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 4px;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-    }
-    .hero-card h1 { margin: 0 0 8px; font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 800; color: #0F172A; line-height: 1.25; }
-    .hero-card p { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; max-width: 640px; }
-    .hero-stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.82rem; font-weight: 700; color: #1E3A8A; }
-    .hero-stats span { display: inline-flex; align-items: center; gap: 5px; background: rgba(255, 255, 255, 0.85); padding: 4px 10px; border-radius: 999px; border: 1px solid #BFDBFE; }
-    .hero-actions { display: flex; flex-direction: column; gap: 10px; flex-shrink: 0; min-width: 195px; }
+        .header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
 
-    .btn-primary {
-      background: var(--blue);
-      color: #FFF;
-      border: none;
-      padding: 11px 20px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      cursor: pointer;
-      text-align: center;
-      text-decoration: none;
-      display: inline-block;
-    }
-    .btn-primary:hover { background: var(--blue-dark); }
-    .btn-orange {
-      background: var(--orange);
-      color: #FFF;
-      border: none;
-      padding: 11px 20px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      cursor: pointer;
-      text-align: center;
-    }
-    .btn-orange:hover { background: var(--orange-dark); }
-    .btn-whatsapp {
-      background: #25D366;
-      color: #FFF;
-      border: none;
-      padding: 7px 12px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.8rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .btn-whatsapp:hover { background: #1EBE5D; }
+        .nav-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
 
-    /* Exam Goal Selector Strip */
-    .exam-strip {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 16px;
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      box-shadow: var(--shadow-sm);
-    }
-    .exam-label { font-size: 0.86rem; font-weight: 800; color: #0F172A; }
-    .exam-pill {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .exam-pill:hover, .exam-pill.active { background: var(--blue); border-color: var(--blue); color: #FFF; }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
 
-    /* Main Content Grid */
-    .main-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 315px;
-      gap: 16px;
-      align-items: start;
-      margin-bottom: 34px;
-    }
-    .panel {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      box-shadow: var(--shadow-sm);
-      overflow: hidden;
-    }
-    .panel-head {
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: #FAFCFF;
-    }
-    .panel-head h2 { margin: 0; font-size: 1.12rem; font-weight: 800; }
-    .badge-free {
-      background: var(--green);
-      color: #FFF;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 3px 9px;
-      border-radius: 3px;
-      text-transform: uppercase;
-    }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: white;
+            color: #881337;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            font-weight: 900;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
 
-    /* 2-Column Study Cards */
-    .notes-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      padding: 18px;
-    }
-    .note-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: box-shadow 0.2s ease, transform 0.2s ease;
-    }
-    .note-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); border-color: #93C5FD; }
-    .note-cover {
-      aspect-ratio: 16 / 9;
-      background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      text-align: center;
-      border-bottom: 1px solid var(--border);
-      cursor: pointer;
-    }
-    .note-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: var(--green);
-      color: #FFF;
-      font-size: 0.7rem;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 3px;
-    }
-    .note-save-btn {
-      position: absolute;
-      top: 8px;
-      right: 8px;
-      background: #FFF;
-      border: 1px solid #CBD5E1;
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      color: #64748B;
-    }
-    .note-save-btn.saved { color: var(--blue); border-color: var(--blue); background: var(--blue-soft); }
-    .note-cover-cat { font-weight: 800; font-size: 1rem; color: #1E3A8A; margin-top: 6px; }
-    .note-body { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; }
-    .note-top-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.75rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .note-cat-label { color: var(--blue); text-transform: uppercase; }
-    .note-rating { background: var(--green); color: #FFF; padding: 1px 6px; border-radius: 3px; font-size: 0.72rem; }
-    .note-title { margin: 0 0 6px; font-size: 1.03rem; font-weight: 800; line-height: 1.38; cursor: pointer; }
-    .note-title:hover { color: var(--blue); }
-    .note-desc { margin: 0 0 12px; color: var(--muted); font-size: 0.86rem; flex: 1; }
-    .note-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-      border-top: 1px solid #F1F5F9;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
+        .logo-text h2 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: 0.5px;
+        }
 
-    /* Editorial Reader */
-    .reader-wrap { padding: 24px; }
-    .reader-actions-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-    .back-btn {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 7px 14px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.85rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .reader-title { margin: 6px 0 10px; font-size: clamp(1.4rem, 2.5vw, 1.95rem); font-weight: 800; color: #0F172A; line-height: 1.3; }
-    .reader-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 14px; }
-    .key-box {
-      background: #F8FAFC;
-      border: 1px solid #CBD5E1;
-      border-left: 4px solid var(--blue);
-      border-radius: 4px;
-      padding: 16px 18px;
-      margin: 16px 0;
-    }
-    .key-box h3 { margin: 0 0 8px; font-size: 1rem; color: #0F172A; }
-    .key-box ul { margin: 0; padding-left: 18px; }
-    .key-box li { margin-bottom: 6px; }
-    .study-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.92rem; }
-    .study-table th, .study-table td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
-    .study-table th { background: var(--blue-soft); color: #1E3A8A; font-weight: 700; }
+        .logo-text span {
+            font-size: 0.7rem;
+            color: #fde68a;
+            font-weight: 500;
+            display: block;
+        }
 
-    /* Interactive MCQ & Mock Test Arena */
-    .quiz-header-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding: 14px 18px;
-      background: #F8FAFC;
-      border-bottom: 1px solid var(--border);
-    }
-    .quiz-timer {
-      background: #0F172A;
-      color: var(--yellow);
-      font-weight: 800;
-      font-size: 0.9rem;
-      padding: 5px 12px;
-      border-radius: 4px;
-    }
-    .quiz-palette {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 14px 18px;
-      border-bottom: 1px solid var(--border);
-    }
-    .pal-dot {
-      width: 34px;
-      height: 34px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: #FFF;
-      font-weight: 700;
-      font-size: 0.82rem;
-      cursor: pointer;
-    }
-    .pal-dot.done-ok { background: var(--green); border-color: var(--green); color: #FFF; }
-    .pal-dot.done-err { background: var(--red); border-color: var(--red); color: #FFF; }
+        .header-actions {
+            display: flex;
+            gap: 8px;
+        }
 
-    .result-banner {
-      background: linear-gradient(135deg, #EFF6FF, #DBEAFE);
-      border: 1px solid #93C5FD;
-      border-radius: 8px;
-      padding: 18px;
-      margin: 18px 18px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+        .btn-glass {
+            background: rgba(255,255,255,0.18);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,0.3);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: 0.2s;
+        }
 
-    .mcq-box {
-      background: #FFF;
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--blue);
-      border-radius: 6px;
-      padding: 18px;
-      margin: 18px 0;
-    }
-    .mcq-tag {
-      display: inline-block;
-      background: var(--blue-soft);
-      color: var(--blue);
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 3px 9px;
-      border-radius: 3px;
-      margin-bottom: 8px;
-      text-transform: uppercase;
-    }
-    .mcq-q { font-size: 1rem; font-weight: 700; margin: 0 0 12px; }
-    .mcq-opts { display: grid; gap: 8px; }
-    .mcq-opt {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      width: 100%;
-      text-align: left;
-      background: #F8FAFC;
-      border: 1px solid #CBD5E1;
-      border-radius: 4px;
-      padding: 10px 12px;
-      font-size: 0.92rem;
-      cursor: pointer;
-    }
-    .mcq-opt:hover:not(:disabled) { border-color: var(--blue); background: var(--blue-soft); }
-    .mcq-key {
-      width: 24px;
-      height: 24px;
-      border-radius: 3px;
-      background: #E2E8F0;
-      font-weight: 800;
-      font-size: 0.78rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .mcq-opt.correct { background: var(--green-soft); border-color: #16A34A; color: #14532D; font-weight: 700; }
-    .mcq-opt.correct .mcq-key { background: #16A34A; color: #FFF; }
-    .mcq-opt.wrong { background: var(--red-soft); border-color: var(--red); color: #7F1D1D; }
-    .mcq-opt.wrong .mcq-key { background: var(--red); color: #FFF; }
-    .mcq-exp {
-      display: none;
-      margin-top: 12px;
-      padding: 12px;
-      background: #F8FAFC;
-      border: 1px solid #BFDBFE;
-      border-left: 4px solid var(--blue);
-      border-radius: 4px;
-      font-size: 0.88rem;
-    }
-    .mcq-exp.show { display: block; }
+        .btn-glass:hover {
+            background: white;
+            color: #881337;
+        }
 
-    /* PDF Download Card */
-    .pdf-card {
-      background: #FFF;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--blue);
-      border-radius: 6px;
-      padding: 18px;
-      margin: 18px 0;
-    }
-    .pdf-meta {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 8px;
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 10px;
-      margin: 12px 0;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-    .pdf-meta strong { display: block; color: var(--text); font-size: 0.88rem; }
-    .btn-green-dl {
-      display: block;
-      width: 100%;
-      text-align: center;
-      padding: 11px;
-      background: var(--green);
-      color: #FFF;
-      border: none;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      cursor: pointer;
-    }
-    .btn-green-dl:hover { background: #2E7D32; }
+        /* FLIPKART MEGA SEARCH BAR */
+        .search-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
 
-    /* Sandboxed Ad Wrapper */
-    .ad-banner-wrap {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 6px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-    }
-    .ad-label-mini {
-      font-size: 0.68rem;
-      color: #94A3B8;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 6px;
-    }
+        .search-wrapper input {
+            width: 100%;
+            padding: 11px 45px 11px 16px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            font-size: 0.9rem;
+            background: #ffffff;
+            color: #1c1917;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
 
-    /* Sidebar */
-    .sidebar { display: flex; flex-direction: column; gap: 16px; }
-    .side-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 18px;
-      box-shadow: var(--shadow-sm);
-    }
-    .side-card h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 800; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-    .side-list { list-style: none; margin: 0; padding: 0; }
-    .side-list li { padding: 8px 0; border-bottom: 1px solid #F1F5F9; font-size: 0.88rem; cursor: pointer; }
-    .side-list li:last-child { border-bottom: none; }
-    .side-list li:hover { color: var(--blue); }
-    .social-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
-    .soc-btn {
-      padding: 8px;
-      border-radius: 4px;
-      text-align: center;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-decoration: none;
-      color: #FFF;
-    }
-    .soc-fb { background: #1877F2; }
-    .soc-ig { background: #E1306C; }
+        .search-wrapper button {
+            position: absolute;
+            right: 6px;
+            background: var(--grad-main);
+            color: white;
+            border: none;
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
 
-    /* Footer */
-    .footer { background: #172337; color: #CBD5E1; padding: 38px 0 22px; margin-top: 34px; }
-    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 24px; padding-bottom: 22px; border-bottom: 1px solid #2D3B4E; }
-    .footer h4 { margin: 0 0 10px; color: #878787; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
-    .footer ul { list-style: none; margin: 0; padding: 0; }
-    .footer li { margin-bottom: 7px; }
-    .foot-link { background: none; border: none; color: #FFF; padding: 0; font-size: 0.86rem; cursor: pointer; }
-    .foot-link:hover { text-decoration: underline; color: var(--yellow); }
-    .footer-bottom { text-align: center; font-size: 0.82rem; color: #9CA3AF; padding-top: 16px; }
+        /* FLIPKART HORIZONTAL CATEGORY PILLS */
+        .category-strip {
+            background: white;
+            padding: 10px 16px;
+            border-bottom: 1px solid #e7e5e4;
+            overflow-x: auto;
+            white-space: nowrap;
+            scrollbar-width: none;
+        }
 
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #0F172A;
-      color: #FFF;
-      padding: 12px 18px;
-      border-radius: 6px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      box-shadow: var(--shadow-md);
-      display: none;
-      z-index: 200;
-    }
-    .toast.show { display: block; }
+        .category-strip::-webkit-scrollbar {
+            display: none;
+        }
 
-    @media (max-width: 960px) {
-      .main-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 768px) {
-      .notes-grid { grid-template-columns: 1fr; }
-      .topbar-inner { flex-wrap: wrap; }
-      .search-bar { order: 3; max-width: 100%; width: 100%; }
-      .menu-btn { display: inline-flex; }
-      .nav-tabs { display: none; order: 4; width: 100%; flex-direction: column; align-items: stretch; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.15); }
-      .nav-tabs.open { display: flex; }
-      .hero-card { flex-direction: column; align-items: flex-start; padding: 18px; }
-      .hero-actions { width: 100%; }
-    }
-  </style>
+        .cat-pill {
+            display: inline-block;
+            padding: 6px 16px;
+            margin-right: 8px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            background: #f5f5f4;
+            color: #44403c;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: 0.2s;
+        }
+
+        .cat-pill.active, .cat-pill:hover {
+            background: #fff1f2;
+            color: #be123c;
+            border-color: #fda4af;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        /* STUDY IQ PREMIUM HERO SLIDER / BANNER */
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .hero-main {
+            background: var(--grad-dark);
+            border-radius: 16px;
+            padding: 26px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 5px solid #f59e0b;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-badge {
+            background: var(--grad-gold);
+            color: #1c1917;
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 4px 12px;
+            border-radius: 6px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .hero-main h1 {
+            font-size: 1.65rem;
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 10px;
+        }
+
+        .hero-main p {
+            font-size: 0.9rem;
+            color: #d6d3d1;
+            margin-bottom: 18px;
+            max-width: 550px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .btn-primary {
+            background: var(--grad-main);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 14px rgba(194, 65, 12, 0.4);
+        }
+
+        .btn-outline {
+            background: rgba(255,255,255,0.1);
+            color: #fde68a;
+            border: 1px solid #f59e0b;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+        }
+
+        /* HERO SIDE CARD (Stats & Quick Notice) */
+        .hero-side {
+            background: var(--grad-card);
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid #fde68a;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .stats-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 12px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #fed7aa;
+        }
+
+        .stat-box h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #be123c;
+        }
+
+        .stat-box span {
+            font-size: 0.72rem;
+            color: var(--text-sub);
+            font-weight: 600;
+        }
+
+        /* SECTION HEADINGS */
+        .sec-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 26px 0 14px 0;
+        }
+
+        .sec-header h2 {
+            font-size: 1.2rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sec-header h2::before {
+            content: '';
+            width: 5px;
+            height: 22px;
+            background: var(--grad-main);
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .sec-link {
+            color: #c2410c;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        /* ADDA247 EXAM HUB GRID */
+        .exam-hub {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+            gap: 14px;
+        }
+
+        .hub-card {
+            background: white;
+            border-radius: 14px;
+            padding: 18px 14px;
+            text-align: center;
+            border: 1px solid #e7e5e4;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.25s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hub-card:hover {
+            transform: translateY(-5px);
+            border-color: #ea580c;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hub-icon {
+            width: 52px;
+            height: 52px;
+            margin: 0 auto 12px auto;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #fff1f2 0%, #ffedd5 100%);
+            color: #be123c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+        }
+
+        .hub-card h3 {
+            font-size: 0.98rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .hub-card p {
+            font-size: 0.76rem;
+            color: var(--text-sub);
+            margin-bottom: 10px;
+        }
+
+        .hub-tag {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #c2410c;
+            background: #ffedd5;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+
+        /* ADSTERRA CLEAN AD CONTAINERS */
+        .ad-wrapper {
+            background: #ffffff;
+            border: 1px solid #e7e5e4;
+            border-radius: 12px;
+            padding: 12px;
+            margin: 24px 0;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .ad-tag {
+            display: block;
+            font-size: 0.65rem;
+            color: #a8a29e;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .ad-center-300 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 250px;
+            overflow: hidden;
+        }
+
+        /* DRISHTI IAS EDITORIAL + INTERACTIVE DAILY QUIZ */
+        .editorial-quiz-grid {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 18px;
+        }
+
+        @media (max-width: 900px) {
+            .editorial-quiz-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .drishti-panel {
+            background: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow-sm);
+            border-top: 4px solid #be123c;
+        }
+
+        .article-row {
+            padding: 14px 0;
+            border-bottom: 1px solid #f5f5f4;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .article-row:last-child {
+            border-bottom: none;
+        }
+
+        .art-meta {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #ea580c;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+            display: block;
+        }
+
+        .article-row h4 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+            line-height: 1.35;
+        }
+
+        .article-row p {
+            font-size: 0.8rem;
+            color: var(--text-sub);
+        }
+
+        .btn-read {
+            background: #fff1f2;
+            color: #be123c;
+            padding: 7px 14px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        /* INTERACTIVE QUIZ BOX */
+        .quiz-panel {
+            background: var(--grad-dark);
+            color: white;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow-lg);
+            border-top: 4px solid #f59e0b;
+        }
+
+        .quiz-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+        }
+
+        .quiz-header h3 {
+            font-size: 1.05rem;
+            color: #fbbf24;
+        }
+
+        .quiz-q {
+            font-size: 0.92rem;
+            font-weight: 600;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .quiz-opt {
+            display: block;
+            width: 100%;
+            text-align: left;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: 0.2s;
+        }
+
+        .quiz-opt:hover {
+            background: rgba(245, 158, 11, 0.25);
+            border-color: #f59e0b;
+        }
+
+        .quiz-opt.correct {
+            background: #15803d !important;
+            border-color: #4ade80 !important;
+        }
+
+        .quiz-opt.wrong {
+            background: #b91c1c !important;
+            border-color: #f87171 !important;
+        }
+
+        .quiz-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 12px;
+            font-size: 0.82rem;
+        }
+
+        .next-q-btn {
+            background: var(--grad-gold);
+            color: #1c1917;
+            border: none;
+            padding: 7px 14px;
+            border-radius: 6px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        /* FLIPKART STYLE MEGA PDF & BOOK STORE GRID */
+        .store-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 16px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid #e7e5e4;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: 0.25s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .prod-thumb {
+            height: 115px;
+            background: var(--grad-main);
+            color: white;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .prod-thumb.alt-1 {
+            background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%);
+        }
+
+        .prod-thumb.alt-2 {
+            background: linear-gradient(135deg, #881337 0%, #e11d48 100%);
+        }
+
+        .prod-thumb.alt-3 {
+            background: linear-gradient(135deg, #78350f 0%, #d97706 100%);
+        }
+
+        .discount-tag {
+            background: #fef08a;
+            color: #854d0e;
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 4px;
+            width: fit-content;
+        }
+
+        .prod-body {
+            padding: 14px;
+        }
+
+        .prod-body h4 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            line-height: 1.3;
+        }
+
+        .rating-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 8px;
+            font-size: 0.75rem;
+        }
+
+        .star-badge {
+            background: #15803d;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        .prod-desc {
+            font-size: 0.78rem;
+            color: var(--text-sub);
+            margin-bottom: 12px;
+        }
+
+        .price-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .price-free {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #15803d;
+        }
+
+        .price-old {
+            font-size: 0.8rem;
+            text-decoration: line-through;
+            color: #a8a29e;
+        }
+
+        .btn-download {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: var(--grad-main);
+            color: white;
+            padding: 9px;
+            border-radius: 8px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        /* STUDY IQ VIDEO LECTURE SHOWCASE */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+        }
+
+        .video-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e7e5e4;
+        }
+
+        .video-banner {
+            height: 145px;
+            background: var(--grad-dark);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            position: relative;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .play-circle {
+            width: 46px;
+            height: 46px;
+            background: var(--grad-main);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            box-shadow: 0 0 0 6px rgba(234, 88, 12, 0.3);
+        }
+
+        .video-info {
+            padding: 14px;
+        }
+
+        .video-info h4 {
+            font-size: 0.92rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .video-info span {
+            font-size: 0.75rem;
+            color: var(--text-sub);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #1c1917;
+            color: #d6d3d1;
+            padding: 32px 16px;
+            margin-top: 35px;
+            border-top: 4px solid #ea580c;
+        }
+
+        .footer-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+        }
+
+        .footer-grid h3 {
+            color: #fbbf24;
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-grid p, .footer-grid a {
+            font-size: 0.82rem;
+            color: #a8a29e;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        /* MOBILE APP BOTTOM NAVIGATION */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            display: flex;
+            justify-content: space-around;
+            padding: 9px 0;
+            box-shadow: 0 -4px 16px rgba(0,0,0,0.1);
+            z-index: 1000;
+            border-top: 1px solid #fed7aa;
+        }
+
+        .nav-link {
+            text-align: center;
+            color: #78716c;
+            text-decoration: none;
+            font-size: 0.72rem;
+            font-weight: 600;
+        }
+
+        .nav-link.active, .nav-link:hover {
+            color: #be123c;
+        }
+
+        .nav-link i {
+            display: block;
+            font-size: 1.15rem;
+            margin-bottom: 2px;
+        }
+    </style>
 </head>
 <body>
 
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand" id="brandHomeBtn" role="button" tabindex="0">
-        <div class="brand-logo">GK</div>
-        <div class="brand-text">
-          <span class="brand-name">Gk Sharma</span>
-          <span class="brand-sub">Official Study Portal</span>
-        </div>
-      </div>
-
-      <div class="search-bar">
-        <input id="searchInput" type="search" placeholder="Search SSC, Railway, Banking, Maths, Polity, PDFs..." aria-label="Search study notes" />
-        <button id="searchBtn" type="button" aria-label="Search">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        </button>
-      </div>
-
-      <button id="menuToggleBtn" class="menu-btn" type="button" aria-label="Toggle Menu">
-        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-
-      <nav class="nav-tabs" id="navTabs">
-        <button class="nav-btn active" data-view="home" type="button">Home</button>
-        <button class="nav-btn" data-view="quiz" type="button">Mock Test (12 Qs)</button>
-        <button class="nav-btn" data-view="pdfs" type="button">PDF Vault</button>
-        <button class="nav-btn" data-view="saved" type="button">Saved <span class="nav-badge" id="savedCount">0</span></button>
-      </nav>
-    </div>
-  </header>
-
-  <div class="cat-strip">
-    <div class="container cat-list">
-      <button class="cat-btn active" data-cat="All" type="button">
-        <span class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>
-        <span>All Notes</span>
-      </button>
-      <button class="cat-btn" data-cat="Current Affairs" type="button">
-        <span class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <span>Current Affairs</span>
-      </button>
-      <button class="cat-btn" data-cat="GK/GS" type="button">
-        <span class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
-        <span>GK / GS</span>
-      </button>
-      <button class="cat-btn" data-cat="Maths" type="button">
-        <span class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="12" y1="8" x2="12" y2="16"/></svg></span>
-        <span>Maths</span>
-      </button>
-      <button class="cat-btn" data-cat="Reasoning" type="button">
-        <span class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-        <span>Reasoning</span>
-      </button>
-      <button class="cat-btn" data-cat="PDF Notes" type="button">
-        <span class="cat-ico"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
-        <span>PDF Notes</span>
-      </button>
-    </div>
-  </div>
-
-  <div class="ticker-bar">
-    <div class="container ticker-inner">
-      <span class="ticker-tag">Live Updates</span>
-      <span>SSC CGL, RRB NTPC, Banking &amp; School Board ke daily free notes, mock quizzes aur printable PDFs — by Guddu Sharma</span>
-    </div>
-  </div>
-
-  <div class="container">
-    <section class="hero-card" id="heroBanner">
-      <div>
-        <span class="hero-pill">100% Free Study Portal • By Guddu Sharma</span>
-        <h1>Crack SSC, Railway, Banking &amp; School Exams Faster</h1>
-        <p>Topic-wise revision notes, solved previous-year MCQs with instant explanations, aur printable PDFs ek hi jagah.</p>
-        <div class="hero-stats">
-          <span>8 Complete Modules</span>
-          <span>12-Question Mock Test</span>
-          <span>Instant Printable PDFs</span>
-        </div>
-      </div>
-      <div class="hero-actions">
-        <button class="btn-primary" id="heroQuizBtn" type="button">Start Timed Mock Test</button>
-        <button class="btn-orange" id="heroPdfBtn" type="button">Open Free PDF Vault</button>
-      </div>
-    </section>
-
-    <div class="exam-strip" id="examStrip">
-      <span class="exam-label">Select Target Exam:</span>
-      <button class="exam-pill active" data-exam="All" type="button">All Exams</button>
-      <button class="exam-pill" data-exam="SSC" type="button">SSC (CGL / CHSL / MTS)</button>
-      <button class="exam-pill" data-exam="Railway" type="button">Railway (NTPC / Group D)</button>
-      <button class="exam-pill" data-exam="Banking" type="button">Banking (IBPS / SBI)</button>
-      <button class="exam-pill" data-exam="School" type="button">School Boards (Class 8–10)</button>
+    <!-- TOP BREAKING TICKER -->
+    <div class="news-ticker">
+        <span class="ticker-badge">LATEST UPDATE</span>
+        <marquee behavior="scroll" direction="left">
+            🔥 RRB NTPC Graduate & Undergraduate 2026 Crash Course PDF Uploaded | SSC CGL & CHSL Tier-1 Practice Sets | JSSC & JPSC Jharkhand GK Special Notes | Class 1 to 10 All Subject Worksheets Free Download!
+        </marquee>
     </div>
 
-    <div class="main-grid">
-      <main id="mainArea"></main>
-
-      <aside class="sidebar">
-        <div class="side-card">
-          <h3>Gk Sharma Official</h3>
-          <p style="margin:0 0 10px; font-size:0.87rem; color:var(--muted);">Curated by <strong>Guddu Sharma</strong> for competitive &amp; school exam aspirants.</p>
-          <button class="btn-primary" id="sideContactBtn" type="button" style="width:100%; padding:9px;">Ask Doubt / Request Notes</button>
-          <div class="social-links">
-            <a class="soc-btn soc-fb" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook Page</a>
-            <a class="soc-btn soc-ig" href="https://www.instagram.com/gk_sharmaa" target="_blank" rel="noopener">Instagram</a>
-          </div>
+    <!-- MEGA HEADER -->
+    <header>
+        <div class="header-inner">
+            <div class="nav-top">
+                <div class="logo-area">
+                    <div class="logo-icon">GK</div>
+                    <div class="logo-text">
+                        <h2>GK SHARMA</h2>
+                        <span>SSC • Railway • Banking • School Portal</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <a href="https://www.facebook.com" target="_blank" class="btn-glass">
+                        <i class="fa-brands fa-facebook"></i> 9.1K+
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" class="btn-glass">
+                        <i class="fa-brands fa-instagram"></i> Follow
+                    </a>
+                </div>
+            </div>
+            <div class="search-wrapper">
+                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search RRB NTPC, SSC CGL, IBPS Banking, JSSC, Class 10 Maths PDF...">
+                <button onclick="searchPortal()"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
         </div>
+    </header>
 
-        <div class="ad-banner-wrap">
-          <span class="ad-label-mini">Sponsored</span>
-          <iframe id="adsterraBox" title="Sponsored Ad" width="300" height="250" frameborder="0" scrolling="no" style="border:none;overflow:hidden;"></iframe>
-        </div>
-
-        <div class="side-card">
-          <h3>Trending Study Notes</h3>
-          <ul class="side-list" id="trendingList"></ul>
-        </div>
-
-        <div class="side-card">
-          <h3>Your Practice Score</h3>
-          <p id="quizScoreBox" style="margin:0 0 10px; font-size:0.9rem; color:var(--muted);">Attempt MCQs in any note or the Mock Test tab to track your score.</p>
-          <button id="resetScoreBtn" type="button" style="background:var(--bg);border:1px solid var(--border);padding:6px 12px;border-radius:4px;font-size:0.8rem;font-weight:700;cursor:pointer;width:100%;">Reset Practice Progress</button>
-        </div>
-      </aside>
+    <!-- FLIPKART STYLE FILTER PILLS -->
+    <div class="category-strip">
+        <span class="cat-pill active" onclick="filterByCategory('all', this)">🔥 All Courses & PDFs</span>
+        <span class="cat-pill" onclick="filterByCategory('railway', this)">🚆 Railway (RRB)</span>
+        <span class="cat-pill" onclick="filterByCategory('ssc', this)">🏛️ SSC Exams</span>
+        <span class="cat-pill" onclick="filterByCategory('banking', this)">🏦 Banking (IBPS/SBI)</span>
+        <span class="cat-pill" onclick="filterByCategory('state', this)">🗺️ State (JSSC/JPSC)</span>
+        <span class="cat-pill" onclick="filterByCategory('school', this)">📚 Class 1–10 Tuition</span>
     </div>
-  </div>
 
-  <footer class="footer">
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>About Gk Sharma</h4>
-          <p style="margin:0; font-size:0.86rem; line-height:1.6;">Free educational website by <strong>Guddu Sharma</strong> providing structured study notes, interactive MCQs, and revision PDFs for SSC, Railway, Banking &amp; School exams.</p>
+
+        <!-- STUDY IQ STYLE HERO SECTION -->
+        <div class="hero-grid">
+            <div class="hero-main">
+                <span class="hero-badge">⚡ 2026 EXAM SPECIAL EDITION</span>
+                <h1>Crack SSC, Railway, Banking & Board Exams with Smart Notes</h1>
+                <p>Daily Current Affairs, Previous Year Question Banks, Short-Trick Formula Sheets, aur Class 1–10 Complete Study Material — 100% Free & Student-Friendly.</p>
+                <div class="hero-cta-group">
+                    <a href="#pdf-store" class="btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download Free PDFs</a>
+                    <a href="#live-quiz" class="btn-outline"><i class="fa-solid fa-bolt"></i> Play Daily GK Quiz</a>
+                </div>
+            </div>
+
+            <div class="hero-side">
+                <div>
+                    <h4 style="font-size: 0.95rem; color: #881337; margin-bottom: 10px; font-weight: 800;">
+                        <i class="fa-solid fa-award"></i> GK Sharma Community Stats
+                    </h4>
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <h3>11K+</h3>
+                            <span>Social Followers</span>
+                        </div>
+                        <div class="stat-box">
+                            <h3>250+</h3>
+                            <span>Free Study PDFs</span>
+                        </div>
+                        <div class="stat-box">
+                            <h3>6+ Yrs</h3>
+                            <span>Teaching Exp.</span>
+                        </div>
+                        <div class="stat-box">
+                            <h3>100%</h3>
+                            <span>Exam Oriented</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#video-hub" style="text-align:center; background:#fff1f2; color:#be123c; padding:8px; border-radius:8px; font-size:0.8rem; font-weight:700; text-decoration:none;">
+                    🎥 Watch Latest Concept Classes →
+                </a>
+            </div>
         </div>
-        <div>
-          <h4>Categories</h4>
-          <ul>
-            <li><button class="foot-link" data-foot-cat="Current Affairs" type="button">Current Affairs</button></li>
-            <li><button class="foot-link" data-foot-cat="GK/GS" type="button">GK / GS</button></li>
-            <li><button class="foot-link" data-foot-cat="Maths" type="button">Maths</button></li>
-            <li><button class="foot-link" data-foot-cat="Reasoning" type="button">Reasoning</button></li>
-            <li><button class="foot-link" data-foot-cat="PDF Notes" type="button">PDF Notes</button></li>
-          </ul>
+
+        <!-- ADDA247 EXAM HUB -->
+        <div class="sec-header">
+            <h2>Target Exam & Study Categories</h2>
+            <a href="#pdf-store" class="sec-link">Explore All →</a>
         </div>
-        <div>
-          <h4>Legal &amp; Support</h4>
-          <ul>
-            <li><button class="foot-link" data-page="about" type="button">About Us</button></li>
-            <li><button class="foot-link" data-page="privacy" type="button">Privacy Policy</button></li>
-            <li><button class="foot-link" data-page="disclaimer" type="button">Disclaimer</button></li>
-            <li><button class="foot-link" data-page="contact" type="button">Contact Us</button></li>
-          </ul>
+        <div class="exam-hub">
+            <div class="hub-card searchable" data-cat="railway" onclick="filterByCategory('railway', document.querySelectorAll('.cat-pill')[1])">
+                <div class="hub-icon"><i class="fa-solid fa-train-subway"></i></div>
+                <h3>Railway (RRB)</h3>
+                <p>NTPC, ALP, Technician, Group D</p>
+                <span class="hub-tag">45+ Notes & PYQs</span>
+            </div>
+            <div class="hub-card searchable" data-cat="ssc" onclick="filterByCategory('ssc', document.querySelectorAll('.cat-pill')[2])">
+                <div class="hub-icon"><i class="fa-solid fa-landmark"></i></div>
+                <h3>SSC Exams</h3>
+                <p>CGL, CHSL, MTS, CPO, GD</p>
+                <span class="hub-tag">60+ Practice Sets</span>
+            </div>
+            <div class="hub-card searchable" data-cat="banking" onclick="filterByCategory('banking', document.querySelectorAll('.cat-pill')[3])">
+                <div class="hub-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <h3>Banking & Insurance</h3>
+                <p>IBPS PO/Clerk, SBI, RRB</p>
+                <span class="hub-tag">Quant & Reasoning</span>
+            </div>
+            <div class="hub-card searchable" data-cat="state" onclick="filterByCategory('state', document.querySelectorAll('.cat-pill')[4])">
+                <div class="hub-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <h3>State Exams</h3>
+                <p>JSSC, JPSC, State Police</p>
+                <span class="hub-tag">Jharkhand GK Special</span>
+            </div>
+            <div class="hub-card searchable" data-cat="school" onclick="filterByCategory('school', document.querySelectorAll('.cat-pill')[5])">
+                <div class="hub-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h3>Class 1 to 10</h3>
+                <p>Maths, Science, SST, GK</p>
+                <span class="hub-tag">Worksheets & Revision</span>
+            </div>
+            <div class="hub-card searchable" data-cat="all" onclick="location.href='#editorial-section'">
+                <div class="hub-icon"><i class="fa-solid fa-newspaper"></i></div>
+                <h3>Current Affairs</h3>
+                <p>Daily, Weekly & Monthly</p>
+                <span class="hub-tag">Updated Daily</span>
+            </div>
         </div>
-      </div>
-      <div class="footer-bottom">
-        &#169; 2026 Gk Sharma • Guddu Sharma (guddusharma7632@gmail.com)
-      </div>
+
+        <!-- ADSTERRA SLOT 1: 300x250 DISPLAY BANNER -->
+        <div class="ad-wrapper">
+            <span class="ad-tag">Sponsored Advertisement</span>
+            <div class="ad-center-300">
+                <script>
+                  atOptions = {
+                    'key' : 'e071c5ceae718ee666500eb980b95fdb',
+                    'format' : 'iframe',
+                    'height' : 250,
+                    'width' : 300,
+                    'params' : {}
+                  };
+                </script>
+                <script data-cfasync="false" src="https://bicea.org/22/e071c5ceae718ee666500eb980b95fdb"></script>
+            </div>
+        </div>
+
+        <!-- DRISHTI IAS EDITORIAL + INTERACTIVE QUIZ -->
+        <div class="sec-header" id="editorial-section">
+            <h2>Daily Current Affairs, Editorial & Live Quiz</h2>
+            <span class="sec-link">2026 Edition</span>
+        </div>
+
+        <div class="editorial-quiz-grid">
+            <!-- Left: Drishti IAS Style Articles -->
+            <div class="drishti-panel">
+                <div class="article-row searchable" data-cat="all">
+                    <div>
+                        <span class="art-meta">📌 National & International • Today</span>
+                        <h4>Top 20 Daily Current Affairs One-Liners (Hindi + English)</h4>
+                        <p>Important appointments, summits, sports awards & government schemes for RRB & SSC.</p>
+                    </div>
+                    <a href="#pdf-store" class="btn-read">Read Capsule</a>
+                </div>
+                <div class="article-row searchable" data-cat="ssc">
+                    <div>
+                        <span class="art-meta">📜 Static GK & History</span>
+                        <h4>Ancient & Modern Indian History: Most Repeated 100 Questions</h4>
+                        <p>Harappa civilization se lekar 1947 tak ke exam-oriented crisp notes.</p>
+                    </div>
+                    <a href="#pdf-store" class="btn-read">Read Notes</a>
+                </div>
+                <div class="article-row searchable" data-cat="state">
+                    <div>
+                        <span class="art-meta">🗺️ Jharkhand & Geography</span>
+                        <h4>Indian Geography & Jharkhand General Knowledge Master Digest</h4>
+                        <p>Rivers, national parks, minerals & JSSC/JPSC high-yield facts.</p>
+                    </div>
+                    <a href="#pdf-store" class="btn-read">Read Notes</a>
+                </div>
+                <div class="article-row searchable" data-cat="banking">
+                    <div>
+                        <span class="art-meta">💹 Economy & Banking Awareness</span>
+                        <h4>RBI Monetary Policy, Repo Rate & Banking Terms Simplified</h4>
+                        <p>IBPS PO, Clerk aur SBI exams ke liye complete financial awareness.</p>
+                    </div>
+                    <a href="#pdf-store" class="btn-read">Read Notes</a>
+                </div>
+            </div>
+
+            <!-- Right: Working Interactive Quiz -->
+            <div class="quiz-panel" id="live-quiz">
+                <div class="quiz-header">
+                    <h3><i class="fa-solid fa-brain"></i> Live GK & GS Booster Quiz</h3>
+                    <span id="quizScore" style="background:#ea580c; padding:3px 10px; border-radius:12px; font-size:0.78rem; font-weight:700;">Score: 0</span>
+                </div>
+                <div id="quizContainer">
+                    <p class="quiz-q" id="questionText">Loading question...</p>
+                    <div id="optionsBox"></div>
+                </div>
+                <div class="quiz-footer">
+                    <span id="quizFeedback" style="color:#fde68a; font-weight:600;">Select an answer</span>
+                    <button class="next-q-btn" onclick="nextQuestion()">Next Question →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FLIPKART STYLE MEGA PDF & STUDY STORE -->
+        <div class="sec-header" id="pdf-store">
+            <h2>Flipkart-Style Free PDF & Revision Booklet Store</h2>
+            <span class="sec-link">Instant Download</span>
+        </div>
+
+        <div class="store-grid">
+            <!-- Card 1 -->
+            <div class="product-card searchable" data-cat="railway">
+                <div>
+                    <div class="prod-thumb">
+                        <span class="discount-tag">100% FREE • TRENDING</span>
+                        <h3>RRB NTPC & ALP 2026 Brahmastra</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>Railway General Science & GK 1000+ PYQ Bank</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">4.9 ★</span>
+                            <span>(2,450 Students)</span>
+                        </div>
+                        <p class="prod-desc">Physics, Chemistry, Biology & Static GK solved papers with crisp explanations.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹199</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="product-card searchable" data-cat="ssc">
+                <div>
+                    <div class="prod-thumb alt-1">
+                        <span class="discount-tag">SSC SPECIAL</span>
+                        <h3>SSC CGL / CHSL Maths & GS Tonic</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>Complete Arithmetic & Advance Maths Formula Book</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">4.8 ★</span>
+                            <span>(1,890 Students)</span>
+                        </div>
+                        <p class="prod-desc">Trigonometry, Geometry, Percentage & Profit-Loss short tricks in Hindi & English.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹249</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="product-card searchable" data-cat="school">
+                <div>
+                    <div class="prod-thumb alt-2">
+                        <span class="discount-tag">SCHOOL TUITION</span>
+                        <h3>Class 1 to 10 All-In-One Worksheets</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>Maths, Science & Social Studies Chapter Revision Pack</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">5.0 ★</span>
+                            <span>(1,320 Parents & Students)</span>
+                        </div>
+                        <p class="prod-desc">Step-by-step practice worksheets, NCERT key points & exam revision booklets.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹149</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="product-card searchable" data-cat="banking">
+                <div>
+                    <div class="prod-thumb alt-3">
+                        <span class="discount-tag">IBPS & SBI</span>
+                        <h3>Banking Awareness & DI Booster</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>6 Months Current Affairs + Financial Awareness PDF</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">4.8 ★</span>
+                            <span>(980 Aspirants)</span>
+                        </div>
+                        <p class="prod-desc">Complete coverage of RBI circulars, Union Budget, Economic Survey & Puzzle tricks.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹299</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADSTERRA SLOT 2: NATIVE BANNER -->
+        <div class="ad-wrapper">
+            <span class="ad-tag">Recommended Study Resources</span>
+            <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/b00a5a947f83e6495e69aadf5d4c7f00"></script>
+            <div id="container-b00a5a947f83e6495e69aadf5d4c7f00"></div>
+        </div>
+
+        <!-- STUDY IQ VIDEO CLASSES SECTION -->
+        <div class="sec-header" id="video-hub">
+            <h2>StudyIQ-Style Concept Video Classes</h2>
+            <a href="https://www.facebook.com" target="_blank" class="sec-link">Watch on Page →</a>
+        </div>
+        <div class="video-grid">
+            <div class="video-card searchable" data-cat="all">
+                <div class="video-banner">
+                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                    <strong>Current Affairs Burning Issues 2026</strong>
+                </div>
+                <div class="video-info">
+                    <h4>Complete Monthly Current Affairs Marathon</h4>
+                    <span><i class="fa-regular fa-eye"></i> GK Sharma Official • All Competitive Exams</span>
+                </div>
+            </div>
+            <div class="video-card searchable" data-cat="railway">
+                <div class="video-banner" style="background: linear-gradient(135deg, #450a0a, #991b1b);">
+                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                    <strong>RRB NTPC & SSC History Special</strong>
+                </div>
+                <div class="video-info">
+                    <h4>Indian National Movement (1857–1947) Full Class</h4>
+                    <span><i class="fa-regular fa-eye"></i> GK Sharma Official • Static GK Series</span>
+                </div>
+            </div>
+            <div class="video-card searchable" data-cat="school">
+                <div class="video-banner" style="background: linear-gradient(135deg, #431407, #9a3412);">
+                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                    <strong>Maths Calculation & Short Tricks</strong>
+                </div>
+                <div class="video-info">
+                    <h4>Fast Multiplication, Square & Cube Root Tricks</h4>
+                    <span><i class="fa-regular fa-eye"></i> For School & Competitive Students</span>
+                </div>
+            </div>
+        </div>
+
     </div>
-  </footer>
 
-  <div class="toast" id="toastBox"></div>
+    <!-- MEGA FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>GK SHARMA EDUCATION</h3>
+                <p>Dedicated learning platform for SSC, Railway, Banking, State Exams (JSSC/JPSC) and Class 1–10 school students. Crisp notes, daily current affairs & free PDFs.</p>
+            </div>
+            <div>
+                <h3>Exam Categories</h3>
+                <a href="#pdf-store">Railway RRB NTPC & Group D</a>
+                <a href="#pdf-store">SSC CGL, CHSL & MTS</a>
+                <a href="#pdf-store">IBPS & SBI Banking</a>
+                <a href="#pdf-store">Class 1 to 10 Worksheets</a>
+            </div>
+            <div>
+                <h3>Connect With Us</h3>
+                <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook Page: Gk Sharma (9.1K+)</a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram: @gk_sharmaa</a>
+                <a href="#live-quiz"><i class="fa-solid fa-circle-question"></i> Daily Online GK Quiz</a>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top:24px; padding-top:16px; border-top:1px solid #292524; font-size:0.78rem; color:#78716c;">
+            © 2026 GK Sharma Educational Portal. All Rights Reserved.
+        </div>
+    </footer>
 
-  <script>
-  (function () {
-    /* Load Adsterra safely inside iframe so it never blocks main page */
-    var adFrame = document.getElementById('adsterraBox');
-    if (adFrame) {
-      var adDoc = adFrame.contentWindow || adFrame.contentDocument;
-      if (adDoc.document) adDoc = adDoc.document;
-      adDoc.open();
-      adDoc.write('<!DOCTYPE html><html><body style="margin:0;padding:0;overflow:hidden;"><script>atOptions={"key":"e071c5ceae718ee666500eb980b95fdb","format":"iframe","height":250,"width":300,"params":{}};<\/script><script data-cfasync="false" src="https://bicea.org/22/e071c5ceae718ee666500eb980b95fdb"><\/script></body></html>');
-      adDoc.close();
-    }
+    <!-- APP BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+        <a href="#" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="#editorial-section" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current Affairs</a>
+        <a href="#live-quiz" class="nav-link"><i class="fa-solid fa-bolt"></i>Live Quiz</a>
+        <a href="#pdf-store" class="nav-link"><i class="fa-solid fa-file-pdf"></i>PDF Store</a>
+        <a href="#video-hub" class="nav-link"><i class="fa-solid fa-circle-play"></i>Videos</a>
+    </nav>
 
-    var NOTES = [
-      {
-        id: 'polity-articles',
-        title: 'Indian Constitution: Top 25 Important Articles for SSC & Railway',
-        category: 'GK/GS',
-        exam: 'SSC',
-        rating: '4.9 ★',
-        date: 'Nov 2026',
-        readTime: '5 min read',
-        snippet: 'Fundamental Rights (Art 12-35), DPSP, President powers aur Amendment procedures ek crisp revision table mein.',
-        highlights: [
-          'Article 14: Equality before Law & Equal Protection of Laws.',
-          'Article 17: Abolition of Untouchability (Absolute Right).',
-          'Article 21: Protection of Life and Personal Liberty.',
-          'Article 32: Right to Constitutional Remedies (Heart & Soul of Constitution).'
-        ],
-        table: [
-          ['Article 14', 'Right to Equality', 'SSC CGL / RRB NTPC'],
-          ['Article 21A', 'Right to Education (6–14 yrs)', '86th Amendment 2002'],
-          ['Article 51A', 'Fundamental Duties (11 Duties)', '42nd Amendment 1976'],
-          ['Article 368', 'Constitutional Amendment', 'Part XX']
-        ],
-        mcq: {
-          q: 'Which Article of the Indian Constitution is called the "Heart and Soul of the Constitution" by Dr. B.R. Ambedkar?',
-          opts: ['Article 14', 'Article 19', 'Article 32', 'Article 226'],
-          ans: 2,
-          exp: 'Dr. B.R. Ambedkar described Article 32 (Right to Constitutional Remedies) as the heart and soul of the Constitution.'
-        },
-        pdf: { name: 'Indian-Polity-Top-Articles-GkSharma.pdf', size: 'Printable PDF', cat: 'SSC / Railway / State PCS' }
-      },
-      {
-        id: 'percentage-tricks',
-        title: 'Percentage Short Tricks & Ratio Method for Fast Calculation',
-        category: 'Maths',
-        exam: 'Banking',
-        rating: '4.8 ★',
-        date: 'Nov 2026',
-        readTime: '6 min read',
-        snippet: 'Fraction-to-Percentage table aur successive increase/decrease ke 5-second tricks Banking aur SSC ke liye.',
-        highlights: [
-          '1/6 = 16.66%, 1/7 = 14.28%, 1/8 = 12.5%, 1/9 = 11.11%, 1/11 = 9.09%.',
-          'Successive % change formula: a + b + (ab / 100).',
-          'Price increases by x%, consumption reduction to keep expenditure same = [x / (100 + x)] × 100%.'
-        ],
-        table: [
-          ['1/4', '25%', '1/8 = 12.5%'],
-          ['1/5', '20%', '1/10 = 10%'],
-          ['1/6', '16.67%', '1/12 = 8.33%'],
-          ['1/7', '14.28%', '1/14 = 7.14%']
-        ],
-        mcq: {
-          q: 'If the price of sugar increases by 25%, by what percent should a family reduce consumption so expenditure remains unchanged?',
-          opts: ['15%', '20%', '25%', '30%'],
-          ans: 1,
-          exp: 'Using [x / (100 + x)] × 100 = (25 / 125) × 100 = 20%.'
-        },
-        pdf: { name: 'Percentage-Ratio-Tricks-GkSharma.pdf', size: 'Printable PDF', cat: 'Banking / SSC / Maths' }
-      },
-      {
-        id: 'current-affairs-digest',
-        title: 'Monthly Current Affairs Digest: National, Awards & Science Tech',
-        category: 'Current Affairs',
-        exam: 'Railway',
-        rating: '4.9 ★',
-        date: 'Nov 2026',
-        readTime: '4 min read',
-        snippet: 'Important summits, ISRO missions, sports winners aur government schemes ka one-liner exam capsule.',
-        highlights: [
-          'Union Budget & Economic Survey key allocations for infrastructure and education.',
-          'ISRO space milestones, defence exercises, and international indices.',
-          'Important days, themes, and major national sports awards.'
-        ],
-        table: [
-          ['Science & Tech', 'ISRO & Space Missions', 'High Priority'],
-          ['Economy', 'RBI Repo Rate & GDP Forecast', 'Banking / SSC'],
-          ['Sports', 'Major Tournaments & Winners', 'RRB NTPC / Group D']
-        ],
-        mcq: {
-          q: 'Which organization in India is responsible for monetary policy and repo rate decisions?',
-          opts: ['SEBI', 'NITI Aayog', 'Reserve Bank of India (MPC)', 'NABARD'],
-          ans: 2,
-          exp: 'The Monetary Policy Committee (MPC) of the Reserve Bank of India (RBI) sets the benchmark repo rate.'
-        },
-        pdf: { name: 'Monthly-Current-Affairs-GkSharma.pdf', size: 'Printable PDF', cat: 'Current Affairs / All Exams' }
-      },
-      {
-        id: 'syllogism-coding',
-        title: 'Reasoning: Syllogism & Coding-Decoding Venn Diagram Rules',
-        category: 'Reasoning',
-        exam: 'SSC',
-        rating: '4.8 ★',
-        date: 'Nov 2026',
-        readTime: '5 min read',
-        snippet: 'Either-Or cases, Only a few rules, aur letter-shift coding patterns bina galti solve karne ka tareeka.',
-        highlights: [
-          '"All A are B" means A sits inside B; "Some B are A" is always true.',
-          '"Either-Or" requires: both conclusions individually false, same elements, and complementary pair.',
-          'Memorize EJOTY (5, 10, 15, 20, 25) for instant alphabet position coding.'
-        ],
-        table: [
-          ['All + All', 'Definite Conclusion', '100% True'],
-          ['Some + No', 'Complementary Pair', 'Either-Or Check'],
-          ['EJOTY', 'E=5, J=10, O=15, T=20, Y=25', 'Coding Speed']
-        ],
-        mcq: {
-          q: 'In the EJOTY rule, what is the numerical position of the letter "T" in the English alphabet?',
-          opts: ['18', '19', '20', '21'],
-          ans: 2,
-          exp: 'EJOTY stands for E=5, J=10, O=15, T=20, Y=25. Therefore T is at position 20.'
-        },
-        pdf: { name: 'Reasoning-Syllogism-Notes-GkSharma.pdf', size: 'Printable PDF', cat: 'SSC / Banking / Reasoning' }
-      },
-      {
-        id: 'ncert-science-notes',
-        title: 'Class 8–10 Science & Maths NCERT Revision Formula Sheet',
-        category: 'PDF Notes',
-        exam: 'School',
-        rating: '4.9 ★',
-        date: 'Nov 2026',
-        readTime: '4 min read',
-        snippet: 'School board students aur RRB Technician aspirants ke liye Laws of Motion, Electricity aur Algebra formulas.',
-        highlights: [
-          'Ohm’s Law: V = I × R (Voltage = Current × Resistance).',
-          'Algebraic identities: (a+b)² = a² + 2ab + b²; a² - b² = (a+b)(a-b).',
-          'SI Units: Force (Newton), Work/Energy (Joule), Power (Watt), Electric Charge (Coulomb).'
-        ],
-        table: [
-          ['Force', 'F = m × a', 'Newton (N)'],
-          ['Work Done', 'W = F × d', 'Joule (J)'],
-          ['Ohm Law', 'V = I × R', 'Volt / Ampere / Ohm']
-        ],
-        mcq: {
-          q: 'What is the SI unit of Electric Power?',
-          opts: ['Joule', 'Watt', 'Coulomb', 'Ohm'],
-          ans: 1,
-          exp: 'Watt (W) is the SI unit of Power (1 Watt = 1 Joule per second).'
-        },
-        pdf: { name: 'NCERT-Science-Maths-Formulas-GkSharma.pdf', size: 'Printable PDF', cat: 'School Boards / RRB' }
-      },
-      {
-        id: 'indian-history-gandhi',
-        title: 'Modern Indian History: 1857 Revolt to 1947 Freedom Timeline',
-        category: 'GK/GS',
-        exam: 'Railway',
-        rating: '4.9 ★',
-        date: 'Nov 2026',
-        readTime: '6 min read',
-        snippet: 'INC sessions, Partition of Bengal, Non-Cooperation, Civil Disobedience aur Quit India Movement ki full list.',
-        highlights: [
-          '1885: Indian National Congress founded in Bombay (W.C. Bonnerjee first President).',
-          '1905: Partition of Bengal & Swadeshi Movement.',
-          '1919: Jallianwala Bagh Massacre (13 April) & Rowlatt Act.',
-          '1942: Quit India Movement ("Do or Die" slogan by Mahatma Gandhi).'
-        ],
-        table: [
-          ['1885', 'INC Foundation', 'A.O. Hume / W.C. Bonnerjee'],
-          ['1920', 'Non-Cooperation Movement', 'Mahatma Gandhi'],
-          ['1930', 'Dandi March (Salt Satyagraha)', '12 March – 6 April 1930'],
-          ['1942', 'Quit India Movement', 'August Kranti']
-        ],
-        mcq: {
-          q: 'Who was the first President of the Indian National Congress in 1885?',
-          opts: ['Dadabhai Naoroji', 'W.C. Bonnerjee', 'Badruddin Tyabji', 'Gopal Krishna Gokhale'],
-          ans: 1,
-          exp: 'W.C. Bonnerjee presided over the first session of the INC held in Bombay in December 1885.'
-        },
-        pdf: { name: 'Modern-History-Timeline-GkSharma.pdf', size: 'Printable PDF', cat: 'SSC / Railway / GK' }
-      },
-      {
-        id: 'indian-geography-rivers',
-        title: 'Indian Geography: Himalayan vs Peninsular Rivers & Dams',
-        category: 'GK/GS',
-        exam: 'Railway',
-        rating: '4.8 ★',
-        date: 'Nov 2026',
-        readTime: '5 min read',
-        snippet: 'Ganga, Brahmaputra, Godavari, Krishna aur important multipurpose river valley projects (Hirakud, Bhakra Nangal).',
-        highlights: [
-          'Ganga originates from Gangotri Glacier (Bhagirathi) and meets Alaknanda at Devprayag.',
-          'Godavari is the longest Peninsular river, also known as Dakshin Ganga.',
-          'Hirakud Dam (Odisha) on Mahanadi is the longest earthen dam in India.'
-        ],
-        table: [
-          ['Bhakra Nangal', 'Sutlej River', 'Himachal / Punjab'],
-          ['Hirakud Dam', 'Mahanadi River', 'Odisha'],
-          ['Tehri Dam', 'Bhagirathi River', 'Uttarakhand (Highest Dam)']
-        ],
-        mcq: {
-          q: 'Which river is known as "Dakshin Ganga" (Ganga of the South)?',
-          opts: ['Krishna', 'Kaveri', 'Godavari', 'Narmada'],
-          ans: 2,
-          exp: 'Godavari is the largest peninsular river system in India and is called Dakshin Ganga.'
-        },
-        pdf: { name: 'Indian-Geography-Rivers-Dams-GkSharma.pdf', size: 'Printable PDF', cat: 'RRB NTPC / SSC / Geography' }
-      },
-      {
-        id: 'profit-loss-shortcuts',
-        title: 'Profit, Loss & Discount: Dishonest Dealer & Marked Price Tricks',
-        category: 'Maths',
-        exam: 'SSC',
-        rating: '4.9 ★',
-        date: 'Nov 2026',
-        readTime: '5 min read',
-        snippet: 'CP, SP, MP ratio relation aur successive discount ke most repeated SSC CGL & CHSL questions.',
-        highlights: [
-          'Profit % = [(SP - CP) / CP] × 100; Discount % = [(MP - SP) / MP] × 100.',
-          'CP : MP = (100 - Discount%) : (100 + Profit%).',
-          'Equivalent single discount of x% and y% = x + y - (xy / 100).'
-        ],
-        table: [
-          ['CP : MP Ratio', '(100 - D%) : (100 + P%)', 'Direct Formula'],
-          ['Two Discounts', 'x + y - (xy/100)', 'Net Discount %'],
-          ['False Weight', '(Error / True Weight - Error) × 100', 'Gain %']
-        ],
-        mcq: {
-          q: 'What is the single equivalent discount for two successive discounts of 20% and 10%?',
-          opts: ['30%', '28%', '25%', '22%'],
-          ans: 1,
-          exp: 'Using x + y - (xy/100) = 20 + 10 - (200/100) = 30 - 2 = 28%.'
-        },
-        pdf: { name: 'Profit-Loss-Discount-Tricks-GkSharma.pdf', size: 'Printable PDF', cat: 'SSC CGL / Banking' }
-      }
-    ];
-
-    var EXTRA_MOCK_QS = [
-      {
-        id: 'mock-extra-1',
-        category: 'General Science',
-        q: 'Which vitamin is synthesized in human skin in the presence of sunlight?',
-        opts: ['Vitamin A', 'Vitamin B12', 'Vitamin C', 'Vitamin D'],
-        ans: 3,
-        exp: 'Vitamin D (Calciferol) is produced when ultraviolet rays from sunlight strike the skin.'
-      },
-      {
-        id: 'mock-extra-2',
-        category: 'Banking Awareness',
-        q: 'What does "IFSC" stand for in Indian banking transactions?',
-        opts: ['Indian Financial System Code', 'International Fund Settlement Code', 'Indian Fund Service Center', 'Internal Financial System Check'],
-        ans: 0,
-        exp: 'IFSC stands for Indian Financial System Code, an 11-character alphanumeric code used for NEFT/RTGS/IMPS.'
-      },
-      {
-        id: 'mock-extra-3',
-        category: 'Computer GK',
-        q: 'Which shortcut key is used to permanently delete a file without sending it to the Recycle Bin in Windows?',
-        opts: ['Ctrl + Delete', 'Shift + Delete', 'Alt + Delete', 'Tab + Delete'],
-        ans: 1,
-        exp: 'Pressing Shift + Delete permanently deletes selected files bypassing the Recycle Bin.'
-      },
-      {
-        id: 'mock-extra-4',
-        category: 'Static GK',
-        q: 'Where is the headquarters of ISRO (Indian Space Research Organisation) located?',
-        opts: ['New Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad'],
-        ans: 2,
-        exp: 'ISRO is headquartered in Bengaluru, Karnataka.'
-      }
-    ];
-
-    var state = {
-      view: 'home',
-      category: 'All',
-      exam: 'All',
-      query: '',
-      activeNoteId: null,
-      savedIds: [],
-      quizScore: 0,
-      quizAttempted: 0,
-      quizStatus: {},
-      mockSubmitted: false
-    };
-
-    try {
-      var raw = localStorage.getItem('gksharma_saved');
-      if (raw) state.savedIds = JSON.parse(raw) || [];
-    } catch (e) {}
-
-    var mainArea = document.getElementById('mainArea');
-    var heroBanner = document.getElementById('heroBanner');
-    var examStrip = document.getElementById('examStrip');
-    var savedCountEl = document.getElementById('savedCount');
-    var trendingList = document.getElementById('trendingList');
-    var quizScoreBox = document.getElementById('quizScoreBox');
-    var toastBox = document.getElementById('toastBox');
-    var mockTimer = null;
-    var mockSeconds = 600;
-
-    function showToast(msg) {
-      toastBox.textContent = msg;
-      toastBox.classList.add('show');
-      setTimeout(function () { toastBox.classList.remove('show'); }, 2600);
-    }
-
-    function saveBookmarks() {
-      savedCountEl.textContent = state.savedIds.length;
-      try { localStorage.setItem('gksharma_saved', JSON.stringify(state.savedIds)); } catch (e) {}
-    }
-
-    function toggleBookmark(id) {
-      var idx = state.savedIds.indexOf(id);
-      if (idx === -1) {
-        state.savedIds.push(id);
-        showToast('Note saved to your Bookmarks!');
-      } else {
-        state.savedIds.splice(idx, 1);
-        showToast('Removed from Bookmarks.');
-      }
-      saveBookmarks();
-      render();
-    }
-
-    function updateScoreUI() {
-      if (state.quizAttempted === 0) {
-        quizScoreBox.textContent = 'Attempt MCQs in any note or the Mock Test tab to track your score and accuracy.';
-      } else {
-        var acc = Math.round((state.quizScore / state.quizAttempted) * 100);
-        quizScoreBox.innerHTML = '<strong>Score: ' + state.quizScore + ' / ' + state.quizAttempted + '</strong> (' + acc + '% Accuracy)';
-      }
-    }
-
-    function getFilteredNotes() {
-      return NOTES.filter(function (n) {
-        if (state.view === 'saved' && state.savedIds.indexOf(n.id) === -1) return false;
-        if (state.category !== 'All' && n.category !== state.category) return false;
-        if (state.exam !== 'All' && n.exam !== state.exam) return false;
-        if (state.query) {
-          var q = state.query.toLowerCase();
-          var hay = (n.title + ' ' + n.category + ' ' + n.exam + ' ' + n.snippet).toLowerCase();
-          if (hay.indexOf(q) === -1) return false;
+    <!-- JAVASCRIPT FOR SEARCH, FILTER & INTERACTIVE QUIZ -->
+    <script>
+        // 1. Live Search Function
+        function searchPortal() {
+            let query = document.getElementById('globalSearch').value.toLowerCase();
+            let items = document.querySelectorAll('.searchable');
+            items.forEach(item => {
+                let text = item.innerText.toLowerCase();
+                item.style.display = text.includes(query) ? '' : 'none';
+            });
         }
-        return true;
-      });
-    }
 
-    function generatePrintablePdf(note) {
-      var win = window.open('', '_blank', 'width=850,height=900');
-      if (!win) {
-        showToast('Please allow pop-ups to download/save the PDF.');
-        return;
-      }
-      var tableHtml = note.table.map(function (r) {
-        return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>';
-      }).join('');
-      var html = '<!DOCTYPE html><html><head><title>' + note.pdf.name + '</title>' +
-        '<style>' +
-        'body{font-family:Arial,sans-serif;padding:36px;color:#111;line-height:1.6;max-width:800px;margin:auto;}' +
-        '.hdr{border-bottom:3px solid #2874F0;padding-bottom:12px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;}' +
-        '.brand{font-size:22px;font-weight:900;color:#2874F0;}' +
-        '.tag{background:#EFF6FF;color:#1E3A8A;padding:4px 10px;border-radius:4px;font-size:12px;font-weight:700;}' +
-        'h1{font-size:21px;margin:10px 0;}' +
-        '.box{background:#F8FAFC;border-left:4px solid #2874F0;padding:14px 18px;margin:16px 0;}' +
-        'table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;}' +
-        'th,td{border:1px solid #CBD5E1;padding:9px 12px;text-align:left;}' +
-        'th{background:#EFF6FF;color:#1E3A8A;}' +
-        '.mcq{border:1px solid #CBD5E1;padding:14px;border-radius:6px;margin-top:20px;}' +
-        '.ftr{margin-top:30px;padding-top:10px;border-top:1px solid #CBD5E1;font-size:12px;color:#555;text-align:center;}' +
-        '@media print{.no-print{display:none;}}' +
-        '</style></head><body>' +
-        '<div class="no-print" style="background:#DCFCE7;padding:10px 14px;border-radius:6px;margin-bottom:16px;font-size:14px;font-weight:700;color:#166534;">' +
-        'Tip: Select "Save as PDF" in the Print dialog to save this file on your phone or computer.' +
-        '</div>' +
-        '<div class="hdr"><div><div class="brand">Gk Sharma Study Portal</div><div style="font-size:12px;color:#555;">Curated by Guddu Sharma • Free Exam Revision Notes</div></div><span class="tag">' + note.category + ' • ' + note.exam + '</span></div>' +
-        '<h1>' + note.title + '</h1>' +
-        '<p>' + note.snippet + '</p>' +
-        '<div class="box"><strong>Key Revision Points:</strong><ul>' + note.highlights.map(function (h) { return '<li>' + h + '</li>'; }).join('') + '</ul></div>' +
-        '<table><thead><tr><th>Topic / Rule</th><th>Key Detail</th><th>Exam Focus</th></tr></thead><tbody>' + tableHtml + '</tbody></table>' +
-        '<div class="mcq"><strong>Practice Question:</strong><p>' + note.mcq.q + '</p>' +
-        '<p><strong>Correct Answer:</strong> ' + note.mcq.opts[note.mcq.ans] + '</p>' +
-        '<p><strong>Explanation:</strong> ' + note.mcq.exp + '</p></div>' +
-        '<div class="ftr">© 2026 Gk Sharma • Shared for Free Educational Use</div>' +
-        '<script>window.onload=function(){setTimeout(function(){window.print();},400);};<\/script>' +
-        '</body></html>';
-      win.document.open();
-      win.document.write(html);
-      win.document.close();
-    }
+        // 2. Category Filter Function
+        function filterByCategory(category, element) {
+            document.querySelectorAll('.cat-pill').forEach(pill => pill.classList.remove('active'));
+            if(element) element.classList.add('active');
 
-    function shareOnWhatsApp(title) {
-      var text = 'Free Study Notes & Mock Quiz on Gk Sharma: "' + title + '" — Check it out here: ' + window.location.href;
-      window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(text), '_blank');
-    }
+            let items = document.querySelectorAll('.searchable');
+            items.forEach(item => {
+                let itemCat = item.getAttribute('data-cat');
+                if (category === 'all' || itemCat === category || itemCat === 'all') {
+                    item.style.display = '';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
 
-    function renderTrending() {
-      trendingList.innerHTML = NOTES.slice(0, 5).map(function (n) {
-        return '<li data-open-note="' + n.id + '"><strong>' + n.category + ':</strong> ' + n.title + '</li>';
-      }).join('');
-      trendingList.querySelectorAll('li').forEach(function (li) {
-        li.addEventListener('click', function () {
-          state.activeNoteId = li.getAttribute('data-open-note');
-          state.view = 'reader';
-          render();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      });
-    }
-
-    function bindMcqBox(container, onAnswer) {
-      container.querySelectorAll('.mcq-box').forEach(function (box, bIdx) {
-        var ans = parseInt(box.getAttribute('data-ans'), 10);
-        var qId = box.getAttribute('data-qid') || String(bIdx);
-        var opts = box.querySelectorAll('.mcq-opt');
-        var exp = box.querySelector('.mcq-exp');
-        opts.forEach(function (btn, idx) {
-          btn.addEventListener('click', function () {
-            if (box.getAttribute('data-done') === '1') return;
-            box.setAttribute('data-done', '1');
-            state.quizAttempted++;
-            var ok = idx === ans;
-            if (ok) {
-              btn.classList.add('correct');
-              state.quizScore++;
-            } else {
-              btn.classList.add('wrong');
-              if (opts[ans]) opts[ans].classList.add('correct');
+        // 3. Working Interactive Quiz Data
+        const quizData = [
+            {
+                q: "Q1. भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' (Money Bill) की परिभाषा दी गई है?",
+                options: ["Article 108", "Article 110", "Article 112", "Article 123"],
+                answer: 1
+            },
+            {
+                q: "Q2. रेलवे बोर्ड की पहली महिला अध्यक्ष और CEO कौन बनी थीं?",
+                options: ["जया वर्मा सिन्हा", "सोमा मंडल", "माधबी पुरी बुच", "रेखा शर्मा"],
+                answer: 0
+            },
+            {
+                q: "Q3. भारत में मौद्रिक नीति (Monetary Policy) कौन जारी करता है?",
+                options: ["वित्त मंत्रालय", "SEBI", "भारतीय रिज़र्व बैंक (RBI)", "नीति आयोग"],
+                answer: 2
+            },
+            {
+                q: "Q4. सिंधु घाटी सभ्यता का प्रसिद्ध बंदरगाह स्थल 'लोथल' किस राज्य में स्थित है?",
+                options: ["राजस्थान", "हरियाणा", "गुजरात", "पंजाब"],
+                answer: 2
             }
-            opts.forEach(function (o) { o.disabled = true; });
-            if (exp) exp.classList.add('show');
-            state.quizStatus[qId] = ok ? 'ok' : 'err';
-            updateScoreUI();
-            if (onAnswer) onAnswer(qId, ok);
-          });
-        });
-      });
-    }
+        ];
 
-    function renderNotesGrid(list, headingText) {
-      var cardsHtml = list.length ? list.map(function (n) {
-        var isSaved = state.savedIds.indexOf(n.id) !== -1;
-        return '<article class="note-card">' +
-          '<div class="note-cover" data-open-note="' + n.id + '">' +
-            '<span class="note-tag">FREE • ' + n.exam + '</span>' +
-            '<button class="note-save-btn ' + (isSaved ? 'saved' : '') + '" data-save-id="' + n.id + '" type="button" title="Save Note">' +
-              '<svg width="16" height="16" fill="' + (isSaved ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>' +
-            '</button>' +
-            '<svg width="28" height="28" fill="none" stroke="#2874F0" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>' +
-            '<div class="note-cover-cat">' + n.category + '</div>' +
-          '</div>' +
-          '<div class="note-body">' +
-            '<div class="note-top-row"><span class="note-cat-label">' + n.category + '</span><span class="note-rating">' + n.rating + '</span></div>' +
-            '<h3 class="note-title" data-open-note="' + n.id + '">' + n.title + '</h3>' +
-            '<p class="note-desc">' + n.snippet + '</p>' +
-            '<div class="note-foot"><span>' + n.readTime + '</span><button class="btn-primary" data-open-note="' + n.id + '" type="button" style="padding:6px 12px;font-size:.8rem;">Read &amp; PDF</button></div>' +
-          '</div>' +
-        '</article>';
-      }).join('') : '<div style="padding:30px;text-align:center;grid-column:1/-1;color:var(--muted);">No matching notes found. Try clearing filters or search keywords.</div>';
+        let currentQ = 0;
+        let score = 0;
+        let answered = false;
 
-      mainArea.innerHTML = '<div class="panel"><div class="panel-head"><h2>' + headingText + '</h2><span class="badge-free">100% Free</span></div><div class="notes-grid">' + cardsHtml + '</div></div>';
+        function loadQuiz() {
+            answered = false;
+            document.getElementById('quizFeedback').innerText = "Select an option";
+            let qObj = quizData[currentQ];
+            document.getElementById('questionText').innerText = qObj.q;
+            let optBox = document.getElementById('optionsBox');
+            optBox.innerHTML = "";
 
-      mainArea.querySelectorAll('[data-open-note]').forEach(function (el) {
-        el.addEventListener('click', function (e) {
-          if (e.target.closest('[data-save-id]')) return;
-          state.activeNoteId = el.getAttribute('data-open-note');
-          state.view = 'reader';
-          render();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      });
-      mainArea.querySelectorAll('[data-save-id]').forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          e.stopPropagation();
-          toggleBookmark(btn.getAttribute('data-save-id'));
-        });
-      });
-    }
-
-    function renderReader(noteId) {
-      var n = NOTES.find(function (x) { return x.id === noteId; }) || NOTES[0];
-      var letters = ['A', 'B', 'C', 'D'];
-      var optsHtml = n.mcq.opts.map(function (o, i) {
-        return '<button class="mcq-opt" type="button"><span class="mcq-key">' + letters[i] + '</span><span>' + o + '</span></button>';
-      }).join('');
-      var tableRows = n.table.map(function (r) {
-        return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td></tr>';
-      }).join('');
-
-      mainArea.innerHTML =
-        '<div class="panel reader-wrap">' +
-          '<div class="reader-actions-top">' +
-            '<button class="back-btn" id="backHomeBtn" type="button">&#8592; Back to All Notes</button>' +
-            '<button class="btn-whatsapp" id="shareWaBtn" type="button">Share on WhatsApp</button>' +
-          '</div>' +
-          '<div style="color:var(--blue);font-weight:800;font-size:.82rem;text-transform:uppercase;">' + n.category + ' • ' + n.exam + '</div>' +
-          '<h1 class="reader-title">' + n.title + '</h1>' +
-          '<div class="reader-meta"><span>By <strong>Guddu Sharma</strong></span><span>' + n.date + '</span><span>' + n.readTime + '</span></div>' +
-          '<p>' + n.snippet + '</p>' +
-          '<div class="key-box"><h3>Quick Revision Highlights</h3><ul>' + n.highlights.map(function (h) { return '<li>' + h + '</li>'; }).join('') + '</ul></div>' +
-          '<table class="study-table"><thead><tr><th>Topic / Rule</th><th>Key Detail</th><th>Exam Focus</th></tr></thead><tbody>' + tableRows + '</tbody></table>' +
-          '<div class="mcq-box" data-ans="' + n.mcq.ans + '" data-qid="' + n.id + '">' +
-            '<span class="mcq-tag">Practice Question</span>' +
-            '<p class="mcq-q">' + n.mcq.q + '</p>' +
-            '<div class="mcq-opts">' + optsHtml + '</div>' +
-            '<div class="mcq-exp"><strong>Explanation:</strong> ' + n.mcq.exp + '</div>' +
-          '</div>' +
-          '<div class="pdf-card">' +
-            '<strong style="font-size:1rem;">Download / Print Official PDF Notes</strong>' +
-            '<div class="pdf-meta"><div>File Name<strong>' + n.pdf.name + '</strong></div><div>Format<strong>' + n.pdf.size + '</strong></div><div>Category<strong>' + n.pdf.cat + '</strong></div></div>' +
-            '<button class="btn-green-dl" id="directPdfBtn" type="button">Download / Save as PDF Now</button>' +
-          '</div>' +
-        '</div>';
-
-      document.getElementById('backHomeBtn').addEventListener('click', function () {
-        state.view = 'home';
-        render();
-      });
-      document.getElementById('shareWaBtn').addEventListener('click', function () {
-        shareOnWhatsApp(n.title);
-      });
-      document.getElementById('directPdfBtn').addEventListener('click', function () {
-        generatePrintablePdf(n);
-      });
-      bindMcqBox(mainArea);
-    }
-
-    function renderQuizArena() {
-      var allQs = NOTES.map(function (n) {
-        return { id: n.id, category: n.category, q: n.mcq.q, opts: n.mcq.opts, ans: n.mcq.ans, exp: n.mcq.exp };
-      }).concat(EXTRA_MOCK_QS);
-
-      var letters = ['A', 'B', 'C', 'D'];
-      var paletteHtml = allQs.map(function (item, idx) {
-        var st = state.quizStatus[item.id];
-        var cls = st === 'ok' ? 'done-ok' : (st === 'err' ? 'done-err' : '');
-        return '<button class="pal-dot ' + cls + '" data-jump-q="' + idx + '" type="button">' + (idx + 1) + '</button>';
-      }).join('');
-
-      var html = allQs.map(function (item, idx) {
-        var optsHtml = item.opts.map(function (o, i) {
-          return '<button class="mcq-opt" type="button"><span class="mcq-key">' + letters[i] + '</span><span>' + o + '</span></button>';
-        }).join('');
-        return '<div class="mcq-box" id="quiz-q-' + idx + '" data-ans="' + item.ans + '" data-qid="' + item.id + '">' +
-          '<span class="mcq-tag">Question ' + (idx + 1) + ' • ' + item.category + '</span>' +
-          '<p class="mcq-q">' + item.q + '</p>' +
-          '<div class="mcq-opts">' + optsHtml + '</div>' +
-          '<div class="mcq-exp"><strong>Explanation:</strong> ' + item.exp + '</div>' +
-        '</div>';
-      }).join('');
-
-      var resultHtml = state.mockSubmitted ? (
-        '<div class="result-banner">' +
-          '<div><strong style="font-size:1.1rem;color:#0F172A;">Mock Test Submitted!</strong><div style="font-size:0.9rem;color:#1E3A8A;">Your Score: <strong>' + state.quizScore + ' / ' + state.quizAttempted + '</strong> attempted</div></div>' +
-          '<button class="btn-whatsapp" id="shareResultWaBtn" type="button">Share Score on WhatsApp</button>' +
-        '</div>'
-      ) : '';
-
-      mainArea.innerHTML =
-        '<div class="panel">' +
-          '<div class="quiz-header-bar"><div><strong style="font-size:1.08rem;">Gk Sharma Full Mock Test (12 Questions)</strong><div style="font-size:.82rem;color:var(--muted);">SSC • Railway • Banking • General Science</div></div><div style="display:flex;gap:8px;align-items:center;"><div class="quiz-timer" id="mockTimerEl">10:00</div><button class="btn-orange" id="submitMockBtn" type="button" style="padding:6px 14px;font-size:0.84rem;">Submit Test</button></div></div>' +
-          resultHtml +
-          '<div class="quiz-palette" id="quizPalette">' + paletteHtml + '</div>' +
-          '<div style="padding:18px;">' + html + '</div>' +
-        '</div>';
-
-      if (mockTimer) clearInterval(mockTimer);
-      mockSeconds = 600;
-      mockTimer = setInterval(function () {
-        var el = document.getElementById('mockTimerEl');
-        if (!el || state.mockSubmitted) { clearInterval(mockTimer); return; }
-        mockSeconds--;
-        if (mockSeconds <= 0) {
-          clearInterval(mockTimer);
-          el.textContent = 'Time Up!';
-          state.mockSubmitted = true;
-          renderQuizArena();
-          return;
+            qObj.options.forEach((opt, index) => {
+                let btn = document.createElement('button');
+                btn.className = 'quiz-opt';
+                btn.innerText = opt;
+                btn.onclick = () => checkAnswer(index, btn);
+                optBox.appendChild(btn);
+            });
         }
-        var m = String(Math.floor(mockSeconds / 60)).padStart(2, '0');
-        var s = String(mockSeconds % 60).padStart(2, '0');
-        el.textContent = m + ':' + s;
-      }, 1000);
 
-      document.getElementById('submitMockBtn').addEventListener('click', function () {
-        state.mockSubmitted = true;
-        renderQuizArena();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
+        function checkAnswer(selectedIndex, btnElement) {
+            if (answered) return;
+            answered = true;
+            let correctIndex = quizData[currentQ].answer;
+            let allBtns = document.querySelectorAll('.quiz-opt');
 
-      var shareResBtn = document.getElementById('shareResultWaBtn');
-      if (shareResBtn) {
-        shareResBtn.addEventListener('click', function () {
-          shareOnWhatsApp('I scored ' + state.quizScore + '/' + state.quizAttempted + ' on Gk Sharma Mock Test!');
-        });
-      }
+            if (selectedIndex === correctIndex) {
+                btnElement.classList.add('correct');
+                score += 10;
+                document.getElementById('quizScore').innerText = "Score: " + score;
+                document.getElementById('quizFeedback').innerText = "✅ Sahi Jawab! +10 Points";
+            } else {
+                btnElement.classList.add('wrong');
+                allBtns[correctIndex].classList.add('correct');
+                document.getElementById('quizFeedback').innerText = "❌ Galat! Green wala sahi hai.";
+            }
+        }
 
-      mainArea.querySelectorAll('[data-jump-q]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var target = document.getElementById('quiz-q-' + btn.getAttribute('data-jump-q'));
-          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        });
-      });
+        function nextQuestion() {
+            currentQ = (currentQ + 1) % quizData.length;
+            loadQuiz();
+        }
 
-      bindMcqBox(mainArea, function (qId, ok) {
-        var idx = allQs.findIndex(function (x) { return x.id === qId; });
-        var dot = mainArea.querySelector('[data-jump-q="' + idx + '"]');
-        if (dot) dot.classList.add(ok ? 'done-ok' : 'done-err');
-      });
-    }
-
-    function renderPdfVault() {
-      var html = NOTES.map(function (n, idx) {
-        return '<div class="pdf-card">' +
-          '<strong style="font-size:1rem;">' + n.title + '</strong>' +
-          '<div class="pdf-meta"><div>File Name<strong>' + n.pdf.name + '</strong></div><div>Format<strong>' + n.pdf.size + '</strong></div><div>Category<strong>' + n.pdf.cat + '</strong></div></div>' +
-          '<button class="btn-green-dl" data-print-pdf="' + idx + '" type="button">Download / Save as PDF</button>' +
-        '</div>';
-      }).join('');
-      mainArea.innerHTML = '<div class="panel"><div class="panel-head"><h2>Gk Sharma Free PDF Vault</h2><span class="badge-free">Instant PDF</span></div><div style="padding:18px;">' + html + '</div></div>';
-
-      mainArea.querySelectorAll('[data-print-pdf]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var idx = parseInt(btn.getAttribute('data-print-pdf'), 10);
-          generatePrintablePdf(NOTES[idx]);
-        });
-      });
-    }
-
-    function renderLegalPage(page) {
-      var content = '';
-      if (page === 'about') {
-        content = '<h2>About Us — Gk Sharma</h2><p>Welcome to <strong>Gk Sharma</strong>, created by <strong>Guddu Sharma</strong> to provide free study notes, interactive mock tests, and revision PDFs for SSC, Railway, Banking, and School Board students.</p>';
-      } else if (page === 'privacy') {
-        content = '<h2>Privacy Policy</h2><p>At <strong>Gk Sharma</strong>, visitor privacy is our priority. Standard log files, cookies, and third-party ad networks (such as Adsterra / Google AdSense) may be used to improve user experience and serve relevant educational ads. Contact: <strong>guddusharma7632@gmail.com</strong>.</p>';
-      } else if (page === 'disclaimer') {
-        content = '<h2>Disclaimer</h2><p>All study notes and practice questions on <strong>Gk Sharma</strong> are published strictly for educational purposes. Always verify official exam notifications on respective government websites (SSC, RRB, IBPS, School Boards).</p>';
-      } else {
-        content = '<h2>Contact Us — Guddu Sharma</h2><p>Direct Email: <strong>guddusharma7632@gmail.com</strong></p>' +
-          '<form id="contactForm" style="max-width:480px;display:grid;gap:12px;">' +
-            '<input id="cName" type="text" required placeholder="Your Full Name" style="padding:10px;border:1px solid #CBD5E1;border-radius:4px;" />' +
-            '<input id="cSubject" type="text" required placeholder="Topic / Exam Name (e.g. RRB NTPC Notes)" style="padding:10px;border:1px solid #CBD5E1;border-radius:4px;" />' +
-            '<textarea id="cMsg" rows="4" required placeholder="Write your message or topic request..." style="padding:10px;border:1px solid #CBD5E1;border-radius:4px;"></textarea>' +
-            '<button class="btn-primary" type="submit">Send via Email App</button>' +
-          '</form>';
-      }
-      mainArea.innerHTML = '<div class="panel reader-wrap"><button class="back-btn" id="backFromLegal" type="button">&#8592; Back to Home</button>' + content + '</div>';
-      document.getElementById('backFromLegal').addEventListener('click', function () { state.view = 'home'; render(); });
-      var cf = document.getElementById('contactForm');
-      if (cf) {
-        cf.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var name = document.getElementById('cName').value.trim();
-          var subj = document.getElementById('cSubject').value.trim();
-          var msg = document.getElementById('cMsg').value.trim();
-          var mailto = 'mailto:guddusharma7632@gmail.com?subject=' + encodeURIComponent('[Gk Sharma Portal] ' + subj) +
-            '&body=' + encodeURIComponent('Name: ' + name + '\n\nMessage:\n' + msg);
-          window.location.href = mailto;
-          showToast('Opening your email app to send message...');
-        });
-      }
-    }
-
-    function render() {
-      var showHero = state.view === 'home';
-      heroBanner.style.display = showHero ? 'flex' : 'none';
-      examStrip.style.display = showHero ? 'flex' : 'none';
-
-      document.querySelectorAll('.nav-btn').forEach(function (b) {
-        b.classList.toggle('active', b.getAttribute('data-view') === state.view);
-      });
-
-      if (state.view === 'home') {
-        renderNotesGrid(getFilteredNotes(), 'Latest Study Notes & Practice Sets');
-      } else if (state.view === 'saved') {
-        renderNotesGrid(getFilteredNotes(), 'Your Saved Study Notes');
-      } else if (state.view === 'reader') {
-        renderReader(state.activeNoteId);
-      } else if (state.view === 'quiz') {
-        renderQuizArena();
-      } else if (state.view === 'pdfs') {
-        renderPdfVault();
-      } else if (state.view.indexOf('legal:') === 0) {
-        renderLegalPage(state.view.split(':')[1]);
-      }
-    }
-
-    document.getElementById('brandHomeBtn').addEventListener('click', function () {
-      state.view = 'home';
-      state.category = 'All';
-      state.exam = 'All';
-      state.query = '';
-      document.getElementById('searchInput').value = '';
-      render();
-    });
-    document.getElementById('menuToggleBtn').addEventListener('click', function () {
-      document.getElementById('navTabs').classList.toggle('open');
-    });
-    document.querySelectorAll('.nav-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        state.view = btn.getAttribute('data-view');
-        document.getElementById('navTabs').classList.remove('open');
-        render();
-      });
-    });
-    document.querySelectorAll('.cat-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('.cat-btn').forEach(function (b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-        state.category = btn.getAttribute('data-cat');
-        state.view = 'home';
-        render();
-      });
-    });
-    document.querySelectorAll('.exam-pill').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        document.querySelectorAll('.exam-pill').forEach(function (b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-        state.exam = btn.getAttribute('data-exam');
-        render();
-      });
-    });
-    var searchInput = document.getElementById('searchInput');
-    searchInput.addEventListener('input', function () {
-      state.query = searchInput.value.trim();
-      if (state.view !== 'home') state.view = 'home';
-      render();
-    });
-    document.getElementById('searchBtn').addEventListener('click', function () {
-      state.query = searchInput.value.trim();
-      state.view = 'home';
-      render();
-    });
-    document.getElementById('heroQuizBtn').addEventListener('click', function () { state.view = 'quiz'; render(); });
-    document.getElementById('heroPdfBtn').addEventListener('click', function () { state.view = 'pdfs'; render(); });
-    document.getElementById('sideContactBtn').addEventListener('click', function () { state.view = 'legal:contact'; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
-    document.getElementById('resetScoreBtn').addEventListener('click', function () {
-      state.quizScore = 0;
-      state.quizAttempted = 0;
-      state.quizStatus = {};
-      state.mockSubmitted = false;
-      updateScoreUI();
-      showToast('Practice score reset!');
-      if (state.view === 'quiz') renderQuizArena();
-    });
-
-    document.querySelectorAll('[data-foot-cat]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        state.category = btn.getAttribute('data-foot-cat');
-        state.view = 'home';
-        render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    });
-    document.querySelectorAll('[data-page]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        state.view = 'legal:' + btn.getAttribute('data-page');
-        render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    });
-
-    saveBookmarks();
-    renderTrending();
-    updateScoreUI();
-    render();
-  })();
-  </script>
+        // Start Quiz on Load
+        loadQuiz();
+    </script>
 </body>
 </html>
-<!-- GK-SHARMA-END -->
