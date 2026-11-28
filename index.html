@@ -70,10 +70,7 @@
             box-shadow: 0 6px 20px rgba(0,0,0,0.2);
         }
 
-        .header-inner {
-            max-width: 1280px;
-            margin: 0 auto;
-        }
+        .header-inner { max-width: 1280px; margin: 0 auto; }
 
         .nav-top {
             display: flex;
@@ -82,11 +79,7 @@
             margin-bottom: 12px;
         }
 
-        .logo-area {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
+        .logo-area { display: flex; align-items: center; gap: 10px; }
 
         .logo-icon {
             width: 40px;
@@ -102,24 +95,10 @@
             box-shadow: 0 4px 10px rgba(0,0,0,0.15);
         }
 
-        .logo-text h2 {
-            font-size: 1.3rem;
-            font-weight: 800;
-            line-height: 1.1;
-            letter-spacing: 0.5px;
-        }
+        .logo-text h2 { font-size: 1.3rem; font-weight: 800; line-height: 1.1; }
+        .logo-text span { font-size: 0.7rem; color: #fde68a; font-weight: 500; display: block; }
 
-        .logo-text span {
-            font-size: 0.7rem;
-            color: #fde68a;
-            font-weight: 500;
-            display: block;
-        }
-
-        .header-actions {
-            display: flex;
-            gap: 8px;
-        }
+        .header-actions { display: flex; gap: 8px; }
 
         .btn-glass {
             background: rgba(255,255,255,0.18);
@@ -134,21 +113,9 @@
             display: flex;
             align-items: center;
             gap: 5px;
-            transition: 0.2s;
         }
 
-        .btn-glass:hover {
-            background: white;
-            color: #881337;
-        }
-
-        /* MEGA SEARCH BAR */
-        .search-wrapper {
-            position: relative;
-            display: flex;
-            align-items: center;
-        }
-
+        .search-wrapper { position: relative; display: flex; align-items: center; }
         .search-wrapper input {
             width: 100%;
             padding: 11px 45px 11px 16px;
@@ -158,9 +125,7 @@
             font-size: 0.9rem;
             background: #ffffff;
             color: #1c1917;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
         }
-
         .search-wrapper button {
             position: absolute;
             right: 6px;
@@ -173,7 +138,6 @@
             cursor: pointer;
         }
 
-        /* HORIZONTAL CATEGORY PILLS */
         .category-strip {
             background: white;
             padding: 10px 16px;
@@ -182,10 +146,7 @@
             white-space: nowrap;
             scrollbar-width: none;
         }
-
-        .category-strip::-webkit-scrollbar {
-            display: none;
-        }
+        .category-strip::-webkit-scrollbar { display: none; }
 
         .cat-pill {
             display: inline-block;
@@ -197,48 +158,31 @@
             background: #f5f5f4;
             color: #44403c;
             cursor: pointer;
-            border: 1px solid transparent;
-            transition: 0.2s;
         }
-
         .cat-pill.active, .cat-pill:hover {
             background: #fff1f2;
             color: #be123c;
-            border-color: #fda4af;
+            border: 1px solid #fda4af;
         }
 
-        /* MAIN CONTAINER */
-        .container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 16px;
-        }
+        .container { max-width: 1280px; margin: 0 auto; padding: 16px; }
 
-        /* HERO SECTION */
         .hero-grid {
             display: grid;
             grid-template-columns: 2fr 1fr;
             gap: 16px;
             margin-bottom: 24px;
         }
-
-        @media (max-width: 768px) {
-            .hero-grid {
-                grid-template-columns: 1fr;
-            }
-        }
+        @media (max-width: 768px) { .hero-grid { grid-template-columns: 1fr; } }
 
         .hero-main {
             background: var(--grad-dark);
             border-radius: 16px;
             padding: 26px;
             color: white;
-            position: relative;
-            overflow: hidden;
             border-bottom: 5px solid #f59e0b;
             box-shadow: var(--shadow-lg);
         }
-
         .hero-badge {
             background: var(--grad-gold);
             color: #1c1917;
@@ -249,27 +193,10 @@
             display: inline-block;
             margin-bottom: 12px;
         }
+        .hero-main h1 { font-size: 1.65rem; font-weight: 800; line-height: 1.25; margin-bottom: 10px; }
+        .hero-main p { font-size: 0.9rem; color: #d6d3d1; margin-bottom: 18px; }
 
-        .hero-main h1 {
-            font-size: 1.65rem;
-            font-weight: 800;
-            line-height: 1.25;
-            margin-bottom: 10px;
-        }
-
-        .hero-main p {
-            font-size: 0.9rem;
-            color: #d6d3d1;
-            margin-bottom: 18px;
-            max-width: 550px;
-        }
-
-        .hero-cta-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
+        .hero-cta-group { display: flex; flex-wrap: wrap; gap: 10px; }
         .btn-primary {
             background: var(--grad-main);
             color: white;
@@ -278,14 +205,12 @@
             font-weight: 600;
             font-size: 0.88rem;
             text-decoration: none;
+            border: none;
+            cursor: pointer;
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 4px 14px rgba(194, 65, 12, 0.4);
         }
-
         .btn-outline {
             background: rgba(255,255,255,0.1);
             color: #fde68a;
@@ -302,79 +227,21 @@
             border-radius: 16px;
             padding: 20px;
             border: 1px solid #fde68a;
-            box-shadow: var(--shadow-sm);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
+        .stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+        .stat-box { background: white; padding: 12px; border-radius: 10px; text-align: center; border: 1px solid #fed7aa; }
+        .stat-box h3 { font-size: 1.25rem; font-weight: 800; color: #be123c; }
+        .stat-box span { font-size: 0.72rem; color: var(--text-sub); font-weight: 600; }
 
-        .stats-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin-bottom: 12px;
-        }
+        .sec-header { display: flex; justify-content: space-between; align-items: center; margin: 26px 0 14px 0; }
+        .sec-header h2 { font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+        .sec-header h2::before { content: ''; width: 5px; height: 22px; background: var(--grad-main); border-radius: 4px; }
+        .sec-link { color: #c2410c; font-size: 0.82rem; font-weight: 700; text-decoration: none; cursor: pointer; }
 
-        .stat-box {
-            background: white;
-            padding: 12px;
-            border-radius: 10px;
-            text-align: center;
-            border: 1px solid #fed7aa;
-        }
-
-        .stat-box h3 {
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: #be123c;
-        }
-
-        .stat-box span {
-            font-size: 0.72rem;
-            color: var(--text-sub);
-            font-weight: 600;
-        }
-
-        /* SECTION HEADINGS */
-        .sec-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin: 26px 0 14px 0;
-        }
-
-        .sec-header h2 {
-            font-size: 1.2rem;
-            font-weight: 800;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .sec-header h2::before {
-            content: '';
-            width: 5px;
-            height: 22px;
-            background: var(--grad-main);
-            border-radius: 4px;
-            display: inline-block;
-        }
-
-        .sec-link {
-            color: #c2410c;
-            font-size: 0.82rem;
-            font-weight: 700;
-            text-decoration: none;
-            cursor: pointer;
-        }
-
-        /* EXAM HUB GRID */
-        .exam-hub {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
-            gap: 14px;
-        }
-
+        .exam-hub { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; }
         .hub-card {
             background: white;
             border-radius: 14px;
@@ -382,54 +249,19 @@
             text-align: center;
             border: 1px solid #e7e5e4;
             box-shadow: var(--shadow-sm);
-            transition: all 0.25s ease;
             cursor: pointer;
-            position: relative;
-            overflow: hidden;
+            transition: 0.25s;
         }
-
-        .hub-card:hover {
-            transform: translateY(-5px);
-            border-color: #ea580c;
-            box-shadow: var(--shadow-lg);
-        }
-
+        .hub-card:hover { transform: translateY(-5px); border-color: #ea580c; }
         .hub-icon {
-            width: 52px;
-            height: 52px;
-            margin: 0 auto 12px auto;
-            border-radius: 14px;
+            width: 52px; height: 52px; margin: 0 auto 12px auto; border-radius: 14px;
             background: linear-gradient(135deg, #fff1f2 0%, #ffedd5 100%);
-            color: #be123c;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.4rem;
+            color: #be123c; display: flex; align-items: center; justify-content: center; font-size: 1.4rem;
         }
+        .hub-card h3 { font-size: 0.98rem; font-weight: 700; margin-bottom: 4px; }
+        .hub-card p { font-size: 0.76rem; color: var(--text-sub); margin-bottom: 10px; }
+        .hub-tag { font-size: 0.7rem; font-weight: 700; color: #c2410c; background: #ffedd5; padding: 3px 10px; border-radius: 20px; }
 
-        .hub-card h3 {
-            font-size: 0.98rem;
-            font-weight: 700;
-            margin-bottom: 4px;
-        }
-
-        .hub-card p {
-            font-size: 0.76rem;
-            color: var(--text-sub);
-            margin-bottom: 10px;
-        }
-
-        .hub-tag {
-            font-size: 0.7rem;
-            font-weight: 700;
-            color: #c2410c;
-            background: #ffedd5;
-            padding: 3px 10px;
-            border-radius: 20px;
-            display: inline-block;
-        }
-
-        /* ADSTERRA CLEAN AD CONTAINERS */
         .ad-wrapper {
             background: #ffffff;
             border: 1px solid #e7e5e4;
@@ -437,655 +269,188 @@
             padding: 12px;
             margin: 24px 0;
             text-align: center;
-            box-shadow: var(--shadow-sm);
         }
+        .ad-tag { display: block; font-size: 0.65rem; color: #a8a29e; text-transform: uppercase; margin-bottom: 6px; }
+        .ad-center-300 { display: flex; justify-content: center; align-items: center; min-height: 250px; }
 
-        .ad-tag {
-            display: block;
-            font-size: 0.65rem;
-            color: #a8a29e;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 6px;
-        }
-
-        .ad-center-300 {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 250px;
-            overflow: hidden;
-        }
-
-        /* EDITORIAL + INTERACTIVE DAILY QUIZ */
-        .editorial-quiz-grid {
-            display: grid;
-            grid-template-columns: 1.3fr 1fr;
-            gap: 18px;
-        }
-
-        @media (max-width: 900px) {
-            .editorial-quiz-grid {
-                grid-template-columns: 1fr;
-            }
-        }
+        .editorial-quiz-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; }
+        @media (max-width: 900px) { .editorial-quiz-grid { grid-template-columns: 1fr; } }
 
         .drishti-panel {
-            background: white;
-            border-radius: 16px;
-            padding: 20px;
-            box-shadow: var(--shadow-sm);
-            border-top: 4px solid #be123c;
+            background: white; border-radius: 16px; padding: 20px;
+            box-shadow: var(--shadow-sm); border-top: 4px solid #be123c;
         }
-
         .article-row {
-            padding: 14px 0;
-            border-bottom: 1px solid #f5f5f4;
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 12px;
-            cursor: pointer;
+            padding: 14px 0; border-bottom: 1px solid #f5f5f4;
+            display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; cursor: pointer;
         }
-
-        .article-row:hover h4 {
-            color: #be123c;
-        }
-
-        .article-row:last-child {
-            border-bottom: none;
-        }
-
-        .art-meta {
-            font-size: 0.72rem;
-            font-weight: 700;
-            color: #ea580c;
-            text-transform: uppercase;
-            margin-bottom: 4px;
-            display: block;
-        }
-
-        .article-row h4 {
-            font-size: 0.95rem;
-            font-weight: 700;
-            margin-bottom: 4px;
-            line-height: 1.35;
-            transition: 0.2s;
-        }
-
-        .article-row p {
-            font-size: 0.8rem;
-            color: var(--text-sub);
-        }
-
+        .article-row:last-child { border-bottom: none; }
+        .art-meta { font-size: 0.72rem; font-weight: 700; color: #ea580c; text-transform: uppercase; margin-bottom: 4px; display: block; }
+        .article-row h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 4px; }
+        .article-row p { font-size: 0.8rem; color: var(--text-sub); }
         .btn-read {
-            background: #fff1f2;
-            color: #be123c;
-            padding: 7px 14px;
-            border-radius: 8px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            border: none;
-            cursor: pointer;
-            white-space: nowrap;
+            background: #fff1f2; color: #be123c; padding: 7px 14px; border-radius: 8px;
+            font-size: 0.78rem; font-weight: 700; border: none; cursor: pointer; white-space: nowrap;
         }
 
-        /* INTERACTIVE QUIZ BOX */
         .quiz-panel {
-            background: var(--grad-dark);
-            color: white;
-            border-radius: 16px;
-            padding: 20px;
-            box-shadow: var(--shadow-lg);
-            border-top: 4px solid #f59e0b;
+            background: var(--grad-dark); color: white; border-radius: 16px; padding: 20px;
+            box-shadow: var(--shadow-lg); border-top: 4px solid #f59e0b;
         }
-
-        .quiz-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 14px;
-        }
-
-        .quiz-header h3 {
-            font-size: 1.05rem;
-            color: #fbbf24;
-        }
-
-        .quiz-q {
-            font-size: 0.92rem;
-            font-weight: 600;
-            margin-bottom: 14px;
-            line-height: 1.4;
-        }
-
+        .quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+        .quiz-header h3 { font-size: 1.05rem; color: #fbbf24; }
+        .quiz-q { font-size: 0.92rem; font-weight: 600; margin-bottom: 14px; line-height: 1.4; }
         .quiz-opt {
-            display: block;
-            width: 100%;
-            text-align: left;
-            background: rgba(255,255,255,0.08);
-            border: 1px solid rgba(255,255,255,0.2);
-            color: white;
-            padding: 10px 14px;
-            border-radius: 8px;
-            margin-bottom: 8px;
-            cursor: pointer;
-            font-size: 0.85rem;
-            transition: 0.2s;
+            display: block; width: 100%; text-align: left;
+            background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2);
+            color: white; padding: 10px 14px; border-radius: 8px; margin-bottom: 8px;
+            cursor: pointer; font-size: 0.85rem;
         }
+        .quiz-opt.correct { background: #15803d !important; border-color: #4ade80 !important; }
+        .quiz-opt.wrong { background: #b91c1c !important; border-color: #f87171 !important; }
+        .quiz-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 0.82rem; }
+        .next-q-btn { background: var(--grad-gold); color: #1c1917; border: none; padding: 7px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; }
 
-        .quiz-opt:hover {
-            background: rgba(245, 158, 11, 0.25);
-            border-color: #f59e0b;
-        }
-
-        .quiz-opt.correct {
-            background: #15803d !important;
-            border-color: #4ade80 !important;
-        }
-
-        .quiz-opt.wrong {
-            background: #b91c1c !important;
-            border-color: #f87171 !important;
-        }
-
-        .quiz-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 12px;
-            font-size: 0.82rem;
-        }
-
-        .next-q-btn {
-            background: var(--grad-gold);
-            color: #1c1917;
-            border: none;
-            padding: 7px 14px;
-            border-radius: 6px;
-            font-weight: 700;
-            cursor: pointer;
-        }
-
-        /* MEGA STUDY CAPSULES & REVISION STORE GRID */
-        .store-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-            gap: 16px;
-        }
-
+        .store-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
         .product-card {
-            background: white;
-            border-radius: 14px;
-            overflow: hidden;
-            border: 1px solid #e7e5e4;
-            box-shadow: var(--shadow-sm);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: 0.25s;
+            background: white; border-radius: 14px; overflow: hidden; border: 1px solid #e7e5e4;
+            box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between;
         }
-
-        .product-card:hover {
-            transform: translateY(-4px);
-            box-shadow: var(--shadow-lg);
-        }
-
-        .prod-thumb {
-            height: 115px;
-            background: var(--grad-main);
-            color: white;
-            padding: 14px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            position: relative;
-        }
-
+        .prod-thumb { height: 115px; background: var(--grad-main); color: white; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; }
         .prod-thumb.alt-1 { background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%); }
         .prod-thumb.alt-2 { background: linear-gradient(135deg, #881337 0%, #e11d48 100%); }
         .prod-thumb.alt-3 { background: linear-gradient(135deg, #78350f 0%, #d97706 100%); }
-
-        .discount-tag {
-            background: #fef08a;
-            color: #854d0e;
-            font-size: 0.7rem;
-            font-weight: 800;
-            padding: 2px 8px;
-            border-radius: 4px;
-            width: fit-content;
-        }
-
-        .prod-body {
-            padding: 14px;
-        }
-
-        .prod-body h4 {
-            font-size: 0.95rem;
-            font-weight: 700;
-            margin-bottom: 6px;
-            line-height: 1.3;
-        }
-
-        .rating-row {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            margin-bottom: 8px;
-            font-size: 0.75rem;
-        }
-
-        .star-badge {
-            background: #15803d;
-            color: white;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-weight: 700;
-        }
-
-        .prod-desc {
-            font-size: 0.78rem;
-            color: var(--text-sub);
-            margin-bottom: 12px;
-        }
-
-        .price-row {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 12px;
-        }
-
-        .price-free {
-            font-size: 1.05rem;
-            font-weight: 800;
-            color: #15803d;
-        }
-
-        .price-old {
-            font-size: 0.8rem;
-            text-decoration: line-through;
-            color: #a8a29e;
-        }
-
+        .discount-tag { background: #fef08a; color: #854d0e; font-size: 0.7rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; width: fit-content; }
+        .prod-body { padding: 14px; }
+        .prod-body h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; }
+        .rating-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; font-size: 0.75rem; }
+        .star-badge { background: #15803d; color: white; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
+        .prod-desc { font-size: 0.78rem; color: var(--text-sub); margin-bottom: 12px; }
+        .price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+        .price-free { font-size: 1.05rem; font-weight: 800; color: #15803d; }
+        .price-old { font-size: 0.8rem; text-decoration: line-through; color: #a8a29e; }
         .btn-download {
-            display: block;
-            width: 100%;
-            text-align: center;
-            background: var(--grad-main);
-            color: white;
-            padding: 9px;
-            border-radius: 8px;
-            font-size: 0.84rem;
-            font-weight: 700;
-            border: none;
-            cursor: pointer;
-            text-decoration: none;
+            display: block; width: 100%; text-align: center; background: var(--grad-main);
+            color: white; padding: 9px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; border: none; cursor: pointer;
         }
 
-        /* VIDEO LECTURE SHOWCASE */
-        .video-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 16px;
-        }
-
-        .video-card {
-            background: white;
-            border-radius: 14px;
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            border: 1px solid #e7e5e4;
-        }
-
-        .video-banner {
-            height: 145px;
-            background: var(--grad-dark);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            position: relative;
-            padding: 15px;
-            text-align: center;
-        }
-
-        .play-circle {
-            width: 46px;
-            height: 46px;
-            background: var(--grad-main);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.1rem;
-            margin-bottom: 8px;
-            box-shadow: 0 0 0 6px rgba(234, 88, 12, 0.3);
-        }
-
-        .video-info {
-            padding: 14px;
-        }
-
-        .video-info h4 {
-            font-size: 0.92rem;
-            font-weight: 700;
-            margin-bottom: 5px;
-        }
-
-        .video-info span {
-            font-size: 0.75rem;
-            color: var(--text-sub);
-        }
-
-        /* ========================================================= */
-        /* 3-LEVEL MODAL WINDOWS (EXAM LIST -> EXAM DASHBOARD TABS)  */
-        /* ========================================================= */
-        .portal-window {
+        /* FULL-SCREEN PAGE VIEW */
+        .fullscreen-page {
             display: none;
             position: fixed;
             inset: 0;
-            background: rgba(28, 25, 23, 0.85);
-            backdrop-filter: blur(5px);
-            z-index: 2000;
+            width: 100vw;
+            height: 100vh;
+            background: #f5f5f4;
+            z-index: 2500;
             overflow-y: auto;
-            padding: 14px;
+            padding-bottom: 90px;
         }
+        .fullscreen-page.open { display: block; }
 
-        .portal-window.open {
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-        }
-
-        .window-box {
-            background: #ffffff;
-            width: 100%;
-            max-width: 880px;
-            border-radius: 18px;
-            overflow: hidden;
-            margin: 16px auto 65px auto;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.35);
-            animation: slideUp 0.25s ease;
-        }
-
-        @keyframes slideUp {
-            from { transform: translateY(25px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-        }
-
-        .window-header {
+        .fs-topbar {
             background: var(--grad-main);
             color: white;
-            padding: 15px 18px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            padding: 14px 16px;
             position: sticky;
             top: 0;
-            z-index: 10;
+            z-index: 20;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.2);
         }
-
-        .window-header h3 {
-            font-size: 1.05rem;
-            font-weight: 800;
+        .fs-topbar-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+        .fs-topbar h3 { font-size: 1.02rem; font-weight: 800; flex: 1; text-align: center; }
+        .fs-nav-btn {
+            background: rgba(255,255,255,0.22); border: 1px solid rgba(255,255,255,0.35);
+            color: white; padding: 7px 13px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 0.82rem;
         }
+        .fs-container { max-width: 1100px; margin: 0 auto; padding: 18px 16px; }
 
-        .win-close-btn {
-            background: rgba(255,255,255,0.22);
-            border: none;
-            color: white;
-            padding: 6px 12px;
-            border-radius: 8px;
-            font-weight: 700;
-            cursor: pointer;
-            font-size: 0.8rem;
-        }
-
-        .window-body {
-            padding: 18px;
-        }
-
-        /* Sub-Exam Selection Cards */
-        .sub-exam-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 14px;
-        }
-
+        .sub-exam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
         .sub-exam-card {
-            background: #fafaf9;
-            border: 1px solid #e7e5e4;
-            border-top: 4px solid #ea580c;
-            border-radius: 12px;
-            padding: 16px;
-            cursor: pointer;
-            transition: 0.2s;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
+            background: #ffffff; border: 1px solid #e7e5e4; border-top: 5px solid #ea580c;
+            border-radius: 14px; padding: 18px; cursor: pointer; box-shadow: var(--shadow-sm);
+            display: flex; flex-direction: column; justify-content: space-between;
         }
+        .sub-exam-card h4 { font-size: 1.08rem; font-weight: 800; margin-bottom: 6px; }
+        .sub-exam-card p { font-size: 0.82rem; color: #57534e; margin-bottom: 12px; }
+        .sub-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+        .mini-badge { background: #fef3c7; color: #92400e; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 5px; }
 
-        .sub-exam-card:hover {
-            background: #fff1f2;
-            border-top-color: #881337;
-            transform: translateY(-3px);
-            box-shadow: var(--shadow-sm);
-        }
-
-        .sub-exam-card h4 {
-            font-size: 1rem;
-            font-weight: 800;
-            color: #1c1917;
-            margin-bottom: 6px;
-        }
-
-        .sub-exam-card p {
-            font-size: 0.78rem;
-            color: #57534e;
-            margin-bottom: 12px;
-        }
-
-        .sub-badges {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 5px;
-            margin-bottom: 12px;
-        }
-
-        .mini-badge {
-            background: #fef3c7;
-            color: #92400e;
-            font-size: 0.68rem;
-            font-weight: 700;
-            padding: 2px 7px;
-            border-radius: 4px;
-        }
-
-        /* 4-TAB NAVIGATION INSIDE EXAM DASHBOARD */
         .exam-tabs {
-            display: flex;
-            gap: 8px;
-            overflow-x: auto;
-            padding-bottom: 12px;
-            margin-bottom: 16px;
-            border-bottom: 2px solid #f5f5f4;
-            scrollbar-width: none;
+            display: flex; gap: 8px; overflow-x: auto; background: white;
+            padding: 10px; border-radius: 12px; margin-bottom: 18px; box-shadow: var(--shadow-sm);
         }
-
-        .exam-tabs::-webkit-scrollbar {
-            display: none;
-        }
-
         .tab-btn {
-            background: #f5f5f4;
-            color: #44403c;
-            border: none;
-            padding: 9px 15px;
-            border-radius: 8px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            cursor: pointer;
-            white-space: nowrap;
-            transition: 0.2s;
+            background: #f5f5f4; color: #44403c; border: none; padding: 10px 16px;
+            border-radius: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer; white-space: nowrap;
+        }
+        .tab-btn.active { background: var(--grad-main); color: white; }
+
+        /* 50 PYQ SETS GRID */
+        .pyq-sets-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+        .set-tile {
+            background: white; border: 1px solid #fed7aa; border-left: 5px solid #ea580c;
+            border-radius: 10px; padding: 14px; cursor: pointer; transition: 0.2s; box-shadow: var(--shadow-sm);
+        }
+        .set-tile:hover { background: #fff1f2; border-left-color: #881337; transform: translateY(-2px); }
+        .set-tile h5 { font-size: 0.92rem; font-weight: 800; color: #1c1917; margin-bottom: 4px; }
+        .set-tile span { font-size: 0.74rem; color: #c2410c; font-weight: 600; display: block; }
+
+        /* INTERACTIVE MOCK TEST QUIZ UI */
+        .mock-quiz-card {
+            background: white; border-radius: 14px; padding: 18px; margin-bottom: 16px;
+            border: 1px solid #e7e5e4; box-shadow: var(--shadow-sm);
+        }
+        .mock-q-title { font-size: 0.96rem; font-weight: 700; color: #1c1917; margin-bottom: 12px; line-height: 1.45; }
+        .mock-opt-btn {
+            display: block; width: 100%; text-align: left; background: #fafaf9;
+            border: 1px solid #d6d3d1; padding: 11px 14px; border-radius: 8px;
+            margin-bottom: 8px; font-size: 0.86rem; font-weight: 500; cursor: pointer;
+        }
+        .mock-opt-btn.is-correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #14532d; font-weight: 700; }
+        .mock-opt-btn.is-wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #7f1d1d; font-weight: 700; }
+        .upsc-exp-box {
+            display: none; margin-top: 10px; background: #fffbeb; border-left: 4px solid #f59e0b;
+            padding: 12px; border-radius: 8px; font-size: 0.84rem; line-height: 1.6; color: #451a03;
         }
 
-        .tab-btn.active {
-            background: var(--grad-main);
-            color: white;
-            box-shadow: 0 4px 10px rgba(194, 65, 12, 0.3);
-        }
-
-        /* TABLES & BLOCKS INSIDE TABS */
-        .pattern-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 12px 0;
-            font-size: 0.84rem;
-        }
-
-        .pattern-table th {
-            background: #1c1917;
-            color: #fbbf24;
-            text-align: left;
-            padding: 10px;
-        }
-
-        .pattern-table td {
-            padding: 9px 10px;
-            border-bottom: 1px solid #e7e5e4;
-        }
-
-        .pattern-table tr:nth-child(even) {
-            background: #fafaf9;
-        }
+        .pattern-table { width: 100%; border-collapse: collapse; margin: 12px 0 20px 0; font-size: 0.86rem; background: white; }
+        .pattern-table th { background: #1c1917; color: #fbbf24; text-align: left; padding: 12px; }
+        .pattern-table td { padding: 10px 12px; border-bottom: 1px solid #e7e5e4; }
 
         .info-block {
-            background: #fafaf9;
-            border: 1px solid #e7e5e4;
-            border-left: 4px solid #be123c;
-            border-radius: 10px;
-            padding: 14px;
-            margin-bottom: 14px;
+            background: #ffffff; border: 1px solid #e7e5e4; border-left: 5px solid #be123c;
+            border-radius: 12px; padding: 18px; margin-bottom: 16px; box-shadow: var(--shadow-sm);
         }
+        .info-block h4 { font-size: 1.05rem; color: #881337; margin-bottom: 10px; }
+        .info-block p { font-size: 0.9rem; line-height: 1.68; color: #292524; margin-bottom: 10px; }
+        .info-block ul { margin-left: 18px; font-size: 0.88rem; line-height: 1.68; color: #292524; }
+        .info-block li { margin-bottom: 6px; }
 
-        .info-block h4 {
-            font-size: 0.96rem;
-            color: #881337;
-            margin-bottom: 8px;
-        }
+        footer { background: #1c1917; color: #d6d3d1; padding: 32px 16px; margin-top: 35px; border-top: 4px solid #ea580c; }
+        .footer-grid { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+        .footer-grid h3 { color: #fbbf24; font-size: 1.05rem; margin-bottom: 10px; }
+        .footer-grid p, .footer-grid a { font-size: 0.82rem; color: #a8a29e; text-decoration: none; display: block; margin-bottom: 6px; }
 
-        .info-block ul {
-            margin-left: 18px;
-            font-size: 0.85rem;
-            line-height: 1.6;
-            color: #292524;
-        }
-
-        /* PYQ CARD INSIDE TAB */
-        .pyq-item {
-            background: #fffbeb;
-            border: 1px solid #fde68a;
-            border-radius: 10px;
-            padding: 14px;
-            margin-bottom: 12px;
-        }
-
-        .pyq-item p {
-            font-size: 0.88rem;
-            font-weight: 700;
-            color: #1c1917;
-            margin-bottom: 8px;
-        }
-
-        .pyq-ans {
-            background: #dcfce7;
-            color: #166534;
-            padding: 6px 10px;
-            border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            display: inline-block;
-        }
-
-        /* FOOTER */
-        footer {
-            background: #1c1917;
-            color: #d6d3d1;
-            padding: 32px 16px;
-            margin-top: 35px;
-            border-top: 4px solid #ea580c;
-        }
-
-        .footer-grid {
-            max-width: 1280px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 24px;
-        }
-
-        .footer-grid h3 {
-            color: #fbbf24;
-            font-size: 1.05rem;
-            margin-bottom: 10px;
-        }
-
-        .footer-grid p, .footer-grid a {
-            font-size: 0.82rem;
-            color: #a8a29e;
-            text-decoration: none;
-            display: block;
-            margin-bottom: 6px;
-        }
-
-        /* MOBILE APP BOTTOM NAVIGATION */
         .bottom-nav {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            background: #ffffff;
-            display: flex;
-            justify-content: space-around;
-            padding: 9px 0;
-            box-shadow: 0 -4px 16px rgba(0,0,0,0.1);
-            z-index: 1000;
-            border-top: 1px solid #fed7aa;
+            position: fixed; bottom: 0; left: 0; width: 100%; background: #ffffff;
+            display: flex; justify-content: space-around; padding: 9px 0;
+            box-shadow: 0 -4px 16px rgba(0,0,0,0.1); z-index: 1000; border-top: 1px solid #fed7aa;
         }
-
-        .nav-link {
-            text-align: center;
-            color: #78716c;
-            text-decoration: none;
-            font-size: 0.72rem;
-            font-weight: 600;
-            cursor: pointer;
-        }
-
-        .nav-link.active, .nav-link:hover {
-            color: #be123c;
-        }
-
-        .nav-link i {
-            display: block;
-            font-size: 1.15rem;
-            margin-bottom: 2px;
-        }
+        .nav-link { text-align: center; color: #78716c; text-decoration: none; font-size: 0.72rem; font-weight: 600; cursor: pointer; }
+        .nav-link.active, .nav-link:hover { color: #be123c; }
+        .nav-link i { display: block; font-size: 1.15rem; margin-bottom: 2px; }
     </style>
 </head>
 <body>
 
-    <!-- TOP BREAKING TICKER -->
     <div class="news-ticker">
         <span class="ticker-badge">LATEST UPDATE</span>
         <marquee behavior="scroll" direction="left">
-            🔥 Complete Exam-Wise Syllabus, Exam Pattern, PYQs & Short Notes Added for RRB (NTPC, ALP, Group D), SSC (CGL, CHSL, MTS, GD), Banking (IBPS, SBI), State (JSSC, JPSC) & Class 1–10!
+            🔥 50 PYQ Mock Test Sets + UPSC-Level Detailed Subject Notes, Exam Pattern & Syllabus for RRB (NTPC, ALP, Group D, Technician, RPF), SSC (CGL, CHSL, MTS, GD), Banking & Class 1–10!
         </marquee>
     </div>
 
-    <!-- MEGA HEADER -->
     <header>
         <div class="header-inner">
             <div class="nav-top">
@@ -1106,13 +471,12 @@
                 </div>
             </div>
             <div class="search-wrapper">
-                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search RRB NTPC, ALP, SSC CGL, Banking, JSSC, Class 10 Syllabus & Notes...">
+                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search RRB NTPC, ALP, SSC CGL, Banking, JSSC, Class 10 Notes & PYQ Sets...">
                 <button onclick="searchPortal()"><i class="fa-solid fa-magnifying-glass"></i></button>
             </div>
         </div>
     </header>
 
-    <!-- HORIZONTAL FILTER PILLS -->
     <div class="category-strip">
         <span class="cat-pill active" onclick="filterByCategory('all', this)">🔥 All Exams & Notes</span>
         <span class="cat-pill" onclick="openExamList('railway')">🚆 Railway (RRB)</span>
@@ -1124,52 +488,37 @@
     </div>
 
     <div class="container">
-
-        <!-- HERO SECTION -->
         <div class="hero-grid">
             <div class="hero-main">
-                <span class="hero-badge">⚡ COMPLETE EXAM PREPARATION HUB</span>
-                <h1>Syllabus, Exam Pattern, PYQs & Crisp Notes — Ek Hi Jagah</h1>
-                <p>Kisi bhi exam category (Railway, SSC, Banking, JSSC, Class 1–10) par touch karein aur har exam ka complete Pattern, Syllabus, Previous Year Questions aur Notes padhein.</p>
+                <span class="hero-badge">⚡ 50 PYQ SETS + UPSC-LEVEL NOTES</span>
+                <h1>Complete Syllabus, Exam Pattern, 50 PYQ Sets & Detailed Notes</h1>
+                <p>Kisi bhi exam category par touch karein — har exam ke andar Pattern, Syllabus, 50 Interactive PYQ Mock Sets (detailed explanation ke saath) aur UPSC-level Notes full-screen mein padhein.</p>
                 <div class="hero-cta-group">
-                    <button onclick="openExamList('railway')" class="btn-primary"><i class="fa-solid fa-train"></i> Explore Railway Exams</button>
-                    <a href="#live-quiz" class="btn-outline"><i class="fa-solid fa-bolt"></i> Play Live GK Quiz</a>
+                    <button onclick="openExamList('railway')" class="btn-primary"><i class="fa-solid fa-train"></i> Open Railway Exams (50 Sets)</button>
+                    <a href="#live-quiz" class="btn-outline"><i class="fa-solid fa-bolt"></i> Quick GK Quiz</a>
                 </div>
             </div>
 
             <div class="hero-side">
                 <div>
                     <h4 style="font-size: 0.95rem; color: #881337; margin-bottom: 10px; font-weight: 800;">
-                        <i class="fa-solid fa-award"></i> GK Sharma Portal Features
+                        <i class="fa-solid fa-award"></i> GK Sharma Portal Highlights
                     </h4>
                     <div class="stats-row">
-                        <div class="stat-box">
-                            <h3>100%</h3>
-                            <span>Exam Syllabus</span>
-                        </div>
-                        <div class="stat-box">
-                            <h3>PYQs</h3>
-                            <span>Solved Papers</span>
-                        </div>
-                        <div class="stat-box">
-                            <h3>6+ Yrs</h3>
-                            <span>Teaching Exp.</span>
-                        </div>
-                        <div class="stat-box">
-                            <h3>FREE</h3>
-                            <span>Crisp Notes</span>
-                        </div>
+                        <div class="stat-box"><h3>50 Sets</h3><span>PYQ Quiz Bank</span></div>
+                        <div class="stat-box"><h3>UPSC</h3><span>Depth Notes</span></div>
+                        <div class="stat-box"><h3>6+ Yrs</h3><span>Teaching Exp.</span></div>
+                        <div class="stat-box"><h3>100%</h3><span>Free Access</span></div>
                     </div>
                 </div>
-                <a href="#video-hub" style="text-align:center; background:#fff1f2; color:#be123c; padding:8px; border-radius:8px; font-size:0.8rem; font-weight:700; text-decoration:none;">
-                    🎥 Watch Concept Video Classes →
-                </a>
+                <button onclick="openExamList('ssc')" style="border:none; cursor:pointer; text-align:center; background:#fff1f2; color:#be123c; padding:9px; border-radius:8px; font-size:0.8rem; font-weight:700;">
+                    🏛️ Explore SSC Exams & 50 PYQ Sets →
+                </button>
             </div>
         </div>
 
-        <!-- EXAM HUB (Click any card to open all exams inside that category!) -->
         <div class="sec-header">
-            <h2>Target Exam & Study Categories (Touch to Open Exams)</h2>
+            <h2>Target Exam & Study Categories (Touch to Open)</h2>
             <span class="sec-link" onclick="openExamList('railway')">Start Now →</span>
         </div>
         <div class="exam-hub">
@@ -1177,31 +526,31 @@
                 <div class="hub-icon"><i class="fa-solid fa-train-subway"></i></div>
                 <h3>Railway (RRB)</h3>
                 <p>NTPC, ALP, Technician, Group D, RPF</p>
-                <span class="hub-tag">5 Exams • Syllabus & PYQ →</span>
+                <span class="hub-tag">50 PYQ Sets + Notes →</span>
             </div>
             <div class="hub-card searchable" data-cat="ssc" onclick="openExamList('ssc')">
                 <div class="hub-icon"><i class="fa-solid fa-landmark"></i></div>
                 <h3>SSC Exams</h3>
                 <p>CGL, CHSL, MTS, GD Constable</p>
-                <span class="hub-tag">4 Exams • Syllabus & PYQ →</span>
+                <span class="hub-tag">50 PYQ Sets + Notes →</span>
             </div>
             <div class="hub-card searchable" data-cat="banking" onclick="openExamList('banking')">
                 <div class="hub-icon"><i class="fa-solid fa-building-columns"></i></div>
                 <h3>Banking & Insurance</h3>
                 <p>IBPS PO/Clerk, SBI, IBPS RRB</p>
-                <span class="hub-tag">3 Exams • Pattern & Notes →</span>
+                <span class="hub-tag">50 PYQ Sets + Notes →</span>
             </div>
             <div class="hub-card searchable" data-cat="state" onclick="openExamList('state')">
                 <div class="hub-icon"><i class="fa-solid fa-map-location-dot"></i></div>
                 <h3>State Exams</h3>
                 <p>JSSC CGL, Jharkhand Police, JPSC</p>
-                <span class="hub-tag">3 Exams • Jharkhand GK →</span>
+                <span class="hub-tag">50 PYQ Sets + Notes →</span>
             </div>
             <div class="hub-card searchable" data-cat="school" onclick="openExamList('school')">
                 <div class="hub-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                 <h3>Class 1 to 10</h3>
                 <p>Maths, Science, Social Studies</p>
-                <span class="hub-tag">All Classes • Notes →</span>
+                <span class="hub-tag">Full Notes + Tests →</span>
             </div>
             <div class="hub-card searchable" data-cat="all" onclick="openExamList('current_affairs')">
                 <div class="hub-icon"><i class="fa-solid fa-newspaper"></i></div>
@@ -1228,52 +577,51 @@
             </div>
         </div>
 
-        <!-- EDITORIAL + INTERACTIVE QUIZ -->
+        <!-- EDITORIAL + QUICK QUIZ -->
         <div class="sec-header" id="editorial-section">
-            <h2>Daily Current Affairs 2026 & Live Quiz</h2>
+            <h2>Featured Exam Guides & Live GK Booster</h2>
             <span class="sec-link" onclick="openExamList('current_affairs')">All Capsules →</span>
         </div>
 
         <div class="editorial-quiz-grid">
             <div class="drishti-panel">
+                <div class="article-row searchable" data-cat="railway" onclick="openExamDetail('railway', 0)">
+                    <div>
+                        <span class="art-meta">🚆 Railway Master Guide • 50 PYQ Sets</span>
+                        <h4>RRB NTPC (Graduate & 12th): Pattern, Syllabus, 50 PYQ Sets & UPSC Notes</h4>
+                        <p>Polity, History, Geography & Science ke in-depth notes aur interactive PYQ mock sets.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
+                <div class="article-row searchable" data-cat="railway" onclick="openExamDetail('railway', 1)">
+                    <div>
+                        <span class="art-meta">⚙️ Technical Special • 50 PYQ Sets</span>
+                        <h4>RRB ALP & Technician: Basic Science, Engineering Drawing & Trade Notes</h4>
+                        <p>CBT-1, CBT-2 Part A & B ka complete syllabus, formulas aur PYQ quiz sets.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
+                <div class="article-row searchable" data-cat="ssc" onclick="openExamDetail('ssc', 0)">
+                    <div>
+                        <span class="art-meta">🏛️ SSC Master Guide • 50 PYQ Sets</span>
+                        <h4>SSC CGL, CHSL, MTS & GD: Complete Tier-1/2 Syllabus & Static GK</h4>
+                        <p>Art & Culture, Constitution, Modern History aur 50 PYQ test sets.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
                 <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 0)">
                     <div>
-                        <span class="art-meta">🇮🇳 National & Cabinet Schemes • Nov 2026</span>
-                        <h4>PM Surya Ghar Award, Critical Mineral & VGF Energy Schemes</h4>
-                        <p>Union Cabinet ke bade faisle aur RRB/SSC exam key points.</p>
+                        <span class="art-meta">🇮🇳 Current Affairs 2026 • Exam Special</span>
+                        <h4>National Schemes, Sports, Nobel 2026, Appointments & Defence</h4>
+                        <p>Sabhi 2026 competitive exams ke liye high-yield current affairs capsules.</p>
                     </div>
-                    <button class="btn-read">Open Capsule</button>
-                </div>
-                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 1)">
-                    <div>
-                        <span class="art-meta">🏆 Sports & Championships • Nov 2026</span>
-                        <h4>SAFF Championship, ICC Updates, Lakshya Sen & Youth Olympics</h4>
-                        <p>Khel jagat ke sabhi 2026 winners, hosts aur mascots ki complete list.</p>
-                    </div>
-                    <button class="btn-read">Open Capsule</button>
-                </div>
-                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 2)">
-                    <div>
-                        <span class="art-meta">👔 Appointments & Awards • Nov 2026</span>
-                        <h4>IBBI Chairperson, National Sports Board, Nobel 2026 & Arjuna Awards</h4>
-                        <p>Nayi niyuktiyan aur rashtriya-antarrashtriya puraskaron ka exam capsule.</p>
-                    </div>
-                    <button class="btn-read">Open Capsule</button>
-                </div>
-                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 3)">
-                    <div>
-                        <span class="art-meta">🛡️ Defence, Science & Reports • Nov 2026</span>
-                        <h4>Barak Missile Deal, Garuda Shakti 2026, WHO TB Report & CNGC13</h4>
-                        <p>Raksha abhyas, vigyan khoj aur mahatvapurna index/reports.</p>
-                    </div>
-                    <button class="btn-read">Open Capsule</button>
+                    <button class="btn-read">Open Full Page</button>
                 </div>
             </div>
 
-            <!-- Right: Working Interactive Quiz -->
             <div class="quiz-panel" id="live-quiz">
                 <div class="quiz-header">
-                    <h3><i class="fa-solid fa-brain"></i> Live GK & GS Booster Quiz</h3>
+                    <h3><i class="fa-solid fa-brain"></i> Quick GK & GS Booster</h3>
                     <span id="quizScore" style="background:#ea580c; padding:3px 10px; border-radius:12px; font-size:0.78rem; font-weight:700;">Score: 0</span>
                 </div>
                 <div id="quizContainer">
@@ -1287,203 +635,71 @@
             </div>
         </div>
 
-        <!-- GK SHARMA FREE STUDY CAPSULES & REVISION STORE -->
-        <div class="sec-header" id="pdf-store">
-            <h2>GK Sharma Free Study Capsules & Revision Notes</h2>
-            <span class="sec-link">Complete Exam Guides</span>
-        </div>
-
-        <div class="store-grid">
-            <div class="product-card searchable" data-cat="railway">
-                <div>
-                    <div class="prod-thumb">
-                        <span class="discount-tag">100% FREE • TRENDING</span>
-                        <h3>RRB NTPC, ALP & Group D Guide</h3>
-                    </div>
-                    <div class="prod-body">
-                        <h4>Railway All Exams: Pattern, Syllabus, PYQ & Science Notes</h4>
-                        <div class="rating-row">
-                            <span class="star-badge">4.9 ★</span>
-                            <span>(2,450 Students)</span>
-                        </div>
-                        <p class="prod-desc">NTPC, ALP, Technician, Group D & RPF ka complete exam pattern, syllabus aur PYQs.</p>
-                        <div class="price-row">
-                            <span class="price-free">FREE</span>
-                            <span class="price-old">₹199</span>
-                        </div>
-                    </div>
-                </div>
-                <div style="padding: 0 14px 14px 14px;">
-                    <button onclick="openExamList('railway')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Railway Exams</button>
-                </div>
-            </div>
-
-            <div class="product-card searchable" data-cat="ssc">
-                <div>
-                    <div class="prod-thumb alt-1">
-                        <span class="discount-tag">SSC SPECIAL</span>
-                        <h3>SSC CGL, CHSL, MTS & GD Guide</h3>
-                    </div>
-                    <div class="prod-body">
-                        <h4>SSC All Exams: Tier-1/2 Pattern, Syllabus, PYQ & Notes</h4>
-                        <div class="rating-row">
-                            <span class="star-badge">4.8 ★</span>
-                            <span>(1,890 Students)</span>
-                        </div>
-                        <p class="prod-desc">Maths, Reasoning, English & GS ka full syllabus aur previous year solved questions.</p>
-                        <div class="price-row">
-                            <span class="price-free">FREE</span>
-                            <span class="price-old">₹249</span>
-                        </div>
-                    </div>
-                </div>
-                <div style="padding: 0 14px 14px 14px;">
-                    <button onclick="openExamList('ssc')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open SSC Exams</button>
-                </div>
-            </div>
-
-            <div class="product-card searchable" data-cat="school">
-                <div>
-                    <div class="prod-thumb alt-2">
-                        <span class="discount-tag">SCHOOL TUITION</span>
-                        <h3>Class 1 to 10 All-In-One Revision</h3>
-                    </div>
-                    <div class="prod-body">
-                        <h4>Primary (1–5), Middle (6–8) & Board (9–10) Complete Notes</h4>
-                        <div class="rating-row">
-                            <span class="star-badge">5.0 ★</span>
-                            <span>(1,320 Parents & Students)</span>
-                        </div>
-                        <p class="prod-desc">Class-wise syllabus, NCERT key points, maths formulas aur important questions.</p>
-                        <div class="price-row">
-                            <span class="price-free">FREE</span>
-                            <span class="price-old">₹149</span>
-                        </div>
-                    </div>
-                </div>
-                <div style="padding: 0 14px 14px 14px;">
-                    <button onclick="openExamList('school')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Class 1–10</button>
-                </div>
-            </div>
-
-            <div class="product-card searchable" data-cat="banking">
-                <div>
-                    <div class="prod-thumb alt-3">
-                        <span class="discount-tag">IBPS & SBI</span>
-                        <h3>Banking & Insurance Exam Guide</h3>
-                    </div>
-                    <div class="prod-body">
-                        <h4>IBPS PO/Clerk, SBI & RRB Office Assistant Complete Kit</h4>
-                        <div class="rating-row">
-                            <span class="star-badge">4.8 ★</span>
-                            <span>(980 Aspirants)</span>
-                        </div>
-                        <p class="prod-desc">Prelims & Mains sectional timing pattern, syllabus, PYQs aur Banking Awareness.</p>
-                        <div class="price-row">
-                            <span class="price-free">FREE</span>
-                            <span class="price-old">₹299</span>
-                        </div>
-                    </div>
-                </div>
-                <div style="padding: 0 14px 14px 14px;">
-                    <button onclick="openExamList('banking')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Banking Exams</button>
-                </div>
-            </div>
-        </div>
-
         <!-- ADSTERRA SLOT 2: NATIVE BANNER -->
         <div class="ad-wrapper">
             <span class="ad-tag">Recommended Study Resources</span>
             <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/b00a5a947f83e6495e69aadf5d4c7f00"></script>
             <div id="container-b00a5a947f83e6495e69aadf5d4c7f00"></div>
         </div>
-
-        <!-- GK SHARMA VIDEO CLASSES SECTION -->
-        <div class="sec-header" id="video-hub">
-            <h2>GK Sharma Concept Video Classes</h2>
-            <a href="https://www.facebook.com/share/1HowU8pvW7/" target="_blank" class="sec-link">Watch on Page →</a>
-        </div>
-        <div class="video-grid">
-            <div class="video-card searchable" data-cat="all">
-                <div class="video-banner">
-                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
-                    <strong>Current Affairs Burning Issues 2026</strong>
-                </div>
-                <div class="video-info">
-                    <h4>Complete Monthly Current Affairs Marathon</h4>
-                    <span><i class="fa-regular fa-eye"></i> GK Sharma Official • All Competitive Exams</span>
-                </div>
-            </div>
-            <div class="video-card searchable" data-cat="railway">
-                <div class="video-banner" style="background: linear-gradient(135deg, #450a0a, #991b1b);">
-                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
-                    <strong>RRB NTPC & SSC History Special</strong>
-                </div>
-                <div class="video-info">
-                    <h4>Indian National Movement (1857–1947) Full Class</h4>
-                    <span><i class="fa-regular fa-eye"></i> GK Sharma Official • Static GK Series</span>
-                </div>
-            </div>
-            <div class="video-card searchable" data-cat="school">
-                <div class="video-banner" style="background: linear-gradient(135deg, #431407, #9a3412);">
-                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
-                    <strong>Maths Calculation & Short Tricks</strong>
-                </div>
-                <div class="video-info">
-                    <h4>Fast Multiplication, Square & Cube Root Tricks</h4>
-                    <span><i class="fa-regular fa-eye"></i> For School & Competitive Students</span>
-                </div>
-            </div>
-        </div>
-
     </div>
 
     <!-- ========================================================== -->
-    <!-- WINDOW 1: SUB-EXAMS LIST MODAL                             -->
+    <!-- FULL-SCREEN PAGE 1: SUB-EXAMS LIST                         -->
     <!-- ========================================================== -->
-    <div id="examListWindow" class="portal-window" onclick="closeOnOutside(event, 'examListWindow')">
-        <div class="window-box">
-            <div class="window-header">
+    <div id="examListPage" class="fullscreen-page">
+        <div class="fs-topbar">
+            <div class="fs-topbar-inner">
+                <button class="fs-nav-btn" onclick="closeFullScreen('examListPage')"><i class="fa-solid fa-arrow-left"></i> Home</button>
                 <h3 id="examListTitle">Select Exam</h3>
-                <button class="win-close-btn" onclick="closeWindow('examListWindow')"><i class="fa-solid fa-xmark"></i> Close</button>
+                <div style="width:65px;"></div>
             </div>
-            <div class="window-body">
-                <p style="font-size:0.83rem; color:#57534e; margin-bottom:14px;">
-                    <i class="fa-solid fa-circle-info" style="color:#ea580c;"></i> Kisi bhi exam par touch karke uska <strong>Exam Pattern, Syllabus, PYQ aur Notes</strong> dekhein:
-                </p>
-                <div class="sub-exam-grid" id="subExamContainer"></div>
-            </div>
+        </div>
+        <div class="fs-container">
+            <div class="sub-exam-grid" id="subExamContainer"></div>
         </div>
     </div>
 
     <!-- ========================================================== -->
-    <!-- WINDOW 2: FULL EXAM DASHBOARD (PATTERN, SYLLABUS, PYQ, NOTES)-->
+    <!-- FULL-SCREEN PAGE 2: EXAM DASHBOARD (PATTERN, SYLLABUS, 50 PYQ SETS, NOTES)-->
     <!-- ========================================================== -->
-    <div id="examDetailWindow" class="portal-window" onclick="closeOnOutside(event, 'examDetailWindow')">
-        <div class="window-box">
-            <div class="window-header">
-                <button class="win-close-btn" id="backToExamsBtn"><i class="fa-solid fa-arrow-left"></i> All Exams</button>
-                <h3 id="detailExamHeaderTitle" style="font-size:0.95rem;">Exam Details</h3>
-                <button class="win-close-btn" onclick="closeWindow('examDetailWindow')"><i class="fa-solid fa-xmark"></i></button>
+    <div id="examDetailPage" class="fullscreen-page">
+        <div class="fs-topbar">
+            <div class="fs-topbar-inner">
+                <button class="fs-nav-btn" id="backToExamsBtn"><i class="fa-solid fa-arrow-left"></i> All Exams</button>
+                <h3 id="detailExamHeaderTitle">Exam Details</h3>
+                <button class="fs-nav-btn" onclick="closeAllFullScreens()"><i class="fa-solid fa-house"></i></button>
             </div>
-            <div class="window-body">
-                <div class="exam-tabs" id="examTabsBar">
-                    <button class="tab-btn active" onclick="switchExamTab('pattern', this)">📋 Exam Pattern</button>
-                    <button class="tab-btn" onclick="switchExamTab('syllabus', this)">📚 Syllabus</button>
-                    <button class="tab-btn" onclick="switchExamTab('pyq', this)">📝 PYQs</button>
-                    <button class="tab-btn" onclick="switchExamTab('notes', this)">📖 Short Notes</button>
-                </div>
-                <div id="examTabContent"></div>
+        </div>
+        <div class="fs-container">
+            <div class="exam-tabs" id="examTabsBar">
+                <button class="tab-btn active" onclick="switchExamTab('pattern', this)">📋 Exam Pattern</button>
+                <button class="tab-btn" onclick="switchExamTab('syllabus', this)">📚 Detailed Syllabus</button>
+                <button class="tab-btn" onclick="switchExamTab('pyq_sets', this)">📝 50 PYQ Quiz Sets</button>
+                <button class="tab-btn" onclick="switchExamTab('notes', this)">📖 UPSC-Level Notes</button>
             </div>
+            <div id="examTabContent"></div>
         </div>
     </div>
 
-    <!-- MEGA FOOTER -->
+    <!-- ========================================================== -->
+    <!-- FULL-SCREEN PAGE 3: LIVE PYQ SET QUIZ PLAYER               -->
+    <!-- ========================================================== -->
+    <div id="pyqSetPlayerPage" class="fullscreen-page">
+        <div class="fs-topbar">
+            <div class="fs-topbar-inner">
+                <button class="fs-nav-btn" onclick="closeFullScreen('pyqSetPlayerPage')"><i class="fa-solid fa-arrow-left"></i> All 50 Sets</button>
+                <h3 id="playerSetTitle">PYQ Mock Test</h3>
+                <span id="playerScoreBadge" style="background:#1c1917; color:#fbbf24; padding:5px 10px; border-radius:8px; font-size:0.78rem; font-weight:800;">Score: 0</span>
+            </div>
+        </div>
+        <div class="fs-container" id="pyqQuestionsContainer"></div>
+    </div>
+
     <footer>
         <div class="footer-grid">
             <div>
                 <h3>GK SHARMA EDUCATION</h3>
-                <p>Dedicated learning platform for SSC, Railway, Banking, State Exams (JSSC/JPSC) and Class 1–10 school students. Complete Syllabus, Pattern, PYQs & Study Notes.</p>
+                <p>Complete exam portal for SSC, Railway, Banking, State Exams (JSSC/JPSC) & Class 1–10 students. 50 PYQ Sets, Pattern, Syllabus & UPSC-Level Notes.</p>
             </div>
             <div>
                 <h3>Exam Categories</h3>
@@ -1496,7 +712,6 @@
                 <h3>Connect With Us</h3>
                 <a href="https://www.facebook.com/share/1HowU8pvW7/" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook Page: Gk Sharma (9.1K+)</a>
                 <a href="https://www.instagram.com/gk_sharmaa?fqnt=NzZqeGhtOGJ6YzVq" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram: @gk_sharmaa</a>
-                <a href="#live-quiz"><i class="fa-solid fa-circle-question"></i> Daily Online GK Quiz</a>
             </div>
         </div>
         <div style="text-align:center; margin-top:24px; padding-top:16px; border-top:1px solid #292524; font-size:0.78rem; color:#78716c;">
@@ -1504,263 +719,178 @@
         </div>
     </footer>
 
-    <!-- APP BOTTOM NAVIGATION -->
     <nav class="bottom-nav">
-        <a href="#" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
+        <a href="javascript:void(0)" onclick="closeAllFullScreens()" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
         <a href="javascript:void(0)" onclick="openExamList('railway')" class="nav-link"><i class="fa-solid fa-train"></i>Railway</a>
         <a href="javascript:void(0)" onclick="openExamList('ssc')" class="nav-link"><i class="fa-solid fa-landmark"></i>SSC</a>
-        <a href="#live-quiz" class="nav-link"><i class="fa-solid fa-bolt"></i>Live Quiz</a>
+        <a href="javascript:void(0)" onclick="openExamList('banking')" class="nav-link"><i class="fa-solid fa-building-columns"></i>Banking</a>
         <a href="javascript:void(0)" onclick="openExamList('current_affairs')" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current</a>
     </nav>
 
-    <!-- JAVASCRIPT: COMPLETE 3-LEVEL EXAM PORTAL ENGINE -->
     <script>
+        // =========================================================================
+        // MASTER EXAM DATABASE (UPSC-LEVEL NOTES + 50 PYQ SETS ENGINE)
+        // =========================================================================
         const examPortalDatabase = {
             railway: {
                 title: "🚆 Railway Recruitment Board (RRB) — All Exams",
                 exams: [
                     {
                         name: "RRB NTPC (Graduate & 12th Level)",
-                        desc: "Station Master, Goods Train Manager, Clerk & Typist Posts",
-                        badges: ["CBT-1 & CBT-2", "1/3 Negative Marking", "12th / Graduate"],
+                        desc: "Station Master, Goods Train Manager, Clerk & Typist • 50 PYQ Sets",
+                        badges: ["CBT-1 & CBT-2", "50 PYQ Quiz Sets", "UPSC-Level Notes"],
                         pattern: `
                             <div class="info-block">
-                                <h4>📋 Selection Process & Eligibility</h4>
+                                <h4>📋 Selection Stages & Normalization Rules</h4>
                                 <ul>
-                                    <li><strong>Stages:</strong> CBT-1 (Screening) → CBT-2 (Merit) → Typing Skill Test / CBAT → Document Verification.</li>
-                                    <li><strong>Qualification:</strong> 12th Pass (Under-Graduate Posts) & Any Bachelor Degree (Graduate Posts).</li>
-                                    <li><strong>Negative Marking:</strong> हर गलत उत्तर पर 1/3 अंक काटा जाएगा।</li>
+                                    <li><strong>Stage-1 (CBT-1):</strong> 100 Questions, 100 Marks, 90 Minutes (Qualifying / Screening).</li>
+                                    <li><strong>Stage-2 (CBT-2):</strong> 120 Questions, 120 Marks, 90 Minutes (Final Merit तय करता है).</li>
+                                    <li><strong>Negative Marking:</strong> प्रत्येक गलत उत्तर पर 1/3 अंक की कटौती।</li>
                                 </ul>
                             </div>
                             <table class="pattern-table">
-                                <tr><th>Subject (CBT-1 • 90 Mins)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Awareness (GK & Current Affairs)</td><td>40</td><td>40</td></tr>
-                                <tr><td>Mathematics (Arithmetic & Elementary)</td><td>30</td><td>30</td></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>30</td><td>30</td></tr>
-                                <tr><th>Total (CBT-1)</th><th>100</th><th>100</th></tr>
-                            </table>
-                            <table class="pattern-table">
-                                <tr><th>Subject (CBT-2 • 90 Mins)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Awareness</td><td>50</td><td>50</td></tr>
-                                <tr><td>Mathematics</td><td>35</td><td>35</td></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>35</td><td>35</td></tr>
-                                <tr><th>Total (CBT-2)</th><th>120</th><th>120</th></tr>
+                                <tr><th>Subject</th><th>CBT-1 Qs</th><th>CBT-2 Qs</th></tr>
+                                <tr><td>General Awareness (GS + Current Affairs)</td><td>40</td><td>50</td></tr>
+                                <tr><td>Mathematics (Arithmetic + Elementary Adv.)</td><td>30</td><td>35</td></tr>
+                                <tr><td>General Intelligence & Reasoning</td><td>30</td><td>35</td></tr>
+                                <tr><th>Total Marks (90 Minutes)</th><th>100</th><th>120</th></tr>
                             </table>
                         `,
                         syllabus: `
                             <div class="info-block">
-                                <h4>🌍 General Awareness (40 Marks in CBT-1)</h4>
+                                <h4>📚 Micro-Topic Wise Detailed Syllabus</h4>
                                 <ul>
-                                    <li>Current Events of National and International Importance (पिछले 8–12 महीने).</li>
-                                    <li>Indian History & Freedom Struggle, Indian Polity & Constitution.</li>
-                                    <li>Indian & World Geography, General Science (10th CBSE Level Physics, Chemistry, Biology).</li>
-                                    <li>Static GK: Art & Culture, National Parks, Dams, Rivers, ISRO/DRDO, Computer Basics.</li>
-                                </ul>
-                            </div>
-                            <div class="info-block">
-                                <h4>➗ Mathematics & 🧠 Reasoning</h4>
-                                <ul>
-                                    <li><strong>Maths:</strong> Number System, Decimals, Fractions, LCM/HCF, Ratio & Proportion, Percentage, Mensuration, Time & Work, Time & Distance, SI/CI, Profit & Loss, Elementary Algebra, Geometry & Trigonometry.</li>
-                                    <li><strong>Reasoning:</strong> Analogies, Number & Alphabetical Series, Coding-Decoding, Mathematical Operations, Syllogism, Venn Diagrams, Puzzle, Data Sufficiency, Statement-Conclusion.</li>
+                                    <li><strong>History & Culture:</strong> सिंधु घाटी सभ्यता, वैदिक काल, बौद्ध एवं जैन धर्म, मौर्य व गुप्त साम्राज्य, दिल्ली सल्तनत, मुगल काल, 1857 की क्रांति, भारतीय राष्ट्रीय कांग्रेस (1885–1947), गांधीवादी आंदोलन।</li>
+                                    <li><strong>Indian Polity:</strong> संविधान सभा, प्रस्तावना, मौलिक अधिकार (Art 12–35), DPSP (Art 36–51), राष्ट्रपति, संसद, सर्वोच्च न्यायालय, पंचायती राज (73वां संशोधन), महत्वपूर्ण संविधान संशोधन।</li>
+                                    <li><strong>Geography & Economy:</strong> भारत का भौतिक स्वरूप, हिमालय व प्रायद्वीपीय नदियां, मिट्टी, जलवायु, राष्ट्रीय उद्यान, खनिज, पंचवर्षीय योजनाएं, RBI मौद्रिक नीति, बजट।</li>
+                                    <li><strong>General Science:</strong> भौतिकी (मात्रक, गति, प्रकाश, विद्युत, चुंबकत्व), रसायन (परमाणु संरचना, अम्ल-क्षार, धातु-अधातु, आवर्त सारणी), जीव विज्ञान (कोशिका, मानव तंत्र, पोषण, रोग)।</li>
                                 </ul>
                             </div>
                         `,
-                        pyqs: [
-                            { q: "Q1 (RRB NTPC PYQ): भारत में पहली यात्री ट्रेन किन दो स्टेशनों के बीच चली थी?", a: "उत्तर: बोरीबंदर (मुंबई) से ठाणे (16 अप्रैल 1853, 34 किमी)" },
-                            { q: "Q2 (RRB NTPC PYQ): भारतीय संविधान की किस अनुसूची में 22 आधिकारिक भाषाओं का उल्लेख है?", a: "उत्तर: 8वीं अनुसूची (Eighth Schedule)" },
-                            { q: "Q3 (RRB NTPC PYQ): 'सफेद सोना' (White Gold) किस धातु को कहा जाता है?", a: "उत्तर: प्लैटिनम (Platinum)" }
+                        // YAHAN AAP SET 1 SE SET 50 TAK KE SETS PASTE KAR SAKTE HAIN
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: RRB NTPC CBT-1 Official Paper (Shift-1)",
+                                questions: [
+                                    {
+                                        q: "Q1. भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति को 'अध्यादेश (Ordinance)' जारी करने की शक्ति प्राप्त है?",
+                                        options: ["Article 110", "Article 123", "Article 213", "Article 356"],
+                                        answer: 1,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> संविधान के <strong>अनुच्छेद 123</strong> के तहत राष्ट्रपति को संसद के अवकाश (Recess) के दौरान अध्यादेश जारी करने की शक्ति है। यह अध्यादेश संसद के पुनः समवेत होने के 6 सप्ताह के भीतर पारित होना अनिवार्य है।<br>• <strong>Article 213:</strong> राज्यों के राज्यपाल (Governor) की अध्यादेश जारी करने की शक्ति।<br>• <strong>Article 110:</strong> धन विधेयक (Money Bill) की परिभाषा।"
+                                    },
+                                    {
+                                        q: "Q2. निम्नलिखित में से किस शासक ने 'बाजार नियंत्रण प्रणाली' (Market Control Policy) और 'दाग व हुलिया' प्रथा शुरू की थी?",
+                                        options: ["इल्तुतमिश", "बलबन", "अलाउद्दीन खिलजी", "मोहम्मद बिन तुगलक"],
+                                        answer: 2,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> दिल्ली सल्तनत के खिलजी वंश के शासक <strong>अलाउद्दीन खिलजी (1296–1316)</strong> ने विशाल स्थायी सेना के रखरखाव के लिए सख्त बाजार नियंत्रण प्रणाली लागू की, जिसके लिए 'दीवान-ए-रियासत' और 'शहना-ए-मंडी' नामक अधिकारियों की नियुक्ति की गई।"
+                                    },
+                                    {
+                                        q: "Q3. प्रकाश के किस गुण के कारण आकाश का रंग नीला दिखाई देता है और सूर्योदय व सूर्यास्त के समय सूर्य लाल दिखाई देता है?",
+                                        options: ["पूर्ण आंतरिक परावर्तन (TIR)", "प्रकाश का प्रकीर्णन (Scattering of Light)", "प्रकाश का विवर्तन (Diffraction)", "व्यतिकरण (Interference)"],
+                                        answer: 1,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> <strong>रेले प्रकीर्णन (Rayleigh Scattering)</strong> के अनुसार प्रकीर्णन की तीव्रता तरंगदैर्ध्य की चौथी घात के व्युत्क्रमानुपाती (I ∝ 1/λ⁴) होती है। नीले रंग की तरंगदैर्ध्य कम होने से उसका प्रकीर्णन सर्वाधिक होता है, जबकि लाल रंग की तरंगदैर्ध्य सबसे अधिक होने से वह दूर तक बिना बिखरे पहुंचता है।"
+                                    },
+                                    {
+                                        q: "Q4. भारत की सबसे लंबी प्रायद्वीपीय नदी (Longest Peninsular River) कौन सी है, जिसे 'दक्षिण गंगा' भी कहा जाता है?",
+                                        options: ["कृष्णा", "कावेरी", "गोदावरी", "महानदी"],
+                                        answer: 2,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> <strong>गोदावरी (1,465 किमी)</strong> प्रायद्वीपीय भारत की सबसे लंबी नदी है। यह महाराष्ट्र के नासिक जिले में <strong>त्र्यंबकेश्वर</strong> (पश्चिमी घाट) से निकलती है और बंगाल की खाड़ी में गिरती है। इसकी प्रमुख सहायक नदियां: प्राणहिता, इंद्रावती, मंजीरा, वेनगंगा और पेनगंगा हैं।"
+                                    },
+                                    {
+                                        q: "Q5. कोशिका के किस कोशिकांग (Cell Organelle) को 'आत्मघाती थैली' (Suicidal Bag) कहा जाता है?",
+                                        options: ["राइबोसोम (Ribosome)", "लाइसोसोम (Lysosome)", "गॉल्जीकाय (Golgi Body)", "माइटोकॉन्ड्रिया"],
+                                        answer: 1,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> <strong>लाइसोसोम</strong> की खोज क्रिश्चियन डी डूवे (Christian de Duve) ने की थी। इसमें शक्तिशाली जल-अपघटनी एंजाइम (Hydrolytic Enzymes) पाए जाते हैं जो क्षतिग्रस्त कोशिका को स्वयं पचा लेते हैं।"
+                                    }
+                                ]
+                            },
+                            {
+                                setTitle: "Set 2: RRB NTPC CBT-1 Official Paper (Shift-2)",
+                                questions: [
+                                    {
+                                        q: "Q1. 1929 के ऐतिहासिक लाहौर अधिवेशन की अध्यक्षता किसने की थी, जिसमें 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ था?",
+                                        options: ["महात्मा गांधी", "जवाहरलाल नेहरू", "सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल"],
+                                        answer: 1,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> दिसंबर 1929 में रावी नदी के तट पर आयोजित लाहौर अधिवेशन की अध्यक्षता <strong>पंडित जवाहरलाल नेहरू</strong> ने की थी। इसी अधिवेशन में 26 जनवरी 1930 को प्रथम स्वाधीनता दिवस मनाने का निर्णय लिया गया।"
+                                    },
+                                    {
+                                        q: "Q2. भारतीय रिज़र्व बैंक (RBI) द्वारा 'रेपो रेट' (Repo Rate) बढ़ाने का अर्थव्यवस्था पर क्या सीधा प्रभाव पड़ता है?",
+                                        options: ["बाजार में तरलता (Liquidity) बढ़ती है", "ऋण (Loans) महंगे हो जाते हैं और मुद्रास्फीति नियंत्रित होती है", "बैंक जमा पर ब्याज दरें घटती हैं", "रुपये का अवमूल्यन होता है"],
+                                        answer: 1,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> रेपो रेट वह दर है जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है। रेपो रेट बढ़ने से बैंकों के लिए उधार लेना महंगा हो जाता है, जिससे वे ग्राहकों के लिए होम/कार लोन महंगा कर देते हैं और बाजार में मुद्रा आपूर्ति (Money Supply) घटकर महंगाई (Inflation) नियंत्रित होती है।"
+                                    }
+                                ]
+                            }
                         ],
                         notes: `
                             <div class="info-block">
-                                <h4>📖 RRB NTPC High-Yield Revision Notes</h4>
+                                <h4>📖 Chapter 1: भारतीय संविधान का ऐतिहासिक विकास एवं प्रमुख अनुच्छेद (UPSC/PCS Standard)</h4>
+                                <p>भारतीय संविधान के निर्माण की नींव ब्रिटिश काल के विभिन्न अधिनियमों से पड़ी। <strong>1773 के रेगुलेटिंग एक्ट</strong> द्वारा बंगाल के गवर्नर को 'बंगाल का गवर्नर-जनरल' (प्रथम: वारेन हेस्टिंग्स) बनाया गया और 1774 में कलकत्ता में सर्वोच्च न्यायालय की स्थापना हुई।</p>
                                 <ul>
-                                    <li><strong>भारतीय रेलवे जोन:</strong> कुल 19 रेलवे जोन हैं। नवीनतम जोन 'दक्षिण तटीय रेलवे (South Coast Railway)' है जिसका मुख्यालय विशाखापत्तनम में है।</li>
-                                    <li><strong>प्रमुख अनुसंधान केंद्र:</strong> चावल अनुसंधान केंद्र (कटक), आलू अनुसंधान केंद्र (शिमला), गन्ना अनुसंधान केंद्र (लखनऊ), वन अनुसंधान संस्थान (देहरादून)।</li>
-                                    <li><strong>महत्वपूर्ण अनुच्छेद:</strong> Art. 14 (समानता), Art. 17 (अस्पृश्यता अंत), Art. 21 (प्राण एवं दैहिक स्वतंत्रता), Art. 32 (संवैधानिक उपचार)।</li>
+                                    <li><strong>1909 का मार्ले-मिंटो सुधार:</strong> इसके तहत मुस्लिम समुदाय के लिए पृथक निर्वाचक मंडल (Separate Electorate) की व्यवस्था की गई। लॉर्ड मिंटो को 'सांप्रदायिक निर्वाचन का जनक' कहा जाता है।</li>
+                                    <li><strong>1919 का मोंटेग्यू-चेम्सफोर्ड सुधार:</strong> प्रांतों में द्वैध शासन (Dyarchy) लागू किया गया और केंद्र में द्विसदनीय विधायिका की शुरुआत हुई।</li>
+                                    <li><strong>1935 का भारत शासन अधिनियम:</strong> भारतीय संविधान का लगभग 70% हिस्सा इसी अधिनियम से लिया गया है। इसके द्वारा प्रांतों में द्वैध शासन समाप्त कर केंद्र में द्वैध शासन लागू किया गया और RBI की स्थापना का प्रावधान हुआ।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 2: आधुनिक भारत का इतिहास — गांधीवादी युग (1915–1947)</h4>
+                                <p>9 जनवरी 1915 को महात्मा गांधी दक्षिण अफ्रीका से भारत लौटे (इसी उपलक्ष्य में प्रतिवर्ष <strong>प्रवासी भारतीय दिवस</strong> मनाया जाता है)।</p>
+                                <ul>
+                                    <li><strong>चंपारण सत्याग्रह (1917):</strong> भारत में गांधीजी का प्रथम सविनय अवज्ञा आंदोलन, जो नील की खेती की 'तिनकठिया प्रणाली' (3/20 भाग) के विरुद्ध राजकुमार शुक्ल के आग्रह पर हुआ।</li>
+                                    <li><strong>असहयोग आंदोलन (1920–1922):</strong> 1 अगस्त 1920 को शुरू हुआ, किंतु 4 फरवरी 1922 को गोरखपुर के <strong>चौरी-चौरा कांड</strong> के बाद गांधीजी ने इसे स्थगित कर दिया।</li>
+                                    <li><strong>सविनय अवज्ञा आंदोलन (1930):</strong> 12 मार्च 1930 को साबरमती आश्रम से 78 अनुयायियों के साथ 240 मील की दांडी यात्रा शुरू कर 6 अप्रैल 1930 को नमक कानून तोड़ा गया।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 Chapter 3: सामान्य विज्ञान — भौतिकी एवं रसायन के सिद्धांत</h4>
+                                <ul>
+                                    <li><strong>न्यूटन के गति के नियम:</strong> प्रथम नियम (जड़त्व का नियम - बल की परिभाषा देता है), द्वितीय नियम (F = ma - बल का व्यंजक देता है), तृतीय नियम (क्रिया-प्रतिक्रिया - रॉकेट का उड़ना, नाव से कूदना)।</li>
+                                    <li><strong>अम्ल एवं उनके प्राकृतिक स्रोत:</strong> सिरका (एसिटिक अम्ल), नींबू/संतरा (सिट्रिक अम्ल), इमली/अंगूर (टार्टरिक अम्ल), दही (लैक्टिक अम्ल), चींटी का डंक (मेथेनोइक/फॉर्मिक अम्ल)।</li>
                                 </ul>
                             </div>
                         `
                     },
                     {
-                        name: "RRB ALP (Assistant Loco Pilot)",
-                        desc: "Train Driving Technical Post • 10th + ITI / Diploma / B.Tech",
-                        badges: ["CBT-1 + CBT-2 + CBAT", "ITI Electrician/Fitter", "Science Special"],
+                        name: "RRB ALP & Technician",
+                        desc: "Assistant Loco Pilot & Technician Grade-I / III • 50 PYQ Sets",
+                        badges: ["CBT-1 + CBT-2", "Basic Science & Engg.", "ITI Trade Notes"],
                         pattern: `
-                            <div class="info-block">
-                                <h4>📋 RRB ALP Selection Stages</h4>
-                                <ul>
-                                    <li><strong>Stage-1 (CBT-1):</strong> 75 Questions, 75 Marks, 60 Minutes (Qualifying Nature).</li>
-                                    <li><strong>Stage-2 (CBT-2 Part A):</strong> 100 Questions, 100 Marks, 90 Minutes (Merit तय करता है).</li>
-                                    <li><strong>Stage-2 (CBT-2 Part B):</strong> Relevant Trade Test (75 Qs, 60 Mins — 35% Qualifying).</li>
-                                    <li><strong>Stage-3:</strong> CBAT (Psycho Test) + Document Verification + A1 Medical Standard.</li>
-                                </ul>
-                            </div>
                             <table class="pattern-table">
-                                <tr><th>CBT-2 Part-A Subjects</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>Basic Science & Engineering (Engineering Drawing, Units, Heat, Electricity)</td><td>40</td><td>40</td></tr>
+                                <tr><th>CBT-2 Part-A Subjects (90 Mins)</th><th>Questions</th><th>Marks</th></tr>
+                                <tr><td>Basic Science & Engineering</td><td>40</td><td>40</td></tr>
                                 <tr><td>Mathematics</td><td>25</td><td>25</td></tr>
                                 <tr><td>General Intelligence & Reasoning</td><td>25</td><td>25</td></tr>
                                 <tr><td>General Awareness & Current Affairs</td><td>10</td><td>10</td></tr>
-                                <tr><th>Total (Part-A)</th><th>100</th><th>100</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>⚙️ Basic Science & Engineering (सबसे महत्वपूर्ण - 40 Marks)</h4>
-                                <ul>
-                                    <li><strong>Engineering Drawing:</strong> Projections, Views, Drawing Instruments, Lines, Geometric Figures, Symbolic Representation.</li>
-                                    <li><strong>Physics & Engineering:</strong> Units & Measurements, Mass, Weight & Density, Work, Power & Energy, Speed & Velocity, Heat & Temperature, Basic Electricity, Levers & Simple Machines, Occupational Safety & Health, Environment Education, IT Literacy.</li>
-                                </ul>
-                            </div>
-                            <div class="info-block">
-                                <h4>🔌 Trade Syllabus (ITI Electrician / Electronics / Fitter)</h4>
-                                <ul>
-                                    <li>Ohm's Law, Kirchhoff's Laws, AC/DC Motors, Transformers, Alternators, Earthing, Domestic Wiring, Soldering, Digital Electronics & Measuring Instruments (Ammeter, Voltmeter, Multimeter).</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (RRB ALP PYQ): विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या होता है?", a: "उत्तर: ओम (Ohm - Ω)" },
-                            { q: "Q2 (RRB ALP PYQ): ट्रांसफार्मर किस सिद्धांत पर कार्य करता है?", a: "उत्तर: अन्योन्य प्रेरण (Mutual Induction) — केवल AC पर काम करता है" },
-                            { q: "Q3 (RRB ALP PYQ): प्रथम श्रेणी के उत्तोलक (First Class Lever) का उदाहरण क्या है?", a: "उत्तर: कैंची (Scissors), पिलास (Pliers), तराजू" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 RRB ALP Basic Science & Electrician Short Notes</h4>
-                                <ul>
-                                    <li><strong>महत्वपूर्ण सूत्र:</strong> ओम का नियम V = I × R | विद्युत शक्ति P = V × I = I²R | कार्य W = F × d × cosθ.</li>
-                                    <li><strong>उत्तोलक (Levers):</strong> 1st Class (आलम्ब बीच में - कैंची), 2nd Class (भार बीच में - नींबू निचोड़ने की मशीन), 3rd Class (आयास बीच में - चिमटा, मनुष्य का हाथ)।</li>
-                                    <li><strong>फ्यूज तार (Fuse Wire):</strong> यह टिन (63%) और सीसा/Lead (37%) की मिश्रधातु से बनता है—इसका गलनांक कम और प्रतिरोध उच्च होता है।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "RRB Group D (Level-1 Posts)",
-                        desc: "Track Maintainer, Pointsman, Helper & Porter • 10th / ITI",
-                        badges: ["100 Marks CBT", "25 Marks Science", "PET Running"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 RRB Group D Pattern & Physical (PET)</h4>
-                                <ul>
-                                    <li><strong>Written Exam:</strong> 100 Questions, 100 Marks, 90 Minutes (1/3 Negative Marking).</li>
-                                    <li><strong>Male PET:</strong> 35 Kg वजन उठाकर 100 मीटर 2 मिनट में + 1000 मीटर दौड़ 4 मिनट 15 सेकंड में।</li>
-                                    <li><strong>Female PET:</strong> 20 Kg वजन उठाकर 100 मीटर 2 मिनट में + 1000 मीटर दौड़ 5 मिनट 40 सेकंड में।</li>
-                                </ul>
-                            </div>
-                            <table class="pattern-table">
-                                <tr><th>Subjects</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Science (10th NCERT Level)</td><td>25</td><td>25</td></tr>
-                                <tr><td>Mathematics</td><td>25</td><td>25</td></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>30</td><td>30</td></tr>
-                                <tr><td>General Awareness & Current Affairs</td><td>20</td><td>20</td></tr>
                                 <tr><th>Total</th><th>100</th><th>100</th></tr>
                             </table>
                         `,
                         syllabus: `
                             <div class="info-block">
-                                <h4>🔬 General Science (NCERT Class 9 & 10 Focus)</h4>
+                                <h4>⚙️ Basic Science, Engineering Drawing & Trade</h4>
                                 <ul>
-                                    <li><strong>Physics:</strong> Light (Reflection & Refraction), Human Eye, Electricity, Magnetic Effects of Current, Force & Laws of Motion, Gravitation, Work & Energy, Sound.</li>
-                                    <li><strong>Chemistry:</strong> Chemical Reactions, Acids, Bases & Salts, Metals & Non-metals, Carbon & its Compounds, Periodic Classification of Elements.</li>
-                                    <li><strong>Biology:</strong> Life Processes, Control & Coordination, Reproduction, Heredity & Evolution, Cell & Tissues, Human Diseases.</li>
+                                    <li>Engineering Drawing (Projections, Views, Lines, Geometric Figures), Units & Measurements, Heat & Temperature, Basic Electricity, Levers & Simple Machines, Occupational Safety & Health, IT Literacy.</li>
                                 </ul>
                             </div>
                         `,
-                        pyqs: [
-                            { q: "Q1 (RRB Group D PYQ): आधुनिक आवर्त सारणी (Modern Periodic Table) किसने दी थी?", a: "उत्तर: हेनरी मोसले (Henry Moseley) — परमाणु क्रमांक के आधार पर" },
-                            { q: "Q2 (RRB Group D PYQ): कोशिका का 'पावर हाउस' किसे कहा जाता है?", a: "उत्तर: माइटोकॉन्ड्रिया (Mitochondria)" }
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: RRB ALP CBT-2 Basic Science & Engg. Paper",
+                                questions: [
+                                    {
+                                        q: "Q1. यदि किसी चालक तार की लंबाई को दोगुना (2L) कर दिया जाए और अनुप्रस्थ काट का क्षेत्रफल आधा (A/2) कर दिया जाए, तो उसका नया प्रतिरोध (Resistance) कितना हो जाएगा?",
+                                        options: ["2 गुना", "4 गुना", "आधा", "अपरिवर्तित रहेगा"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Formula Explanation:</strong> प्रतिरोध R = ρ(L/A) होता है। जब L' = 2L और A' = A/2 होगा, तो नया प्रतिरोध R' = ρ(2L / (A/2)) = 4 × ρ(L/A) = <strong>4R (4 गुना)</strong> हो जाएगा। ध्यान रहे कि प्रतिरोधकता (Resistivity - ρ) पदार्थ की प्रकृति पर निर्भर करती है, लंबाई या क्षेत्रफल बदलने से नहीं बदलती।"
+                                    }
+                                ]
+                            }
                         ],
                         notes: `
                             <div class="info-block">
-                                <h4>📖 NCERT Science Quick Formulas & Facts</h4>
+                                <h4>📖 ALP Master Notes: विद्युत धारा, चुंबकत्व एवं ऊष्मा</h4>
                                 <ul>
-                                    <li><strong>दर्पण सूत्र (Mirror Formula):</strong> 1/f = 1/v + 1/u | <strong>लेंस सूत्र (Lens Formula):</strong> 1/f = 1/v - 1/u.</li>
-                                    <li><strong>pH मान:</strong> शुद्ध जल (7), रक्त (7.4), नींबू रस (2.2), दूध (6.4), अम्लीय वर्षा (5.6 से कम)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "RRB Technician (Grade-I & Grade-III)",
-                        desc: "Signal & Telecom, Electrical, Mechanical & Diesel Technician",
-                        badges: ["100 Marks Single CBT", "No Psycho Test", "12th PCM / ITI"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 RRB Technician Grade-III Exam Pattern</h4>
-                                <ul>
-                                    <li><strong>Exam Mode:</strong> Single Stage CBT (100 Questions, 100 Marks, 90 Minutes).</li>
-                                    <li><strong>Qualification:</strong> 10th + ITI (Relevant Trade) या 12th Physics & Maths (S&T Post के लिए)।</li>
-                                </ul>
-                            </div>
-                            <table class="pattern-table">
-                                <tr><th>Subjects (Grade-III)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Science (Physics, Chemistry, Life Science)</td><td>40</td><td>40</td></tr>
-                                <tr><td>Mathematics</td><td>25</td><td>25</td></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>25</td><td>25</td></tr>
-                                <tr><td>General Awareness</td><td>10</td><td>10</td></tr>
-                                <tr><th>Total</th><th>100</th><th>100</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Syllabus Highlights</h4>
-                                <ul>
-                                    <li><strong>General Science (40 Marks):</strong> कक्षा 10वीं स्तर की भौतिकी, रसायन विज्ञान और जीव विज्ञान (NCERT आधारित)।</li>
-                                    <li><strong>Maths & Reasoning:</strong> Number System, BODMAS, Percentage, Ratio, Time & Work, Mensuration, Trigonometry, Coding-Decoding, Syllogism, Venn Diagram.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1: ध्वनि की चाल सबसे अधिक किस माध्यम में होती है?", a: "उत्तर: ठोस (Solid - जैसे इस्पात/Steel में ~5960 m/s)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Technician Science Capsule</h4>
-                                <ul>
-                                    <li><strong>विटामिन और कमी से रोग:</strong> Vit A (रतौंधी), Vit B1 (बेरी-बेरी), Vit C (स्कर्वी), Vit D (रिकेट्स), Vit K (रक्त का थक्का न जमना)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "RPF Constable & Sub-Inspector (SI)",
-                        desc: "Railway Protection Force • 10th Pass (Constable) / Graduate (SI)",
-                        badges: ["120 Marks CBT", "1600m Running", "High Jump & Long Jump"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 RPF CBT & Physical (PET) Standards</h4>
-                                <ul>
-                                    <li><strong>CBT Exam:</strong> 120 Questions, 120 Marks, 90 Minutes (1/3 Negative Marking).</li>
-                                    <li><strong>Constable Male Running:</strong> 1600 मीटर दौड़ 5 मिनट 45 सेकंड में | Long Jump: 14 ft | High Jump: 4 ft.</li>
-                                    <li><strong>SI Male Running:</strong> 1600 मीटर दौड़ 6 मिनट 30 सेकंड में | Long Jump: 12 ft | High Jump: 3 ft 9 inch.</li>
-                                </ul>
-                            </div>
-                            <table class="pattern-table">
-                                <tr><th>Subjects</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Awareness</td><td>50</td><td>50</td></tr>
-                                <tr><td>Arithmetic</td><td>35</td><td>35</td></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>35</td><td>35</td></tr>
-                                <tr><th>Total</th><th>120</th><th>120</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 RPF Syllabus</h4>
-                                <ul>
-                                    <li><strong>General Awareness (50 Marks):</strong> Indian History, Art & Culture, Geography, Economics, General Polity, Indian Constitution, Sports, General Science & Current Affairs.</li>
-                                    <li><strong>Arithmetic & Reasoning:</strong> Number System, Whole Numbers, Decimals, Fractions, Ratio, Percentage, Interest, Profit & Loss, Discount, Mensuration, Time & Distance, Non-Verbal & Verbal Reasoning.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (RPF PYQ): रेलवे सुरक्षा बल (RPF) की स्थापना किस अधिनियम के तहत हुई थी?", a: "उत्तर: RPF Act, 1957" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 RPF GK Booster</h4>
-                                <ul>
-                                    <li><strong>भारतीय संविधान के प्रमुख भाग:</strong> भाग-2 (नागरिकता), भाग-3 (मौलिक अधिकार), भाग-4 (नीति निदेशक तत्व), भाग-4A (मौलिक कर्तव्य)।</li>
+                                    <li><strong>किरचॉफ के नियम (Kirchhoff's Laws):</strong> प्रथम नियम (KCL - आवेश संरक्षण पर आधारित), द्वितीय नियम (KVL - ऊर्जा संरक्षण पर आधारित)।</li>
+                                    <li><strong>ऊष्मा संचरण (Heat Transfer):</strong> ठोसों में चालन (Conduction), द्रव व गैसों में संवहन (Convection), तथा सूर्य से पृथ्वी तक ऊष्मा विकिरण (Radiation) विधि द्वारा पहुंचती है।</li>
                                 </ul>
                             </div>
                         `
@@ -1772,150 +902,34 @@
                 title: "🏛️ Staff Selection Commission (SSC) — All Exams",
                 exams: [
                     {
-                        name: "SSC CGL (Combined Graduate Level)",
-                        desc: "Inspector, ASO, Auditor, Tax Assistant • Bachelor Degree",
-                        badges: ["Tier-1 + Tier-2", "200 Marks Tier-1", "Graduate Level"],
+                        name: "SSC CGL, CHSL, MTS & GD",
+                        desc: "Tier-1 & Tier-2 Pattern, Syllabus, 50 PYQ Sets & Static GK",
+                        badges: ["Tier-1 + Tier-2", "50 PYQ Sets", "Static GK Master"],
                         pattern: `
-                            <div class="info-block">
-                                <h4>📋 SSC CGL Tier-1 Pattern (60 Minutes • Qualifying)</h4>
-                                <ul>
-                                    <li>हर सही उत्तर के लिए <strong>+2 अंक</strong> और गलत उत्तर पर <strong>-0.50 अंक</strong> (Negative Marking).</li>
-                                </ul>
-                            </div>
                             <table class="pattern-table">
-                                <tr><th>Tier-1 Subjects</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>25</td><td>50</td></tr>
+                                <tr><th>SSC CGL Tier-1 Subjects (60 Mins)</th><th>Questions</th><th>Marks</th></tr>
+                                <tr><td>Reasoning</td><td>25</td><td>50</td></tr>
                                 <tr><td>General Awareness</td><td>25</td><td>50</td></tr>
-                                <tr><td>Quantitative Aptitude (Maths)</td><td>25</td><td>50</td></tr>
+                                <tr><td>Quantitative Aptitude</td><td>25</td><td>50</td></tr>
                                 <tr><td>English Comprehension</td><td>25</td><td>50</td></tr>
                                 <tr><th>Total</th><th>100</th><th>200</th></tr>
                             </table>
                         `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 SSC CGL Complete Syllabus</h4>
-                                <ul>
-                                    <li><strong>Quantitative Aptitude:</strong> Percentage, Ratio, Profit & Loss, SI/CI, Time & Work, Speed-Time-Distance, Algebra, Geometry, Mensuration, Trigonometry, Data Interpretation.</li>
-                                    <li><strong>English:</strong> Cloze Test, Reading Comprehension, Error Spotting, Sentence Improvement, Synonyms/Antonyms, Idioms & Phrases, One Word Substitution, Active/Passive, Narration.</li>
-                                    <li><strong>General Awareness:</strong> History, Polity, Geography, Economy, Static GK (Dance, Festivals, Books, Awards), Science & Current Affairs.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (SSC CGL PYQ): 'सत्रीया' (Sattriya) किस राज्य का शास्त्रीय नृत्य है?", a: "उत्तर: असम (Assam) — श्रीमंत शंकरदेव द्वारा प्रवर्तित" },
-                            { q: "Q2 (SSC CGL PYQ): किस संविधान संशोधन द्वारा मतदान की आयु 21 वर्ष से घटाकर 18 वर्ष की गई?", a: "उत्तर: 61वां संविधान संशोधन अधिनियम, 1988" }
+                        syllabus: `<div class="info-block"><h4>📚 SSC Complete Syllabus</h4><ul><li>Arithmetic & Advance Maths, English Grammar & Vocab, Verbal/Non-Verbal Reasoning, History, Polity, Geography & Static GK.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: SSC CGL Tier-1 Official Shift Paper",
+                                questions: [
+                                    {
+                                        q: "Q1. किस संविधान संशोधन द्वारा भारतीय संविधान की प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए?",
+                                        options: ["42वां संशोधन (1976)", "44वां संशोधन (1978)", "73वां संशोधन (1992)", "86वां संशोधन (2002)"],
+                                        answer: 0,
+                                        explanation: "<strong>UPSC-Level Explanation:</strong> सरदार स्वर्ण सिंह समिति की सिफारिश पर <strong>42वें संविधान संशोधन अधिनियम, 1976</strong> (जिसे 'लघु संविधान / Mini Constitution' भी कहा जाता है) द्वारा प्रस्तावना में अब तक केवल एक बार संशोधन किया गया है।"
+                                    }
+                                ]
+                            }
                         ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 SSC Static GK Master List (शास्त्रीय नृत्य)</h4>
-                                <ul>
-                                    <li>भरतनाट्यम (तमिलनाडु), कथक (उत्तर प्रदेश), कथकली व मोहिनीअट्टम (केरल), कुचिपुड़ी (आंध्र प्रदेश), ओडिसी (ओडिशा), मणिपुरी (मणिपुर), सत्रीया (असम)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "SSC CHSL (10+2 Level)",
-                        desc: "LDC, JSA & Data Entry Operator (DEO) • 12th Pass",
-                        badges: ["12th Pass", "Tier-1 + Tier-2 + Typing", "200 Marks"],
-                        pattern: `
-                            <table class="pattern-table">
-                                <tr><th>Tier-1 Subjects (60 Minutes)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>English Language (Basic Knowledge)</td><td>25</td><td>50</td></tr>
-                                <tr><td>General Intelligence</td><td>25</td><td>50</td></tr>
-                                <tr><td>Quantitative Aptitude</td><td>25</td><td>50</td></tr>
-                                <tr><td>General Awareness</td><td>25</td><td>50</td></tr>
-                                <tr><th>Total</th><th>100</th><th>200</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 SSC CHSL Syllabus</h4>
-                                <ul>
-                                    <li>10+2 स्तर का English Grammar & Vocabulary, Arithmetic & Basic Advance Maths, Verbal/Non-Verbal Reasoning, और Static GK + Current Affairs।</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (SSC CHSL PYQ): 'विंग्स ऑफ फायर' (Wings of Fire) किसकी आत्मकथा है?", a: "उत्तर: डॉ. ए.पी.जे. अब्दुल कलाम" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Important Books & Authors</h4>
-                                <ul>
-                                    <li>Discovery of India (जवाहरलाल नेहरू), Hind Swaraj (महात्मा गांधी), Anandamath (बंकिम चंद्र चटर्जी), India Wins Freedom (मौलाना अबुल कलाम आज़ाद)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "SSC MTS & Havaldar",
-                        desc: "Multi Tasking Staff & CBIC/CBN Havaldar • 10th Pass",
-                        badges: ["10th Pass", "No Negative in Session-1", "GK & English Merit"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 SSC MTS New Pattern (Final Merit केवल Session-2 से बनती है)</h4>
-                                <ul>
-                                    <li><strong>Session-1 (Qualifying • No Negative Marking):</strong> Maths (20 Qs / 60 Marks) + Reasoning (20 Qs / 60 Marks) — 45 Minutes.</li>
-                                    <li><strong>Session-2 (Merit • -1 Negative Marking):</strong> General Awareness (25 Qs / 75 Marks) + English (25 Qs / 75 Marks) — 45 Minutes.</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Session-2 High-Scoring Topics</h4>
-                                <ul>
-                                    <li><strong>General Awareness (75 Marks):</strong> Census 2011, Folk Dances, Festivals, Musical Instruments & Gharana, Sports Terms, Modern History, Polity.</li>
-                                    <li><strong>English (75 Marks):</strong> Spelling Correction, Idioms, Synonyms/Antonyms, Prepositions, Tenses, Cloze Test.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (SSC MTS PYQ): पंडित रविशंकर का संबंध किस वाद्य यंत्र से है?", a: "उत्तर: सितार (Sitar)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 वाद्य यंत्र और प्रमुख वादक</h4>
-                                <ul>
-                                    <li>तबला (जाकिर हुसैन, अल्ला रक्खा), बांसुरी (हरिप्रसाद चौरसिया), शहनाई (बिस्मिल्लाह खान), संतूर (पंडित शिवकुमार शर्मा), सरोद (अमजद अली खान)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "SSC GD Constable",
-                        desc: "BSF, CISF, CRPF, SSB, ITBP, AR & SSF • 10th Pass",
-                        badges: ["160 Marks CBT", "Hindi / English Option", "5 Km Running"],
-                        pattern: `
-                            <table class="pattern-table">
-                                <tr><th>Subjects (60 Minutes)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>General Intelligence & Reasoning</td><td>20</td><td>40</td></tr>
-                                <tr><td>General Knowledge & General Awareness</td><td>20</td><td>40</td></tr>
-                                <tr><td>Elementary Mathematics</td><td>20</td><td>40</td></tr>
-                                <tr><td>English OR Hindi (आपकी पसंद)</td><td>20</td><td>40</td></tr>
-                                <tr><th>Total</th><th>80</th><th>160</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 SSC GD Syllabus & Physical</h4>
-                                <ul>
-                                    <li><strong>सामान्य हिंदी (40 Marks):</strong> विलोम शब्द, पर्यायवाची, मुहावरे एवं लोकोक्तियां, वाक्यांश के लिए एक शब्द, वर्तनी शुद्धि, रिक्त स्थान (गद्यांश)।</li>
-                                    <li><strong>PET (Male):</strong> 5 Km दौड़ 24 मिनट में | Height: 170 cm (General/OBC/SC), 162.5 cm (ST).</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (SSC GD PYQ): 'अंधे की लकड़ी' मुहावरे का सही अर्थ क्या है?", a: "उत्तर: एकमात्र सहारा" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 भारत के प्रमुख राष्ट्रीय उद्यान (National Parks)</h4>
-                                <ul>
-                                    <li>जिम कॉर्बेट (उत्तराखंड), काजीरंगा (असम - एक सींग वाला गैंडा), गिर (गुजरात - एशियाई शेर), कान्हा (मध्य प्रदेश), सुंदरबन (पश्चिम बंगाल)।</li>
-                                </ul>
-                            </div>
-                        `
+                        notes: `<div class="info-block"><h4>📖 SSC Art & Culture Master Notes</h4><ul><li>भारत के 8 शास्त्रीय नृत्य, प्रमुख लोक नृत्य, संगीत घराने (बनारस, किराना, ग्वालियर) और प्रमुख वाद्य यंत्र वादक।</li></ul></div>`
                     }
                 ]
             },
@@ -1924,72 +938,13 @@
                 title: "🏦 Banking & Insurance Exams (IBPS & SBI)",
                 exams: [
                     {
-                        name: "IBPS PO & Clerk (CRP)",
-                        desc: "Probationary Officer & Customer Service Associate • Graduate",
-                        badges: ["Prelims + Mains", "Sectional Timing", "0.25 Negative"],
-                        pattern: `
-                            <table class="pattern-table">
-                                <tr><th>Prelims Subjects (60 Mins • 20 Mins Each)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>English Language</td><td>30</td><td>30</td></tr>
-                                <tr><td>Numerical Ability / Quantitative Aptitude</td><td>35</td><td>35</td></tr>
-                                <tr><td>Reasoning Ability</td><td>35</td><td>35</td></tr>
-                                <tr><th>Total (Prelims)</th><th>100</th><th>100</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Banking Prelims & Mains Syllabus</h4>
-                                <ul>
-                                    <li><strong>Reasoning:</strong> Seating Arrangement (Linear, Circular), Floor/Box Puzzles, Syllogism, Inequality, Blood Relation, Direction Sense, Coding-Decoding.</li>
-                                    <li><strong>Quant:</strong> Simplification/Approximation, Number Series, Quadratic Equations, Data Interpretation (Bar, Line, Pie, Caselet), Arithmetic.</li>
-                                    <li><strong>Mains GA:</strong> Last 6 Months Banking & Financial Awareness, RBI Circulars, Union Budget, Economic Survey.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (IBPS PYQ): NEFT और RTGS प्रणाली का संचालन भारत में किस संस्था द्वारा किया जाता है?", a: "उत्तर: भारतीय रिज़र्व बैंक (RBI)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Banking Abbreviations & RBI Facts</h4>
-                                <ul>
-                                    <li><strong>NPCI:</strong> National Payments Corporation of India (UPI, RuPay, IMPS का संचालन करती है)।</li>
-                                    <li><strong>IFSC Code:</strong> 11 अक्षरों का अल्फ़ान्यूमेरिक कोड (पहले 4 अक्षर बैंक का नाम, 5वां 0, अंतिम 6 ब्रांच कोड)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "IBPS RRB (Gramin Bank PO & Clerk)",
-                        desc: "Regional Rural Banks Officer Scale-I & Office Assistant",
-                        badges: ["No English in Prelims", "45 Mins Prelims", "Hindi Option in Mains"],
-                        pattern: `
-                            <table class="pattern-table">
-                                <tr><th>Prelims Subjects (Composite 45 Mins)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>Reasoning Ability</td><td>40</td><td>40</td></tr>
-                                <tr><td>Numerical Ability / Quantitative Aptitude</td><td>40</td><td>40</td></tr>
-                                <tr><th>Total (Prelims)</th><th>80</th><th>80</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 IBPS RRB Special Highlights</h4>
-                                <ul>
-                                    <li>Prelims में केवल Maths और Reasoning पूछी जाती है (45 मिनट में 80 प्रश्न)। Mains में English या Hindi में से किसी एक को चुनने का विकल्प मिलता है।</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (IBPS RRB PYQ): भारत में पहला क्षेत्रीय ग्रामीण बैंक (RRB) 'प्रथमा बैंक' कब स्थापित हुआ था?", a: "उत्तर: 2 अक्टूबर 1975 (मुरादाबाद, उत्तर प्रदेश)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 RRB Capital Structure (पूंजी हिस्सेदारी)</h4>
-                                <ul>
-                                    <li>क्षेत्रीय ग्रामीण बैंकों में पूंजी अनुपात: केंद्र सरकार (50%) : प्रायोजक बैंक/Sponsor Bank (35%) : राज्य सरकार (15%)।</li>
-                                </ul>
-                            </div>
-                        `
+                        name: "IBPS PO / Clerk & SBI Exams",
+                        desc: "Prelims + Mains Pattern, Syllabus & Banking Awareness",
+                        badges: ["Prelims + Mains", "50 PYQ Sets", "RBI Notes"],
+                        pattern: `<table class="pattern-table"><tr><th>Prelims (60 Mins)</th><th>Qs</th><th>Marks</th></tr><tr><td>English</td><td>30</td><td>30</td></tr><tr><td>Quant</td><td>35</td><td>35</td></tr><tr><td>Reasoning</td><td>35</td><td>35</td></tr></table>`,
+                        syllabus: `<div class="info-block"><h4>📚 Banking Syllabus</h4><ul><li>Puzzles, Seating Arrangement, DI, Arithmetic, Reading Comprehension & Financial Awareness.</li></ul></div>`,
+                        pyqSets: [],
+                        notes: `<div class="info-block"><h4>📖 Banking & Monetary Policy Notes</h4><ul><li>RBI की स्थापना 1935 में हिल्टन यंग आयोग की सिफारिश पर हुई।</li></ul></div>`
                     }
                 ]
             },
@@ -1998,148 +953,28 @@
                 title: "🗺️ State Exams (JSSC, JPSC & Jharkhand GK)",
                 exams: [
                     {
-                        name: "JSSC CGL (Jharkhand Graduate Level)",
-                        desc: "Assistant Branch Officer (ASO), Block Supply Officer & Secretariat",
-                        badges: ["Paper-1, 2 & 3", "Jharkhand GK 40 Qs", "3 Marks per Q"],
-                        pattern: `
-                            <table class="pattern-table">
-                                <tr><th>JSSC CGL Paper-3 (General Knowledge • 2 Hours)</th><th>Questions</th><th>Marks</th></tr>
-                                <tr><td>सामान्य अध्ययन (General Studies)</td><td>30</td><td>90</td></tr>
-                                <tr><td>सामान्य विज्ञान (General Science)</td><td>20</td><td>60</td></tr>
-                                <tr><td>सामान्य गणित (Mathematics)</td><td>20</td><td>60</td></tr>
-                                <tr><td>मानसिक क्षमता जांच (Reasoning)</td><td>20</td><td>60</td></tr>
-                                <tr><td>कंप्यूटर का मूलभूत ज्ञान (Computer)</td><td>20</td><td>60</td></tr>
-                                <tr><td>झारखंड राज्य से संबंधित ज्ञान (Jharkhand GK)</td><td>40</td><td>120</td></tr>
-                                <tr><th>Total (Paper-3)</th><th>150</th><th>450</th></tr>
-                            </table>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>🗺️ Jharkhand GK Syllabus (40 Questions = 120 Marks)</h4>
-                                <ul>
-                                    <li>झारखंड का इतिहास, प्रमुख जनजातीय विद्रोह (संथाल हूल, बिरसा उलगुलान, तिलका मांझी), झारखंड की जनजातियां, कला-संस्कृति, लोकनृत्य (छऊ, पाइका, करमा), नदियां, जलप्रपात, खनिज संपदा, उद्योग एवं प्रमुख योजनाएं।</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (JSSC PYQ): पारसनाथ पहाड़ी (सम्मेद शिखरजी) झारखंड के किस जिले में स्थित है?", a: "उत्तर: गिरिडीह जिला (ऊंचाई: 1365 मीटर)" },
-                            { q: "Q2 (JSSC PYQ): संथाल विद्रोह (हूल क्रांति) किस वर्ष हुआ था?", a: "उत्तर: 1855–56 (सिद्धो-कान्हू के नेतृत्व में)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 झारखंड सामान्य ज्ञान (Jharkhand Quick Notes)</h4>
-                                <ul>
-                                    <li><strong>राजकीय प्रतीक:</strong> वृक्ष (साल), पुष्प (पलाश), पशु (हाथी), पक्षी (कोयल)।</li>
-                                    <li><strong>प्रमुख जलप्रपात:</strong> हुंडरू जलप्रपात (स्वर्णरेखा नदी - रांची), दशम जलप्रपात (कांची नदी), बूढ़ा घाघ/लोध जलप्रपात (लातेहार - सबसे ऊंचा)।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "Jharkhand Police & Excise Constable",
-                        desc: "Jharkhand Police Constable & Utpad Sipahi • 10th Pass",
-                        badges: ["10th Pass", "10 Km Running (Male)", "Jharkhand GK"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 Physical & Written Exam</h4>
-                                <ul>
-                                    <li><strong>दौड़ (Running):</strong> पुरुषों के लिए 10 किलोमीटर (60 मिनट में) और महिलाओं के लिए 5 किलोमीटर (30 मिनट में)।</li>
-                                    <li><strong>लिखित परीक्षा:</strong> Paper-1 (क्षेत्रीय/जनजातीय भाषा - 100 Qs) और Paper-2 (हिंदी + GK + Maths - 100 Qs)।</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Syllabus</h4>
-                                <ul>
-                                    <li>हिंदी भाषा व्याकरण, झारखंड सामान्य ज्ञान, सामान्य अध्ययन और कक्षा 10 स्तर का गणित।</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1: झारखंड में कुल कितने जिले और प्रमंडल हैं?", a: "उत्तर: 24 जिले और 5 प्रमंडल (उत्तरी छोटानागपुर, दक्षिणी छोटानागपुर, संथाल परगना, पलामू, कोल्हान)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 प्रमुख जिले और उनके उपनाम</h4>
-                                <ul>
-                                    <li>धनबाद (कोयला नगरी), जमशेदपुर (इस्पात नगरी / भारत का पिट्सबर्ग), रांची (झरनों का शहर), देवघर (बाबाधाम / मंदिरों का शहर)।</li>
-                                </ul>
-                            </div>
-                        `
+                        name: "JSSC CGL & Jharkhand Police",
+                        desc: "Jharkhand GK, Tribal Revolts, Geography & PYQ Sets",
+                        badges: ["Jharkhand GK", "50 PYQ Sets", "JSSC Special"],
+                        pattern: `<div class="info-block"><h4>📋 JSSC CGL Paper-3</h4><ul><li>कुल 150 प्रश्न (450 अंक), जिसमें 40 प्रश्न केवल झारखंड सामान्य ज्ञान से पूछे जाते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>🗺️ Jharkhand GK Syllabus</h4><ul><li>संथाल हूल (1855), बिरसा उलगुलान (1895–1900), जनजातीय शासन व्यवस्था (मुंडा मानकी, मांझी परगना), खनिज एवं उद्योग।</li></ul></div>`,
+                        pyqSets: [],
+                        notes: `<div class="info-block"><h4>📖 झारखंड का इतिहास एवं भूगोल</h4><ul><li>झारखंड भारत का 40% से अधिक खनिज संपदा उत्पादक राज्य है।</li></ul></div>`
                     }
                 ]
             },
 
             school: {
-                title: "📚 Class 1 to 10 Tuition — Syllabus, Formulas & Notes",
+                title: "📚 Class 1 to 10 Tuition — NCERT Notes & Tests",
                 exams: [
                     {
-                        name: "Class 9 & 10 (Board & Foundation)",
-                        desc: "Mathematics, Science (PCB), Social Science & GK",
-                        badges: ["CBSE & State Board", "NCERT Solutions", "Formula Sheets"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 Board Exam Structure (80 Theory + 20 Internal)</h4>
-                                <ul>
-                                    <li>हर मुख्य विषय (Maths, Science, Social Science, English, Hindi) में 80 अंक की लिखित परीक्षा और 20 अंक का आंतरिक मूल्यांकन (Internal Assessment) होता है।</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Class 10 Key Subjects & Chapters</h4>
-                                <ul>
-                                    <li><strong>Mathematics:</strong> Real Numbers, Polynomials, Linear Equations, Quadratic Equations, Arithmetic Progressions (AP), Triangles, Coordinate Geometry, Trigonometry, Circles, Surface Areas & Volumes, Statistics & Probability.</li>
-                                    <li><strong>Science:</strong> Chemical Reactions, Acids-Bases-Salts, Metals-Nonmetals, Carbon Compounds, Life Processes, Light, Electricity, Magnetic Effects.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (Class 10 Board): द्विघात समीकरण ax² + bx + c = 0 का विविक्तकर (Discriminant) सूत्र क्या है?", a: "उत्तर: D = b² - 4ac" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Class 10 Trigonometry & Mensuration Quick Formulas</h4>
-                                <ul>
-                                    <li>sin²θ + cos²θ = 1  |  1 + tan²θ = sec²θ  |  1 + cot²θ = cosec²θ</li>
-                                    <li>गोले का आयतन (Volume of Sphere) = (4/3)πr³  |  पृष्ठीय क्षेत्रफल = 4πr²</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "Class 1 to 8 (Primary & Middle School)",
-                        desc: "Strong Foundation in Maths, Science, SST, English & GK",
-                        badges: ["Step-by-Step Concepts", "Tables & Basic Grammar", "Mental Maths"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📋 School Evaluation Pattern</h4>
-                                <ul>
-                                    <li>Periodic Tests (PT-1, PT-2), Half-Yearly Exam (Term-1) और Annual Exam (Term-2) के आधार पर मूल्यांकन।</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Foundation Topics (Class 1–8)</h4>
-                                <ul>
-                                    <li>Fractions, Decimals, LCM & HCF, Ratio, Percentage, Profit & Loss, Simple Interest, Basic Geometry (Triangles, Quadrilaterals, Area & Perimeter), Parts of Speech, Tenses, Indian States & Capitals.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (Class 6–8 Maths): त्रिभुज के तीनों आंतरिक कोणों का योग कितना होता है?", a: "उत्तर: 180° (180 डिग्री)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Basic Maths & GK Revision</h4>
-                                <ul>
-                                    <li>आयत का क्षेत्रफल (Area of Rectangle) = लंबाई × चौड़ाई | परिमाप (Perimeter) = 2 × (लंबाई + चौड़ाई)।</li>
-                                    <li>वर्ग का क्षेत्रफल (Area of Square) = भुजा² | परिमाप = 4 × भुजा।</li>
-                                </ul>
-                            </div>
-                        `
+                        name: "Class 1 to 10 (Maths, Science & Social Studies)",
+                        desc: "NCERT Chapter-Wise Notes, Formulas & Practice Sets",
+                        badges: ["Class 1–5", "Class 6–8", "Class 9–10 Board"],
+                        pattern: `<div class="info-block"><h4>📋 Board Exam Structure</h4><ul><li>80 Marks Theory + 20 Marks Internal Assessment.</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 NCERT Syllabus</h4><ul><li>Algebra, Trigonometry, Geometry, Mensuration, Chemical Reactions, Electricity & Light.</li></ul></div>`,
+                        pyqSets: [],
+                        notes: `<div class="info-block"><h4>📖 Class 10 Formula Sheet</h4><ul><li>D = b² - 4ac | sin²θ + cos²θ = 1 | Area of Circle = πr²</li></ul></div>`
                     }
                 ]
             },
@@ -2148,71 +983,13 @@
                 title: "📰 Current Affairs 2026 — Exam-Oriented Capsules",
                 exams: [
                     {
-                        name: "National Affairs & Cabinet Schemes 2026",
-                        desc: "PM Surya Ghar Award, Critical Mineral & VGF Energy Schemes",
-                        badges: ["November 2026", "SSC & RRB Special", "Exam Key Points"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📌 Why This Topic is Important?</h4>
-                                <ul>
-                                    <li>RRB NTPC, SSC CGL और IBPS परीक्षाओं में सरकारी योजनाओं के बजट (Outlay), लॉन्च वर्ष और मंत्रालय से सीधे 2–3 प्रश्न पूछे जाते हैं।</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Covered Sub-Topics</h4>
-                                <ul>
-                                    <li>PM Surya Ghar Excellence Award 2026, Critical Mineral Processing Scheme, Grid-Scale Energy Storage VGF, Organic Fisheries Cluster (Sikkim), Surangam Water Harvesting (Kerala).</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (Expected 2026): भारत का पहला 'Organic Fisheries Cluster' किस राज्य में स्थापित किया गया है?", a: "उत्तर: सिक्किम (सोरेंग जिला)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Complete Exam Notes</h4>
-                                <ul>
-                                    <li><strong>PM Surya Ghar:</strong> भारतीय रेलवे को PM Surya Ghar Excellence Award 2026 मिला। योजना का कुल बजट ₹75,021 करोड़ है।</li>
-                                    <li><strong>Cabinet Approvals:</strong> Critical Mineral Processing के लिए ₹2,814 करोड़ और Energy Storage VGF के लिए ₹14,500 करोड़ मंजूर किए गए।</li>
-                                </ul>
-                            </div>
-                        `
-                    },
-                    {
-                        name: "Sports, Appointments & Awards 2026",
-                        desc: "SAFF Championship, ICC, Nobel Prize 2026 & Arjuna Awards",
-                        badges: ["Sports & Honours", "Latest Appointments", "One-Liner Notes"],
-                        pattern: `
-                            <div class="info-block">
-                                <h4>📌 Exam Weightage</h4>
-                                <ul>
-                                    <li>खेल विजेता, आगामी खेल मेजबान देश, नोबेल पुरस्कार 2026 और प्रमुख नियुक्तियों से हर शिफ्ट में 2 प्रश्न आते हैं।</li>
-                                </ul>
-                            </div>
-                        `,
-                        syllabus: `
-                            <div class="info-block">
-                                <h4>📚 Covered Topics</h4>
-                                <ul>
-                                    <li>10th SAFF Championship Winner, ICC Chairman Jay Shah, Lakshya Sen Badminton Titles, Nobel Prize 2026 Winners, IBBI & National Sports Board Appointments.</li>
-                                </ul>
-                            </div>
-                        `,
-                        pyqs: [
-                            { q: "Q1 (Expected 2026): 8वें Khelo India Youth Games 2026 (तेलंगाना) का शुभंकर (Mascot) क्या है?", a: "उत्तर: नीलमणि (Neelamani)" }
-                        ],
-                        notes: `
-                            <div class="info-block">
-                                <h4>📖 Complete Sports & Awards Notes</h4>
-                                <ul>
-                                    <li><strong>SAFF Championship:</strong> भारत ने पाकिस्तान को 2–1 से हराकर 10वां खिताब जीता।</li>
-                                    <li><strong>Nobel 2026:</strong> Economics (Robert E. Hall & Michael Woodford), Literature (Anne Carson), Physics (Francis Halzen).</li>
-                                    <li><strong>Appointments:</strong> IBBI Chairman (राहुल मदान), National Sports Board Chairman (देवेश चतुर्वेदी), UNICEF India Advocate (स्मृति मंधाना)।</li>
-                                </ul>
-                            </div>
-                        `
+                        name: "November 2026 Complete Current Affairs",
+                        desc: "National, Sports, Nobel 2026, Appointments & Defence",
+                        badges: ["2026 Special", "Practice Sets", "UPSC Depth"],
+                        pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>हर प्रतियोगी परीक्षा में 8 से 15 प्रश्न Current Affairs से आते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 Topics Covered</h4><ul><li>PM Surya Ghar Award, SAFF Championship, Nobel 2026 Winners, IBBI Chairperson, Garuda Shakti 2026.</li></ul></div>`,
+                        pyqSets: [],
+                        notes: `<div class="info-block"><h4>📖 2026 Master Capsule</h4><ul><li>भारतीय रेलवे को PM Surya Ghar Excellence Award 2026 मिला। भारत ने 10वां SAFF Championship खिताब जीता।</li></ul></div>`
                     }
                 ]
             }
@@ -2220,8 +997,9 @@
 
         let activeCatKey = 'railway';
         let activeExamIndex = 0;
+        let playerScore = 0;
 
-        // LEVEL 2: OPEN SUB-EXAMS LIST
+        // FULL-SCREEN PAGE 1: OPEN SUB-EXAMS LIST
         function openExamList(catKey) {
             activeCatKey = catKey;
             const catData = examPortalDatabase[catKey];
@@ -2242,16 +1020,19 @@
                         <p>${ex.desc}</p>
                         <div class="sub-badges">${badgesHtml}</div>
                     </div>
-                    <button class="btn-download" style="padding:7px; font-size:0.78rem;">Pattern, Syllabus, PYQ & Notes →</button>
+                    <button class="btn-download" style="padding:8px; font-size:0.8rem;">Open Pattern, Syllabus, 50 PYQ Sets & Notes →</button>
                 `;
                 container.appendChild(card);
             });
 
-            document.getElementById('examDetailWindow').classList.remove('open');
-            document.getElementById('examListWindow').classList.add('open');
+            document.getElementById('examDetailPage').classList.remove('open');
+            document.getElementById('pyqSetPlayerPage').classList.remove('open');
+            const listPage = document.getElementById('examListPage');
+            listPage.classList.add('open');
+            listPage.scrollTop = 0;
         }
 
-        // LEVEL 3: OPEN FULL EXAM DASHBOARD WITH 4 TABS
+        // FULL-SCREEN PAGE 2: OPEN EXAM DASHBOARD
         function openExamDetail(catKey, examIdx) {
             activeCatKey = catKey;
             activeExamIndex = examIdx;
@@ -2260,15 +1041,16 @@
             document.getElementById('detailExamHeaderTitle').innerText = examObj.name;
             document.getElementById('backToExamsBtn').onclick = () => openExamList(catKey);
 
-            // Reset tabs to Pattern first
             const tabBtns = document.querySelectorAll('.tab-btn');
             tabBtns.forEach(b => b.classList.remove('active'));
             tabBtns[0].classList.add('active');
 
             renderExamTab('pattern');
 
-            document.getElementById('examListWindow').classList.remove('open');
-            document.getElementById('examDetailWindow').classList.add('open');
+            document.getElementById('examListPage').classList.remove('open');
+            const detailPage = document.getElementById('examDetailPage');
+            detailPage.classList.add('open');
+            detailPage.scrollTop = 0;
         }
 
         function switchExamTab(tabName, btnEl) {
@@ -2285,33 +1067,104 @@
                 contentBox.innerHTML = examObj.pattern;
             } else if (tabName === 'syllabus') {
                 contentBox.innerHTML = examObj.syllabus;
-            } else if (tabName === 'pyq') {
-                let pyqHtml = `<h4 style="margin-bottom:12px; color:#881337;">📝 Previous Year & Expected Questions (${examObj.name})</h4>`;
-                examObj.pyqs.forEach(item => {
-                    pyqHtml += `
-                        <div class="pyq-item">
-                            <p>${item.q}</p>
-                            <span class="pyq-ans">${item.a}</span>
+            } else if (tabName === 'pyq_sets') {
+                // RENDER 50 PYQ SETS GRID
+                let html = `
+                    <div class="info-block" style="border-left-color:#ea580c;">
+                        <h4>📝 ${examObj.name} — 50 Previous Year Paper Quiz Sets</h4>
+                        <p>Kisi bhi Set par touch karein aur UPSC-level detailed explanation ke saath interactive quiz practice karein:</p>
+                    </div>
+                    <div class="pyq-sets-grid">
+                `;
+                for (let i = 0; i < 50; i++) {
+                    let setObj = examObj.pyqSets[i];
+                    let title = setObj ? setObj.setTitle : `Set ${i + 1}: ${examObj.name} PYQ Paper`;
+                    let qCount = setObj ? `${setObj.questions.length} Solved PYQs` : "Practice Set Ready";
+                    html += `
+                        <div class="set-tile" onclick="openPyqSetPlayer(${i})">
+                            <h5>Set ${i + 1}</h5>
+                            <span>${title}</span>
+                            <span style="color:#15803d; margin-top:4px;"><i class="fa-solid fa-play-circle"></i> ${qCount}</span>
                         </div>
                     `;
-                });
-                contentBox.innerHTML = pyqHtml;
+                }
+                html += `</div>`;
+                contentBox.innerHTML = html;
             } else if (tabName === 'notes') {
                 contentBox.innerHTML = examObj.notes;
             }
         }
 
-        function closeWindow(winId) {
-            document.getElementById(winId).classList.remove('open');
-        }
+        // FULL-SCREEN PAGE 3: OPEN INTERACTIVE PYQ SET QUIZ PLAYER
+        function openPyqSetPlayer(setIndex) {
+            const examObj = examPortalDatabase[activeCatKey].exams[activeExamIndex];
+            // Agar specific set abhi add nahi hua hai to Set 1 ke questions fallback mein dikhayega
+            const setObj = examObj.pyqSets[setIndex] || examObj.pyqSets[0];
 
-        function closeOnOutside(event, winId) {
-            if (event.target.id === winId) {
-                closeWindow(winId);
+            playerScore = 0;
+            document.getElementById('playerScoreBadge').innerText = "Score: 0";
+            document.getElementById('playerSetTitle').innerText = setObj ? `Set ${setIndex + 1} • ${examObj.name}` : `Set ${setIndex + 1}`;
+
+            const qContainer = document.getElementById('pyqQuestionsContainer');
+            if (!setObj || !setObj.questions || setObj.questions.length === 0) {
+                qContainer.innerHTML = `<div class="info-block"><h4>Is Set ke questions jald hi update kiye jayenge!</h4></div>`;
+            } else {
+                let qHtml = `<div class="info-block"><h4>${setObj.setTitle}</h4><p>Har sawal ka sahi option chunein—turant green/red result aur UPSC-level detailed explanation khulega.</p></div>`;
+                setObj.questions.forEach((item, qIdx) => {
+                    let optsHtml = item.options.map((opt, oIdx) => `
+                        <button class="mock-opt-btn" id="q_${qIdx}_opt_${oIdx}" onclick="answerMockQuestion(${qIdx}, ${oIdx}, ${item.answer})">
+                            <strong>${String.fromCharCode(65 + oIdx)}.</strong> ${opt}
+                        </button>
+                    `).join('');
+
+                    qHtml += `
+                        <div class="mock-quiz-card" id="mock_card_${qIdx}" data-answered="false">
+                            <div class="mock-q-title">${item.q}</div>
+                            <div>${optsHtml}</div>
+                            <div class="upsc-exp-box" id="exp_box_${qIdx}">
+                                ${item.explanation}
+                            </div>
+                        </div>
+                    `;
+                });
+                qContainer.innerHTML = qHtml;
             }
+
+            const playerPage = document.getElementById('pyqSetPlayerPage');
+            playerPage.classList.add('open');
+            playerPage.scrollTop = 0;
         }
 
-        // SEARCH & FILTER
+        function answerMockQuestion(qIdx, selectedIdx, correctIdx) {
+            const card = document.getElementById(`mock_card_${qIdx}`);
+            if (card.getAttribute('data-answered') === 'true') return;
+            card.setAttribute('data-answered', 'true');
+
+            const selectedBtn = document.getElementById(`q_${qIdx}_opt_${selectedIdx}`);
+            const correctBtn = document.getElementById(`q_${qIdx}_opt_${correctIdx}`);
+
+            if (selectedIdx === correctIdx) {
+                selectedBtn.classList.add('is-correct');
+                playerScore += 10;
+                document.getElementById('playerScoreBadge').innerText = "Score: " + playerScore;
+            } else {
+                selectedBtn.classList.add('is-wrong');
+                correctBtn.classList.add('is-correct');
+            }
+
+            document.getElementById(`exp_box_${qIdx}`).style.display = 'block';
+        }
+
+        function closeFullScreen(pageId) {
+            document.getElementById(pageId).classList.remove('open');
+        }
+
+        function closeAllFullScreens() {
+            document.getElementById('examListPage').classList.remove('open');
+            document.getElementById('examDetailPage').classList.remove('open');
+            document.getElementById('pyqSetPlayerPage').classList.remove('open');
+        }
+
         function searchPortal() {
             let query = document.getElementById('globalSearch').value.toLowerCase();
             let items = document.querySelectorAll('.searchable');
@@ -2324,45 +1177,20 @@
         function filterByCategory(category, element) {
             document.querySelectorAll('.cat-pill').forEach(pill => pill.classList.remove('active'));
             if(element) element.classList.add('active');
-
             let items = document.querySelectorAll('.searchable');
             items.forEach(item => {
                 let itemCat = item.getAttribute('data-cat');
-                if (category === 'all' || itemCat === category || itemCat === 'all') {
-                    item.style.display = '';
-                } else {
-                    item.style.display = 'none';
-                }
+                item.style.display = (category === 'all' || itemCat === category || itemCat === 'all') ? '' : 'none';
             });
         }
 
-        // LIVE INTERACTIVE QUIZ
+        // HOME QUICK QUIZ
         const quizData = [
-            {
-                q: "Q1. भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' (Money Bill) की परिभाषा दी गई है?",
-                options: ["Article 108", "Article 110", "Article 112", "Article 123"],
-                answer: 1
-            },
-            {
-                q: "Q2. 10वां SAFF Championship 2026 खिताब भारत ने किस देश को हराकर जीता?",
-                options: ["बांग्लादेश", "नेपाल", "पाकिस्तान", "मालदीव"],
-                answer: 2
-            },
-            {
-                q: "Q3. विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या होता है?",
-                options: ["वाट (Watt)", "ओम (Ohm)", "वोल्ट (Volt)", "एम्पियर (Ampere)"],
-                answer: 1
-            },
-            {
-                q: "Q4. भारतीय रेलवे को 2026 में किस योजना के तहत उत्कृष्टता पुरस्कार मिला?",
-                options: ["PM Surya Ghar Yojana", "PM Kusum Yojana", "Ujala Yojana", "Make in India"],
-                answer: 0
-            }
+            { q: "Q1. भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' की परिभाषा दी गई है?", options: ["Article 108", "Article 110", "Article 112", "Article 123"], answer: 1 },
+            { q: "Q2. 10वां SAFF Championship 2026 खिताब भारत ने किस देश को हराकर जीता?", options: ["बांग्लादेश", "नेपाल", "पाकिस्तान", "मालदीव"], answer: 2 },
+            { q: "Q3. विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या होता है?", options: ["वाट (Watt)", "ओम (Ohm)", "वोल्ट (Volt)", "एम्पियर (Ampere)"], answer: 1 }
         ];
-
-        let currentQ = 0;
-        let score = 0;
-        let answered = false;
+        let currentQ = 0, score = 0, answered = false;
 
         function loadQuiz() {
             answered = false;
@@ -2371,39 +1199,29 @@
             document.getElementById('questionText').innerText = qObj.q;
             let optBox = document.getElementById('optionsBox');
             optBox.innerHTML = "";
-
             qObj.options.forEach((opt, index) => {
                 let btn = document.createElement('button');
                 btn.className = 'quiz-opt';
                 btn.innerText = opt;
-                btn.onclick = () => checkAnswer(index, btn);
+                btn.onclick = () => {
+                    if (answered) return;
+                    answered = true;
+                    let allBtns = document.querySelectorAll('.quiz-opt');
+                    if (index === qObj.answer) {
+                        btn.classList.add('correct');
+                        score += 10;
+                        document.getElementById('quizScore').innerText = "Score: " + score;
+                        document.getElementById('quizFeedback').innerText = "✅ Sahi Jawab! +10 Points";
+                    } else {
+                        btn.classList.add('wrong');
+                        allBtns[qObj.answer].classList.add('correct');
+                        document.getElementById('quizFeedback').innerText = "❌ Galat! Green wala sahi hai.";
+                    }
+                };
                 optBox.appendChild(btn);
             });
         }
-
-        function checkAnswer(selectedIndex, btnElement) {
-            if (answered) return;
-            answered = true;
-            let correctIndex = quizData[currentQ].answer;
-            let allBtns = document.querySelectorAll('.quiz-opt');
-
-            if (selectedIndex === correctIndex) {
-                btnElement.classList.add('correct');
-                score += 10;
-                document.getElementById('quizScore').innerText = "Score: " + score;
-                document.getElementById('quizFeedback').innerText = "✅ Sahi Jawab! +10 Points";
-            } else {
-                btnElement.classList.add('wrong');
-                allBtns[correctIndex].classList.add('correct');
-                document.getElementById('quizFeedback').innerText = "❌ Galat! Green wala sahi hai.";
-            }
-        }
-
-        function nextQuestion() {
-            currentQ = (currentQ + 1) % quizData.length;
-            loadQuiz();
-        }
-
+        function nextQuestion() { currentQ = (currentQ + 1) % quizData.length; loadQuiz(); }
         loadQuiz();
     </script>
 </body>
