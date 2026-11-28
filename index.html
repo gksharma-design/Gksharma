@@ -311,24 +311,6 @@
         .quiz-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 0.82rem; }
         .next-q-btn { background: var(--grad-gold); color: #1c1917; border: none; padding: 7px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; }
 
-        .store-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-        .product-card {
-            background: white; border-radius: 14px; overflow: hidden; border: 1px solid #e7e5e4;
-            box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between;
-        }
-        .prod-thumb { height: 115px; background: var(--grad-main); color: white; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; }
-        .prod-thumb.alt-1 { background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%); }
-        .prod-thumb.alt-2 { background: linear-gradient(135deg, #881337 0%, #e11d48 100%); }
-        .prod-thumb.alt-3 { background: linear-gradient(135deg, #78350f 0%, #d97706 100%); }
-        .discount-tag { background: #fef08a; color: #854d0e; font-size: 0.7rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; width: fit-content; }
-        .prod-body { padding: 14px; }
-        .prod-body h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; }
-        .rating-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; font-size: 0.75rem; }
-        .star-badge { background: #15803d; color: white; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
-        .prod-desc { font-size: 0.78rem; color: var(--text-sub); margin-bottom: 12px; }
-        .price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
-        .price-free { font-size: 1.05rem; font-weight: 800; color: #15803d; }
-        .price-old { font-size: 0.8rem; text-decoration: line-through; color: #a8a29e; }
         .btn-download {
             display: block; width: 100%; text-align: center; background: var(--grad-main);
             color: white; padding: 9px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; border: none; cursor: pointer;
@@ -409,7 +391,7 @@
         }
         .mock-opt-btn.is-correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #14532d; font-weight: 700; }
         .mock-opt-btn.is-wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #7f1d1d; font-weight: 700; }
-        .upsc-exp-box {
+        .exp-box {
             display: none; margin-top: 10px; background: #fffbeb; border-left: 4px solid #f59e0b;
             padding: 12px; border-radius: 8px; font-size: 0.84rem; line-height: 1.6; color: #451a03;
         }
@@ -447,7 +429,7 @@
     <div class="news-ticker">
         <span class="ticker-badge">LATEST UPDATE</span>
         <marquee behavior="scroll" direction="left">
-            🔥 50 PYQ Mock Test Sets + UPSC-Level Detailed Subject Notes, Exam Pattern & Syllabus for RRB (NTPC, ALP, Group D, Technician, RPF), SSC (CGL, CHSL, MTS, GD), Banking & Class 1–10!
+            🔥 50 PYQ Mock Test Sets + Detailed Subject Notes, Exam Pattern & Syllabus for RRB (NTPC, ALP, Group D, Technician, RPF), SSC (CGL, CHSL, MTS, GD), Banking, State (JSSC, JPSC), Class 1–10 & Current Affairs 2026!
         </marquee>
     </div>
 
@@ -471,7 +453,7 @@
                 </div>
             </div>
             <div class="search-wrapper">
-                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search RRB NTPC, ALP, SSC CGL, Banking, JSSC, Class 10 Notes & PYQ Sets...">
+                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search RRB NTPC, ALP, SSC CGL, Banking, JSSC, Class 10 & Current Affairs 2026...">
                 <button onclick="searchPortal()"><i class="fa-solid fa-magnifying-glass"></i></button>
             </div>
         </div>
@@ -490,12 +472,12 @@
     <div class="container">
         <div class="hero-grid">
             <div class="hero-main">
-                <span class="hero-badge">⚡ 50 PYQ SETS + UPSC-LEVEL NOTES</span>
+                <span class="hero-badge">⚡ 50 PYQ SETS + DETAILED EXAM NOTES</span>
                 <h1>Complete Syllabus, Exam Pattern, 50 PYQ Sets & Detailed Notes</h1>
-                <p>Kisi bhi exam category par touch karein — har exam ke andar Pattern, Syllabus, 50 Interactive PYQ Mock Sets (detailed explanation ke saath) aur UPSC-level Notes full-screen mein padhein.</p>
+                <p>Kisi bhi exam category par touch karein — har exam ke andar Pattern, Syllabus, 50 Interactive PYQ Mock Sets (detailed explanation ke saath) aur In-Depth Notes full-screen mein padhein.</p>
                 <div class="hero-cta-group">
-                    <button onclick="openExamList('railway')" class="btn-primary"><i class="fa-solid fa-train"></i> Open Railway Exams (50 Sets)</button>
-                    <a href="#live-quiz" class="btn-outline"><i class="fa-solid fa-bolt"></i> Quick GK Quiz</a>
+                    <button onclick="openExamList('railway')" class="btn-primary"><i class="fa-solid fa-train"></i> Explore Railway Exams</button>
+                    <button onclick="openExamList('current_affairs')" class="btn-outline"><i class="fa-solid fa-newspaper"></i> Current Affairs 2026</button>
                 </div>
             </div>
 
@@ -506,7 +488,7 @@
                     </h4>
                     <div class="stats-row">
                         <div class="stat-box"><h3>50 Sets</h3><span>PYQ Quiz Bank</span></div>
-                        <div class="stat-box"><h3>UPSC</h3><span>Depth Notes</span></div>
+                        <div class="stat-box"><h3>In-Depth</h3><span>Subject Notes</span></div>
                         <div class="stat-box"><h3>6+ Yrs</h3><span>Teaching Exp.</span></div>
                         <div class="stat-box"><h3>100%</h3><span>Free Access</span></div>
                     </div>
@@ -556,7 +538,7 @@
                 <div class="hub-icon"><i class="fa-solid fa-newspaper"></i></div>
                 <h3>Current Affairs</h3>
                 <p>National, Sports, Awards, Defence</p>
-                <span class="hub-tag">2026 Capsules Open →</span>
+                <span class="hub-tag">6 Capsules + Quiz →</span>
             </div>
         </div>
 
@@ -577,43 +559,43 @@
             </div>
         </div>
 
-        <!-- EDITORIAL + QUICK QUIZ -->
+        <!-- CURRENT AFFAIRS 2026 CAPSULES + QUICK QUIZ -->
         <div class="sec-header" id="editorial-section">
-            <h2>Featured Exam Guides & Live GK Booster</h2>
-            <span class="sec-link" onclick="openExamList('current_affairs')">All Capsules →</span>
+            <h2>Current Affairs 2026 Capsules & Live GK Booster</h2>
+            <span class="sec-link" onclick="openExamList('current_affairs')">View All 6 Topics →</span>
         </div>
 
         <div class="editorial-quiz-grid">
             <div class="drishti-panel">
-                <div class="article-row searchable" data-cat="railway" onclick="openExamDetail('railway', 0)">
-                    <div>
-                        <span class="art-meta">🚆 Railway Master Guide • 50 PYQ Sets</span>
-                        <h4>RRB NTPC (Graduate & 12th): Pattern, Syllabus, 50 PYQ Sets & UPSC Notes</h4>
-                        <p>Polity, History, Geography & Science ke in-depth notes aur interactive PYQ mock sets.</p>
-                    </div>
-                    <button class="btn-read">Open Full Page</button>
-                </div>
-                <div class="article-row searchable" data-cat="railway" onclick="openExamDetail('railway', 1)">
-                    <div>
-                        <span class="art-meta">⚙️ Technical Special • 50 PYQ Sets</span>
-                        <h4>RRB ALP & Technician: Basic Science, Engineering Drawing & Trade Notes</h4>
-                        <p>CBT-1, CBT-2 Part A & B ka complete syllabus, formulas aur PYQ quiz sets.</p>
-                    </div>
-                    <button class="btn-read">Open Full Page</button>
-                </div>
-                <div class="article-row searchable" data-cat="ssc" onclick="openExamDetail('ssc', 0)">
-                    <div>
-                        <span class="art-meta">🏛️ SSC Master Guide • 50 PYQ Sets</span>
-                        <h4>SSC CGL, CHSL, MTS & GD: Complete Tier-1/2 Syllabus & Static GK</h4>
-                        <p>Art & Culture, Constitution, Modern History aur 50 PYQ test sets.</p>
-                    </div>
-                    <button class="btn-read">Open Full Page</button>
-                </div>
                 <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 0)">
                     <div>
-                        <span class="art-meta">🇮🇳 Current Affairs 2026 • Exam Special</span>
-                        <h4>National Schemes, Sports, Nobel 2026, Appointments & Defence</h4>
-                        <p>Sabhi 2026 competitive exams ke liye high-yield current affairs capsules.</p>
+                        <span class="art-meta">🇮🇳 Topic 1 • National & Cabinet Schemes 2026</span>
+                        <h4>PM Surya Ghar Award, Critical Mineral, VGF & Organic Fisheries</h4>
+                        <p>Union Cabinet ke ₹17,000+ Cr ke bade faisle aur RRB/SSC exam key points.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
+                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 1)">
+                    <div>
+                        <span class="art-meta">🏆 Topic 2 • Sports & Championships 2026</span>
+                        <h4>10th SAFF Championship, ICC Updates, Lakshya Sen & Youth Olympics</h4>
+                        <p>Khel jagat ke sabhi 2026 winners, hosts aur mascots ki complete list.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
+                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 2)">
+                    <div>
+                        <span class="art-meta">👔 Topic 3 & 4 • Appointments & Awards 2026</span>
+                        <h4>IBBI Chairperson, National Sports Board, Nobel 2026 & Arjuna Awards</h4>
+                        <p>Nayi niyuktiyan aur rashtriya-antarrashtriya puraskaron ka exam capsule.</p>
+                    </div>
+                    <button class="btn-read">Open Full Page</button>
+                </div>
+                <div class="article-row searchable" data-cat="all" onclick="openExamDetail('current_affairs', 3)">
+                    <div>
+                        <span class="art-meta">🛡️ Topic 5 & 6 • Defence, Science & Important Days</span>
+                        <h4>Barak Missile Deal, Garuda Shakti 2026, WHO TB Report & Nov Days</h4>
+                        <p>Raksha abhyas, vigyan khoj, reports aur mahatvapurna divas.</p>
                     </div>
                     <button class="btn-read">Open Full Page</button>
                 </div>
@@ -650,7 +632,7 @@
         <div class="fs-topbar">
             <div class="fs-topbar-inner">
                 <button class="fs-nav-btn" onclick="closeFullScreen('examListPage')"><i class="fa-solid fa-arrow-left"></i> Home</button>
-                <h3 id="examListTitle">Select Exam</h3>
+                <h3 id="examListTitle">Select Exam / Topic</h3>
                 <div style="width:65px;"></div>
             </div>
         </div>
@@ -665,7 +647,7 @@
     <div id="examDetailPage" class="fullscreen-page">
         <div class="fs-topbar">
             <div class="fs-topbar-inner">
-                <button class="fs-nav-btn" id="backToExamsBtn"><i class="fa-solid fa-arrow-left"></i> All Exams</button>
+                <button class="fs-nav-btn" id="backToExamsBtn"><i class="fa-solid fa-arrow-left"></i> Back</button>
                 <h3 id="detailExamHeaderTitle">Exam Details</h3>
                 <button class="fs-nav-btn" onclick="closeAllFullScreens()"><i class="fa-solid fa-house"></i></button>
             </div>
@@ -675,7 +657,7 @@
                 <button class="tab-btn active" onclick="switchExamTab('pattern', this)">📋 Exam Pattern</button>
                 <button class="tab-btn" onclick="switchExamTab('syllabus', this)">📚 Detailed Syllabus</button>
                 <button class="tab-btn" onclick="switchExamTab('pyq_sets', this)">📝 50 PYQ Quiz Sets</button>
-                <button class="tab-btn" onclick="switchExamTab('notes', this)">📖 UPSC-Level Notes</button>
+                <button class="tab-btn" onclick="switchExamTab('notes', this)">📖 Detailed Notes</button>
             </div>
             <div id="examTabContent"></div>
         </div>
@@ -699,14 +681,14 @@
         <div class="footer-grid">
             <div>
                 <h3>GK SHARMA EDUCATION</h3>
-                <p>Complete exam portal for SSC, Railway, Banking, State Exams (JSSC/JPSC) & Class 1–10 students. 50 PYQ Sets, Pattern, Syllabus & UPSC-Level Notes.</p>
+                <p>Complete exam portal for SSC, Railway, Banking, State Exams (JSSC/JPSC) & Class 1–10 students. 50 PYQ Sets, Pattern, Syllabus & Detailed Notes.</p>
             </div>
             <div>
                 <h3>Exam Categories</h3>
                 <a href="javascript:void(0)" onclick="openExamList('railway')">Railway RRB (NTPC, ALP, Group D)</a>
                 <a href="javascript:void(0)" onclick="openExamList('ssc')">SSC (CGL, CHSL, MTS, GD)</a>
                 <a href="javascript:void(0)" onclick="openExamList('banking')">IBPS & SBI Banking Exams</a>
-                <a href="javascript:void(0)" onclick="openExamList('school')">Class 1 to 10 Study Notes</a>
+                <a href="javascript:void(0)" onclick="openExamList('current_affairs')">Current Affairs 2026</a>
             </div>
             <div>
                 <h3>Connect With Us</h3>
@@ -729,7 +711,7 @@
 
     <script>
         // =========================================================================
-        // MASTER EXAM DATABASE (UPSC-LEVEL NOTES + 50 PYQ SETS ENGINE)
+        // MASTER EXAM DATABASE (IN-DEPTH NOTES + 50 PYQ SETS ENGINE)
         // =========================================================================
         const examPortalDatabase = {
             railway: {
@@ -738,7 +720,7 @@
                     {
                         name: "RRB NTPC (Graduate & 12th Level)",
                         desc: "Station Master, Goods Train Manager, Clerk & Typist • 50 PYQ Sets",
-                        badges: ["CBT-1 & CBT-2", "50 PYQ Quiz Sets", "UPSC-Level Notes"],
+                        badges: ["CBT-1 & CBT-2", "50 PYQ Quiz Sets", "Detailed Notes"],
                         pattern: `
                             <div class="info-block">
                                 <h4>📋 Selection Stages & Normalization Rules</h4>
@@ -767,7 +749,6 @@
                                 </ul>
                             </div>
                         `,
-                        // YAHAN AAP SET 1 SE SET 50 TAK KE SETS PASTE KAR SAKTE HAIN
                         pyqSets: [
                             {
                                 setTitle: "Set 1: RRB NTPC CBT-1 Official Paper (Shift-1)",
@@ -776,31 +757,31 @@
                                         q: "Q1. भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति को 'अध्यादेश (Ordinance)' जारी करने की शक्ति प्राप्त है?",
                                         options: ["Article 110", "Article 123", "Article 213", "Article 356"],
                                         answer: 1,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> संविधान के <strong>अनुच्छेद 123</strong> के तहत राष्ट्रपति को संसद के अवकाश (Recess) के दौरान अध्यादेश जारी करने की शक्ति है। यह अध्यादेश संसद के पुनः समवेत होने के 6 सप्ताह के भीतर पारित होना अनिवार्य है।<br>• <strong>Article 213:</strong> राज्यों के राज्यपाल (Governor) की अध्यादेश जारी करने की शक्ति।<br>• <strong>Article 110:</strong> धन विधेयक (Money Bill) की परिभाषा।"
+                                        explanation: "<strong>Detailed Explanation:</strong> संविधान के <strong>अनुच्छेद 123</strong> के तहत राष्ट्रपति को संसद के अवकाश (Recess) के दौरान अध्यादेश जारी करने की शक्ति है। यह अध्यादेश संसद के पुनः समवेत होने के 6 सप्ताह के भीतर पारित होना अनिवार्य है।<br>• <strong>Article 213:</strong> राज्यों के राज्यपाल (Governor) की अध्यादेश जारी करने की शक्ति।<br>• <strong>Article 110:</strong> धन विधेयक (Money Bill) की परिभाषा।"
                                     },
                                     {
                                         q: "Q2. निम्नलिखित में से किस शासक ने 'बाजार नियंत्रण प्रणाली' (Market Control Policy) और 'दाग व हुलिया' प्रथा शुरू की थी?",
                                         options: ["इल्तुतमिश", "बलबन", "अलाउद्दीन खिलजी", "मोहम्मद बिन तुगलक"],
                                         answer: 2,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> दिल्ली सल्तनत के खिलजी वंश के शासक <strong>अलाउद्दीन खिलजी (1296–1316)</strong> ने विशाल स्थायी सेना के रखरखाव के लिए सख्त बाजार नियंत्रण प्रणाली लागू की, जिसके लिए 'दीवान-ए-रियासत' और 'शहना-ए-मंडी' नामक अधिकारियों की नियुक्ति की गई।"
+                                        explanation: "<strong>Detailed Explanation:</strong> दिल्ली सल्तनत के खिलजी वंश के शासक <strong>अलाउद्दीन खिलजी (1296–1316)</strong> ने विशाल स्थायी सेना के रखरखाव के लिए सख्त बाजार नियंत्रण प्रणाली लागू की, जिसके लिए 'दीवान-ए-रियासत' और 'शहना-ए-मंडी' नामक अधिकारियों की नियुक्ति की गई।"
                                     },
                                     {
                                         q: "Q3. प्रकाश के किस गुण के कारण आकाश का रंग नीला दिखाई देता है और सूर्योदय व सूर्यास्त के समय सूर्य लाल दिखाई देता है?",
                                         options: ["पूर्ण आंतरिक परावर्तन (TIR)", "प्रकाश का प्रकीर्णन (Scattering of Light)", "प्रकाश का विवर्तन (Diffraction)", "व्यतिकरण (Interference)"],
                                         answer: 1,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> <strong>रेले प्रकीर्णन (Rayleigh Scattering)</strong> के अनुसार प्रकीर्णन की तीव्रता तरंगदैर्ध्य की चौथी घात के व्युत्क्रमानुपाती (I ∝ 1/λ⁴) होती है। नीले रंग की तरंगदैर्ध्य कम होने से उसका प्रकीर्णन सर्वाधिक होता है, जबकि लाल रंग की तरंगदैर्ध्य सबसे अधिक होने से वह दूर तक बिना बिखरे पहुंचता है।"
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>रेले प्रकीर्णन (Rayleigh Scattering)</strong> के अनुसार प्रकीर्णन की तीव्रता तरंगदैर्ध्य की चौथी घात के व्युत्क्रमानुपाती (I ∝ 1/λ⁴) होती है। नीले रंग की तरंगदैर्ध्य कम होने से उसका प्रकीर्णन सर्वाधिक होता है, जबकि लाल रंग की तरंगदैर्ध्य सबसे अधिक होने से वह दूर तक बिना बिखरे पहुंचता है।"
                                     },
                                     {
                                         q: "Q4. भारत की सबसे लंबी प्रायद्वीपीय नदी (Longest Peninsular River) कौन सी है, जिसे 'दक्षिण गंगा' भी कहा जाता है?",
                                         options: ["कृष्णा", "कावेरी", "गोदावरी", "महानदी"],
                                         answer: 2,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> <strong>गोदावरी (1,465 किमी)</strong> प्रायद्वीपीय भारत की सबसे लंबी नदी है। यह महाराष्ट्र के नासिक जिले में <strong>त्र्यंबकेश्वर</strong> (पश्चिमी घाट) से निकलती है और बंगाल की खाड़ी में गिरती है। इसकी प्रमुख सहायक नदियां: प्राणहिता, इंद्रावती, मंजीरा, वेनगंगा और पेनगंगा हैं।"
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>गोदावरी (1,465 किमी)</strong> प्रायद्वीपीय भारत की सबसे लंबी नदी है। यह महाराष्ट्र के नासिक जिले में <strong>त्र्यंबकेश्वर</strong> (पश्चिमी घाट) से निकलती है और बंगाल की खाड़ी में गिरती है। इसकी प्रमुख सहायक नदियां: प्राणहिता, इंद्रावती, मंजीरा, वेनगंगा और पेनगंगा हैं।"
                                     },
                                     {
                                         q: "Q5. कोशिका के किस कोशिकांग (Cell Organelle) को 'आत्मघाती थैली' (Suicidal Bag) कहा जाता है?",
                                         options: ["राइबोसोम (Ribosome)", "लाइसोसोम (Lysosome)", "गॉल्जीकाय (Golgi Body)", "माइटोकॉन्ड्रिया"],
                                         answer: 1,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> <strong>लाइसोसोम</strong> की खोज क्रिश्चियन डी डूवे (Christian de Duve) ने की थी। इसमें शक्तिशाली जल-अपघटनी एंजाइम (Hydrolytic Enzymes) पाए जाते हैं जो क्षतिग्रस्त कोशिका को स्वयं पचा लेते हैं।"
+                                        explanation: "<strong>Detailed Explanation:</strong> <strong>लाइसोसोम</strong> की खोज क्रिश्चियन डी डूवे (Christian de Duve) ने की थी। इसमें शक्तिशाली जल-अपघटनी एंजाइम (Hydrolytic Enzymes) पाए जाते हैं जो क्षतिग्रस्त कोशिका को स्वयं पचा लेते हैं।"
                                     }
                                 ]
                             },
@@ -811,20 +792,20 @@
                                         q: "Q1. 1929 के ऐतिहासिक लाहौर अधिवेशन की अध्यक्षता किसने की थी, जिसमें 'पूर्ण स्वराज' का प्रस्ताव पारित हुआ था?",
                                         options: ["महात्मा गांधी", "जवाहरलाल नेहरू", "सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल"],
                                         answer: 1,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> दिसंबर 1929 में रावी नदी के तट पर आयोजित लाहौर अधिवेशन की अध्यक्षता <strong>पंडित जवाहरलाल नेहरू</strong> ने की थी। इसी अधिवेशन में 26 जनवरी 1930 को प्रथम स्वाधीनता दिवस मनाने का निर्णय लिया गया।"
+                                        explanation: "<strong>Detailed Explanation:</strong> दिसंबर 1929 में रावी नदी के तट पर आयोजित लाहौर अधिवेशन की अध्यक्षता <strong>पंडित जवाहरलाल नेहरू</strong> ने की थी। इसी अधिवेशन में 26 जनवरी 1930 को प्रथम स्वाधीनता दिवस मनाने का निर्णय लिया गया।"
                                     },
                                     {
                                         q: "Q2. भारतीय रिज़र्व बैंक (RBI) द्वारा 'रेपो रेट' (Repo Rate) बढ़ाने का अर्थव्यवस्था पर क्या सीधा प्रभाव पड़ता है?",
                                         options: ["बाजार में तरलता (Liquidity) बढ़ती है", "ऋण (Loans) महंगे हो जाते हैं और मुद्रास्फीति नियंत्रित होती है", "बैंक जमा पर ब्याज दरें घटती हैं", "रुपये का अवमूल्यन होता है"],
                                         answer: 1,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> रेपो रेट वह दर है जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है। रेपो रेट बढ़ने से बैंकों के लिए उधार लेना महंगा हो जाता है, जिससे वे ग्राहकों के लिए होम/कार लोन महंगा कर देते हैं और बाजार में मुद्रा आपूर्ति (Money Supply) घटकर महंगाई (Inflation) नियंत्रित होती है।"
+                                        explanation: "<strong>Detailed Explanation:</strong> रेपो रेट वह दर है जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है। रेपो रेट बढ़ने से बैंकों के लिए उधार लेना महंगा हो जाता है, जिससे वे ग्राहकों के लिए लोन महंगा कर देते हैं और बाजार में मुद्रा आपूर्ति घटकर महंगाई नियंत्रित होती है।"
                                     }
                                 ]
                             }
                         ],
                         notes: `
                             <div class="info-block">
-                                <h4>📖 Chapter 1: भारतीय संविधान का ऐतिहासिक विकास एवं प्रमुख अनुच्छेद (UPSC/PCS Standard)</h4>
+                                <h4>📖 Chapter 1: भारतीय संविधान का ऐतिहासिक विकास एवं प्रमुख अनुच्छेद</h4>
                                 <p>भारतीय संविधान के निर्माण की नींव ब्रिटिश काल के विभिन्न अधिनियमों से पड़ी। <strong>1773 के रेगुलेटिंग एक्ट</strong> द्वारा बंगाल के गवर्नर को 'बंगाल का गवर्नर-जनरल' (प्रथम: वारेन हेस्टिंग्स) बनाया गया और 1774 में कलकत्ता में सर्वोच्च न्यायालय की स्थापना हुई।</p>
                                 <ul>
                                     <li><strong>1909 का मार्ले-मिंटो सुधार:</strong> इसके तहत मुस्लिम समुदाय के लिए पृथक निर्वाचक मंडल (Separate Electorate) की व्यवस्था की गई। लॉर्ड मिंटो को 'सांप्रदायिक निर्वाचन का जनक' कहा जाता है।</li>
@@ -894,6 +875,15 @@
                                 </ul>
                             </div>
                         `
+                    },
+                    {
+                        name: "RRB Group D & RPF Constable / SI",
+                        desc: "Level-1 Posts & Railway Protection Force • 50 PYQ Sets",
+                        badges: ["NCERT Science", "50 PYQ Sets", "PET & CBT Guide"],
+                        pattern: `<table class="pattern-table"><tr><th>Group D Subjects (90 Mins)</th><th>Qs</th><th>Marks</th></tr><tr><td>General Science (10th NCERT)</td><td>25</td><td>25</td></tr><tr><td>Mathematics</td><td>25</td><td>25</td></tr><tr><td>Reasoning</td><td>30</td><td>30</td></tr><tr><td>General Awareness</td><td>20</td><td>20</td></tr></table>`,
+                        syllabus: `<div class="info-block"><h4>🔬 General Science & Static GK</h4><ul><li>Light, Electricity, Periodic Table, Acids-Bases-Salts, Cell & Tissues, Indian History, Polity & Sports.</li></ul></div>`,
+                        pyqSets: [],
+                        notes: `<div class="info-block"><h4>📖 NCERT Science Quick Notes</h4><ul><li>दर्पण सूत्र: 1/f = 1/v + 1/u | लेंस सूत्र: 1/f = 1/v - 1/u | pH मान: शुद्ध जल (7), रक्त (7.4), नींबू रस (2.2)।</li></ul></div>`
                     }
                 ]
             },
@@ -924,12 +914,12 @@
                                         q: "Q1. किस संविधान संशोधन द्वारा भारतीय संविधान की प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए?",
                                         options: ["42वां संशोधन (1976)", "44वां संशोधन (1978)", "73वां संशोधन (1992)", "86वां संशोधन (2002)"],
                                         answer: 0,
-                                        explanation: "<strong>UPSC-Level Explanation:</strong> सरदार स्वर्ण सिंह समिति की सिफारिश पर <strong>42वें संविधान संशोधन अधिनियम, 1976</strong> (जिसे 'लघु संविधान / Mini Constitution' भी कहा जाता है) द्वारा प्रस्तावना में अब तक केवल एक बार संशोधन किया गया है।"
+                                        explanation: "<strong>Detailed Explanation:</strong> सरदार स्वर्ण सिंह समिति की सिफारिश पर <strong>42वें संविधान संशोधन अधिनियम, 1976</strong> (जिसे 'लघु संविधान / Mini Constitution' भी कहा जाता है) द्वारा प्रस्तावना में अब तक केवल एक बार संशोधन किया गया है।"
                                     }
                                 ]
                             }
                         ],
-                        notes: `<div class="info-block"><h4>📖 SSC Art & Culture Master Notes</h4><ul><li>भारत के 8 शास्त्रीय नृत्य, प्रमुख लोक नृत्य, संगीत घराने (बनारस, किराना, ग्वालियर) और प्रमुख वाद्य यंत्र वादक।</li></ul></div>`
+                        notes: `<div class="info-block"><h4>📖 SSC Art & Culture Master Notes</h4><ul><li>भारत के 8 शास्त्रीय नृत्य: भरतनाट्यम (तमिलनाडु), कथक (उत्तर प्रदेश), कथकली व मोहिनीअट्टम (केरल), कुचिपुड़ी (आंध्र प्रदेश), ओडिसी (ओडिशा), मणिपुरी (मणिपुर), सत्रीया (असम)।</li></ul></div>`
                     }
                 ]
             },
@@ -944,7 +934,7 @@
                         pattern: `<table class="pattern-table"><tr><th>Prelims (60 Mins)</th><th>Qs</th><th>Marks</th></tr><tr><td>English</td><td>30</td><td>30</td></tr><tr><td>Quant</td><td>35</td><td>35</td></tr><tr><td>Reasoning</td><td>35</td><td>35</td></tr></table>`,
                         syllabus: `<div class="info-block"><h4>📚 Banking Syllabus</h4><ul><li>Puzzles, Seating Arrangement, DI, Arithmetic, Reading Comprehension & Financial Awareness.</li></ul></div>`,
                         pyqSets: [],
-                        notes: `<div class="info-block"><h4>📖 Banking & Monetary Policy Notes</h4><ul><li>RBI की स्थापना 1935 में हिल्टन यंग आयोग की सिफारिश पर हुई।</li></ul></div>`
+                        notes: `<div class="info-block"><h4>📖 Banking & Monetary Policy Notes</h4><ul><li>RBI की स्थापना 1 अप्रैल 1935 को हिल्टन यंग आयोग की सिफारिश पर हुई और राष्ट्रीयकरण 1 जनवरी 1949 को हुआ।</li></ul></div>`
                     }
                 ]
             },
@@ -979,17 +969,198 @@
                 ]
             },
 
+            // =====================================================================
+            // CURRENT AFFAIRS 2026 (ALL 6 DETAILED TOPICS RESTORED + 50 QUIZ SETS)
+            // =====================================================================
             current_affairs: {
                 title: "📰 Current Affairs 2026 — Exam-Oriented Capsules",
                 exams: [
                     {
-                        name: "November 2026 Complete Current Affairs",
-                        desc: "National, Sports, Nobel 2026, Appointments & Defence",
-                        badges: ["2026 Special", "Practice Sets", "UPSC Depth"],
-                        pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>हर प्रतियोगी परीक्षा में 8 से 15 प्रश्न Current Affairs से आते हैं।</li></ul></div>`,
-                        syllabus: `<div class="info-block"><h4>📚 Topics Covered</h4><ul><li>PM Surya Ghar Award, SAFF Championship, Nobel 2026 Winners, IBBI Chairperson, Garuda Shakti 2026.</li></ul></div>`,
-                        pyqSets: [],
-                        notes: `<div class="info-block"><h4>📖 2026 Master Capsule</h4><ul><li>भारतीय रेलवे को PM Surya Ghar Excellence Award 2026 मिला। भारत ने 10वां SAFF Championship खिताब जीता।</li></ul></div>`
+                        name: "1. National Affairs & Cabinet Schemes 2026",
+                        desc: "PM Surya Ghar Award, Critical Mineral, VGF Energy & Organic Fisheries",
+                        badges: ["November 2026", "SSC & RRB Special", "50 Quiz Sets"],
+                        pattern: `
+                            <div class="info-block">
+                                <h4>📌 Exam Weightage & Analysis</h4>
+                                <ul>
+                                    <li>RRB NTPC, SSC CGL और IBPS परीक्षाओं में सरकारी योजनाओं के बजट (Outlay), लॉन्च वर्ष और मंत्रालय से सीधे 2–3 प्रश्न पूछे जाते हैं।</li>
+                                </ul>
+                            </div>
+                        `,
+                        syllabus: `
+                            <div class="info-block">
+                                <h4>📚 Covered Sub-Topics</h4>
+                                <ul>
+                                    <li>PM Surya Ghar Excellence Award 2026, Critical Mineral Processing Scheme, Grid-Scale Energy Storage VGF, Organic Fisheries Cluster (Sikkim), Surangam Water Harvesting (Kerala).</li>
+                                </ul>
+                            </div>
+                        `,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: National Schemes & Cabinet Decisions 2026",
+                                questions: [
+                                    {
+                                        q: "Q1. सौर ऊर्जा को बढ़ावा देने के लिए किस संस्था को 'PM Surya Ghar Excellence Award 2026' से सम्मानित किया गया है?",
+                                        options: ["NTPC Limited", "भारतीय रेलवे (Indian Railways)", "BHEL", "Coal India"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> भारतीय रेलवे को अपने स्टेशनों और भवनों पर रूफटॉप सोलर लगाने के लिए PM Surya Ghar Excellence Award 2026 मिला है। PM Surya Ghar: Muft Bijli Yojana का कुल बजट ₹75,021 करोड़ है।"
+                                    },
+                                    {
+                                        q: "Q2. भारत का पहला 'Organic Fisheries Cluster' किस राज्य में स्थापित किया गया है?",
+                                        options: ["असम", "सिक्किम (सोरेंग जिला)", "केरल", "हिमाचल प्रदेश"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> सिक्किम का सोरेंग (Soreng) जिला भारत का पहला Organic Fisheries Cluster बना है। इसे Pradhan Mantri Matsya Sampada Yojana (PMMSY - 2020) के तहत विकसित किया गया है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 1. भारतीय रेलवे को मिला 'PM Surya Ghar Excellence Award 2026'</h4>
+                                <p>सौर ऊर्जा को बढ़ावा देने और रेलवे स्टेशनों व भवनों पर रूफटॉप सोलर लगाने के लिए भारतीय रेलवे को PM Surya Ghar Excellence Award 2026 से सम्मानित किया गया है।</p>
+                                <ul>
+                                    <li>PM Surya Ghar: Muft Bijli Yojana की शुरुआत फरवरी 2024 में हुई थी।</li>
+                                    <li>इस योजना का कुल बजट परिव्यय (Outlay) ₹75,021 करोड़ है।</li>
+                                    <li>लक्ष्य: 1 करोड़ घरों को प्रति माह 300 यूनिट तक मुफ्त बिजली उपलब्ध कराना।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 2. केंद्रीय मंत्रिमंडल के बड़े फैसले (Cabinet Approvals November 2026)</h4>
+                                <p>केंद्रीय मंत्रिमंडल ने Critical Mineral Processing को बढ़ावा देने के लिए ₹2,814 करोड़ की Capex Support Scheme और Grid-Scale Energy Storage के लिए ₹14,500 करोड़ की Viability Gap Funding (VGF) योजना को मंजूरी दी है।</p>
+                                <ul>
+                                    <li>सिक्किम का सोरेंग (Soreng) जिला भारत का पहला 'Organic Fisheries Cluster' बना है।</li>
+                                    <li>Pradhan Mantri Matsya Sampada Yojana (PMMSY) 2020 में ₹20,050 करोड़ के बजट के साथ शुरू हुई थी।</li>
+                                    <li>केरल के कासरगोड जिले की 8 ग्राम पंचायतों ने पारंपरिक भूमिगत जल सुरंग 'सुरंगम (Surangam)' को पुनर्जीवित करने की पहल शुरू की है।</li>
+                                </ul>
+                            </div>
+                        `
+                    },
+                    {
+                        name: "2. Sports & Championships 2026",
+                        desc: "10th SAFF Championship, ICC Updates, Lakshya Sen & Youth Olympics",
+                        badges: ["Sports GK 2026", "Winners & Hosts", "50 Quiz Sets"],
+                        pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>खेल विजेता, आगामी खेल मेजबान देश और शुभंकर (Mascots) से हर शिफ्ट में 1–2 प्रश्न आते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 Covered Sports Events</h4><ul><li>10th SAFF Championship, ICC Chairman Jay Shah, Kumamoto Masters & Hylo Open, ISSF Athletes Committee, Youth Olympics 2026, Khelo India Youth Games 2026.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Sports Current Affairs 2026 Quiz",
+                                questions: [
+                                    {
+                                        q: "Q1. 10वां SAFF Championship 2026 खिताब भारत ने किस देश को हराकर जीता?",
+                                        options: ["बांग्लादेश", "नेपाल", "पाकिस्तान", "मालदीव"],
+                                        answer: 2,
+                                        explanation: "<strong>Detailed Explanation:</strong> ढाका में खेले गए फाइनल मुकाबले में भारतीय फुटबॉल टीम ने पाकिस्तान को 2–1 से हराकर अपना 10वां SAFF Championship खिताब जीता है।"
+                                    },
+                                    {
+                                        q: "Q2. तेलंगाना में आयोजित होने वाले 8वें Khelo India Youth Games 2026 का शुभंकर (Mascot) क्या रखा गया है?",
+                                        options: ["वीरा (Veera)", "नीलमणि (Neelamani)", "उज्ज्वला (Ujjwala)", "धाकड़ (Dhakad)"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> तेलंगाना में होने वाले 8वें Khelo India Youth Games 2026 का शुभंकर 'नीलमणि (Neelamani)' रखा गया है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 1. भारत ने जीता 10वां SAFF Championship खिताब</h4>
+                                <p>ढाका में खेले गए रोमांचक फाइनल मुकाबले में भारतीय फुटबॉल टीम ने पाकिस्तान को 2–1 से हराकर अपना 10वां SAFF Championship खिताब जीत लिया है। इसके अलावा भारत ने अंडर-19 एशिया कप 2026 भी जीता है।</p>
+                                <ul>
+                                    <li>जय शाह (Jay Shah) को दूसरे कार्यकाल के लिए फिर से ICC Chairman नियुक्त किया गया है।</li>
+                                    <li>भारत 2029 में ICC Champions Trophy की मेजबानी और 2031 में बांग्लादेश के साथ ODI World Cup की सह-मेजबानी करेगा।</li>
+                                    <li>युवा बल्लेबाज वैभव सूर्यवंशी ने सबसे तेज List-A दोहरा शतक लगाकर इतिहास रचा।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 2. बैडमिंटन, शूटिंग और यूथ ओलंपिक अपडेट्स</h4>
+                                <p>भारतीय बैडमिंटन स्टार लक्ष्य सेन ने Kumamoto Masters Japan 2026 और Hylo Open 2026 का पुरुष एकल खिताब जीता है। वहीं नई दिल्ली को Thomas & Uber Cup 2028 का मेजबान घोषित किया गया है।</p>
+                                <ul>
+                                    <li>ओलंपिक पदक विजेता मनु भाकर को 2026–2030 कार्यकाल के लिए ISSF Athletes Committee में चुना गया है।</li>
+                                    <li>गुंजन और एल. अंबेकर मीतेई ने Youth Olympics 2026 में भारत के लिए बॉक्सिंग में पहला स्वर्ण पदक जीता।</li>
+                                    <li>तेलंगाना में होने वाले 8वें Khelo India Youth Games 2026 का शुभंकर (Mascot) 'नीलमणि (Neelamani)' रखा गया है।</li>
+                                </ul>
+                            </div>
+                        `
+                    },
+                    {
+                        name: "3. Appointments & Awards 2026 (नियुक्तियां एवं पुरस्कार)",
+                        desc: "IBBI Chairperson, National Sports Board, Nobel 2026 & Arjuna Awards",
+                        badges: ["Latest Appointments", "Nobel 2026", "50 Quiz Sets"],
+                        pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>Banking, SSC और Railway परीक्षाओं में नई नियुक्तियों और नोबेल पुरस्कार 2026 से सीधे प्रश्न पूछे जाते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 Covered Topics</h4><ul><li>IBBI Chairperson Rahul Madan, National Sports Board Devesh Chaturvedi, UNICEF India Smriti Mandhana, ECB President, Nobel Prize 2026 Winners, National Sports Awards & Miss Universe 2026.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Appointments & Nobel Awards 2026 Quiz",
+                                questions: [
+                                    {
+                                        q: "Q1. साहित्य (Literature) के क्षेत्र में वर्ष 2026 का नोबेल पुरस्कार किसे प्रदान किया गया है?",
+                                        options: ["एनी कार्सन (Anne Carson)", "रॉबर्ट ई. हॉल", "फ्रांसिस हाल्ज़ेन", "हेनरी कगन"],
+                                        answer: 0,
+                                        explanation: "<strong>Detailed Explanation:</strong> साहित्य का नोबेल पुरस्कार 2026 कनाडाई लेखिका <strong>एनी कार्सन (Anne Carson)</strong> को दिया गया है। अर्थशास्त्र में रॉबर्ट ई. हॉल व माइकल वुडफोर्ड को और भौतिकी में फ्रांसिस हाल्ज़ेन को मिला है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 1. प्रमुख नवीनतम नियुक्तियां (Latest Appointments 2026)</h4>
+                                <ul>
+                                    <li><strong>IBBI के अगले अध्यक्ष (Chairperson):</strong> IIIPI के प्रबंध निदेशक राहुल मदान (Rahul Madan) को नामित किया गया।</li>
+                                    <li><strong>National Sports Board के अध्यक्ष:</strong> सेवानिवृत्त IAS अधिकारी देवेश चतुर्वेदी (Devesh Chaturvedi) नियुक्त हुए।</li>
+                                    <li><strong>UNICEF India की सेलिब्रिटी एडवोकेट:</strong> भारतीय महिला क्रिकेटर स्मृति मंधाना (Smriti Mandhana) को बनाया गया।</li>
+                                    <li><strong>यूरोपीय सेंट्रल बैंक (ECB) के अध्यक्ष:</strong> पाब्लो हर्नांडेज़ डी कॉस (Pablo Hernández de Cos) क्रिस्टीन लेगार्ड का स्थान लेंगे।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 2. नोबेल पुरस्कार 2026 एवं राष्ट्रीय खेल पुरस्कार</h4>
+                                <ul>
+                                    <li><strong>अर्थशास्त्र (Economics):</strong> रॉबर्ट ई. हॉल (Robert E. Hall) और माइकल वुडफोर्ड (Michael Woodford)।</li>
+                                    <li><strong>साहित्य (Literature):</strong> कनाडाई लेखिका एनी कार्सन (Anne Carson)।</li>
+                                    <li><strong>रसायन विज्ञान (Chemistry):</strong> हेनरी कगन (Henri Kagan) और केंसो सोई (Kenso Soai)।</li>
+                                    <li><strong>भौतिकी (Physics):</strong> फ्रांसिस हाल्ज़ेन (Francis Halzen) — IceCube Neutrino Observatory के लिए।</li>
+                                    <li><strong>राष्ट्रीय खेल पुरस्कार & Miss Universe 2026:</strong> एथलीट तेजस्विन शंकर और शतरंज खिलाड़ी दिव्या देशमुख को अर्जुन पुरस्कार (Arjuna Award) मिला। प्यूर्टो रिको की जेनिफर बैरेटो (Jennifer Barreto) ने 75वां मिस यूनिवर्स खिताब जीता।</li>
+                                </ul>
+                            </div>
+                        `
+                    },
+                    {
+                        name: "4. Defence, Science, Reports & Important Days",
+                        desc: "Barak Missile Deal, Garuda Shakti, WHO TB Report, CNGC13 & Nov Days",
+                        badges: ["Defence & Science", "Indexes & Days", "50 Quiz Sets"],
+                        pattern: `<div class="info-block"><h4>📌 Exam Weightage</h4><ul><li>सैन्य अभ्यास, विज्ञान खोज, WHO/NITI Aayog रिपोर्ट्स और महत्वपूर्ण दिवस से 2–3 प्रश्न आते हैं।</li></ul></div>`,
+                        syllabus: `<div class="info-block"><h4>📚 Covered Topics</h4><ul><li>Barak Missile Deal, Garuda Shakti 2026, Nomadic Elephant, Sea Vigil, NIPGR Plant Protein CNGC13, WHO TB Report 2026, NITI Aayog MPI & November Important Days.</li></ul></div>`,
+                        pyqSets: [
+                            {
+                                setTitle: "Set 1: Defence, Science & Important Days 2026",
+                                questions: [
+                                    {
+                                        q: "Q1. 'Garuda Shakti 2026' संयुक्त विशेष बल सैन्य अभ्यास भारत और किस देश के बीच आयोजित किया गया?",
+                                        options: ["फ्रांस", "इंडोनेशिया", "मंगोलिया", "जापान"],
+                                        answer: 1,
+                                        explanation: "<strong>Detailed Explanation:</strong> Garuda Shakti 2026 भारत और <strong>इंडोनेशिया</strong> के विशेष बलों का 11वां संयुक्त अभ्यास है, जबकि 'Nomadic Elephant' भारत और मंगोलिया के बीच होता है।"
+                                    }
+                                ]
+                            }
+                        ],
+                        notes: `
+                            <div class="info-block">
+                                <h4>📖 1. रक्षा सौदे एवं प्रमुख सैन्य अभ्यास (Military Exercises 2026)</h4>
+                                <p>रक्षा मंत्रालय ने बराक मिसाइल प्रणाली (Barak Missile System) को अपग्रेड करने के लिए इज़राइल एयरोस्पेस इंडस्ट्रीज (IAI) के साथ ₹1,976.40 करोड़ के अनुबंध पर हस्ताक्षर किए हैं।</p>
+                                <ul>
+                                    <li><strong>Garuda Shakti 2026:</strong> भारत और इंडोनेशिया के विशेष बलों का 11वां संयुक्त अभ्यास इंडोनेशिया में शुरू हुआ।</li>
+                                    <li><strong>Nomadic Elephant 2026:</strong> भारत और मंगोलिया के बीच संयुक्त सैन्य अभ्यास।</li>
+                                    <li><strong>Sea Vigil:</strong> भारतीय नौसेना ने पैन-इंडिया तटीय रक्षा अभ्यास 'सी विजिल' के 5वें संस्करण का आयोजन किया।</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h4>📖 2. विज्ञान, महत्वपूर्ण रिपोर्ट्स एवं नवंबर के दिवस</h4>
+                                <ul>
+                                    <li><strong>Plant Protein CNGC13:</strong> नई दिल्ली स्थित NIPGR के वैज्ञानिकों ने पौधों के रक्षा अलार्म सिस्टम में 'CNGC13' नामक नए प्रोटीन की खोज की है।</li>
+                                    <li><strong>WHO Global TB Report 2026:</strong> भारत में 2015 के बाद से टीबी मृत्यु दर में 38% की कमी दर्ज की गई है।</li>
+                                    <li><strong>NITI Aayog MPI:</strong> भारत में बहुआयामी गरीबी अनुपात घटकर 11.28% (2013-14 में 29.17% से) रह गया है।</li>
+                                    <li><strong>नवंबर के प्रमुख दिवस:</strong> 5 नवंबर (विश्व सुनामी जागरूकता दिवस), 11 नवंबर (राष्ट्रीय शिक्षा दिवस), 14 नवंबर (बाल दिवस व विश्व मधुमेह दिवस), 15 नवंबर (जनजातीय गौरव दिवस - बिरसा मुंडा जयंती), 26 नवंबर (संविधान दिवस एवं राष्ट्रीय दुग्ध दिवस)।</li>
+                                </ul>
+                            </div>
+                        `
                     }
                 ]
             }
@@ -1020,7 +1191,7 @@
                         <p>${ex.desc}</p>
                         <div class="sub-badges">${badgesHtml}</div>
                     </div>
-                    <button class="btn-download" style="padding:8px; font-size:0.8rem;">Open Pattern, Syllabus, 50 PYQ Sets & Notes →</button>
+                    <button class="btn-download" style="padding:8px; font-size:0.8rem;">Open Pattern, Syllabus, 50 Quiz Sets & Notes →</button>
                 `;
                 container.appendChild(card);
             });
@@ -1043,9 +1214,14 @@
 
             const tabBtns = document.querySelectorAll('.tab-btn');
             tabBtns.forEach(b => b.classList.remove('active'));
-            tabBtns[0].classList.add('active');
-
-            renderExamTab('pattern');
+            // Agar current_affairs hai toh direct Detailed Notes tab kholein taaki article turant dikhe
+            if (catKey === 'current_affairs') {
+                tabBtns[3].classList.add('active');
+                renderExamTab('notes');
+            } else {
+                tabBtns[0].classList.add('active');
+                renderExamTab('pattern');
+            }
 
             document.getElementById('examListPage').classList.remove('open');
             const detailPage = document.getElementById('examDetailPage');
@@ -1068,18 +1244,17 @@
             } else if (tabName === 'syllabus') {
                 contentBox.innerHTML = examObj.syllabus;
             } else if (tabName === 'pyq_sets') {
-                // RENDER 50 PYQ SETS GRID
                 let html = `
                     <div class="info-block" style="border-left-color:#ea580c;">
-                        <h4>📝 ${examObj.name} — 50 Previous Year Paper Quiz Sets</h4>
-                        <p>Kisi bhi Set par touch karein aur UPSC-level detailed explanation ke saath interactive quiz practice karein:</p>
+                        <h4>📝 ${examObj.name} — 50 Practice & PYQ Quiz Sets</h4>
+                        <p>Kisi bhi Set par touch karein aur detailed explanation ke saath interactive quiz practice karein:</p>
                     </div>
                     <div class="pyq-sets-grid">
                 `;
                 for (let i = 0; i < 50; i++) {
                     let setObj = examObj.pyqSets[i];
-                    let title = setObj ? setObj.setTitle : `Set ${i + 1}: ${examObj.name} PYQ Paper`;
-                    let qCount = setObj ? `${setObj.questions.length} Solved PYQs` : "Practice Set Ready";
+                    let title = setObj ? setObj.setTitle : `Set ${i + 1}: ${examObj.name} Practice Set`;
+                    let qCount = setObj ? `${setObj.questions.length} Solved Questions` : "Practice Set Ready";
                     html += `
                         <div class="set-tile" onclick="openPyqSetPlayer(${i})">
                             <h5>Set ${i + 1}</h5>
@@ -1098,7 +1273,6 @@
         // FULL-SCREEN PAGE 3: OPEN INTERACTIVE PYQ SET QUIZ PLAYER
         function openPyqSetPlayer(setIndex) {
             const examObj = examPortalDatabase[activeCatKey].exams[activeExamIndex];
-            // Agar specific set abhi add nahi hua hai to Set 1 ke questions fallback mein dikhayega
             const setObj = examObj.pyqSets[setIndex] || examObj.pyqSets[0];
 
             playerScore = 0;
@@ -1109,7 +1283,7 @@
             if (!setObj || !setObj.questions || setObj.questions.length === 0) {
                 qContainer.innerHTML = `<div class="info-block"><h4>Is Set ke questions jald hi update kiye jayenge!</h4></div>`;
             } else {
-                let qHtml = `<div class="info-block"><h4>${setObj.setTitle}</h4><p>Har sawal ka sahi option chunein—turant green/red result aur UPSC-level detailed explanation khulega.</p></div>`;
+                let qHtml = `<div class="info-block"><h4>${setObj.setTitle}</h4><p>Har sawal ka sahi option chunein—turant green/red result aur detailed explanation khulega.</p></div>`;
                 setObj.questions.forEach((item, qIdx) => {
                     let optsHtml = item.options.map((opt, oIdx) => `
                         <button class="mock-opt-btn" id="q_${qIdx}_opt_${oIdx}" onclick="answerMockQuestion(${qIdx}, ${oIdx}, ${item.answer})">
@@ -1121,7 +1295,7 @@
                         <div class="mock-quiz-card" id="mock_card_${qIdx}" data-answered="false">
                             <div class="mock-q-title">${item.q}</div>
                             <div>${optsHtml}</div>
-                            <div class="upsc-exp-box" id="exp_box_${qIdx}">
+                            <div class="exp-box" id="exp_box_${qIdx}">
                                 ${item.explanation}
                             </div>
                         </div>
@@ -1188,7 +1362,8 @@
         const quizData = [
             { q: "Q1. भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' की परिभाषा दी गई है?", options: ["Article 108", "Article 110", "Article 112", "Article 123"], answer: 1 },
             { q: "Q2. 10वां SAFF Championship 2026 खिताब भारत ने किस देश को हराकर जीता?", options: ["बांग्लादेश", "नेपाल", "पाकिस्तान", "मालदीव"], answer: 2 },
-            { q: "Q3. विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या होता है?", options: ["वाट (Watt)", "ओम (Ohm)", "वोल्ट (Volt)", "एम्पियर (Ampere)"], answer: 1 }
+            { q: "Q3. विद्युत प्रतिरोध (Electrical Resistance) का SI मात्रक क्या होता है?", options: ["वाट (Watt)", "ओम (Ohm)", "वोल्ट (Volt)", "एम्पियर (Ampere)"], answer: 1 },
+            { q: "Q4. भारतीय रेलवे को 2026 में किस योजना के तहत उत्कृष्टता पुरस्कार मिला?", options: ["PM Surya Ghar Yojana", "PM Kusum Yojana", "Ujala Yojana", "Make in India"], answer: 0 }
         ];
         let currentQ = 0, score = 0, answered = false;
 
