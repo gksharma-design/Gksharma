@@ -422,6 +422,33 @@
         .sub-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
         .mini-badge { background: #fef3c7; color: #92400e; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 5px; }
 
+        .topic-switcher-strip {
+            display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px;
+            margin-bottom: 10px; scrollbar-width: none;
+        }
+        .topic-switcher-strip::-webkit-scrollbar { display: none; }
+        .topic-chip {
+            background: #ffffff; color: #44403c; border: 1px solid #fed7aa;
+            padding: 7px 14px; border-radius: 20px; font-size: 0.78rem;
+            font-weight: 700; cursor: pointer; white-space: nowrap; transition: 0.2s;
+        }
+        .topic-chip.active { background: #1c1917; color: #fbbf24; border-color: #1c1917; }
+        .set-nav-bar {
+            display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+            gap: 10px; background: white; padding: 12px 14px; border-radius: 12px;
+            margin-bottom: 16px; border: 1px solid #fed7aa; box-shadow: var(--shadow-sm);
+        }
+        .set-nav-btn {
+            background: var(--grad-main); color: white; border: none; padding: 8px 14px;
+            border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+        .set-nav-btn:disabled { background: #d6d3d1; color: #78716c; cursor: not-allowed; }
+        .set-jump-select {
+            padding: 8px 12px; border-radius: 8px; border: 1px solid #d6d3d1;
+            font-size: 0.82rem; font-weight: 600; color: #1c1917; background: #fafaf9;
+            outline: none; cursor: pointer;
+        }
         .exam-tabs {
             display: flex; gap: 8px; overflow-x: auto; background: white;
             padding: 10px; border-radius: 12px; margin-bottom: 18px; box-shadow: var(--shadow-sm);
@@ -866,6 +893,7 @@
             </div>
         </div>
         <div class="fs-container">
+            <div class="topic-switcher-strip" id="topicSwitcherBar"></div>
             <div class="exam-tabs" id="examTabsBar">
                 <button class="tab-btn active" onclick="switchExamTab('pattern', this)">📋 Exam Pattern</button>
                 <button class="tab-btn" onclick="switchExamTab('syllabus', this)">📚 Detailed Syllabus</button>
@@ -2033,6 +2061,21 @@
             document.getElementById('detailExamHeaderTitle').innerText = examObj.name;
             document.getElementById('backToExamsBtn').onclick = () => openExamList(catKey);
 
+            // Populate quick topic/exam switcher so user doesn't need to go back
+            const switcher = document.getElementById('topicSwitcherBar');
+            const allExams = examPortalDatabase[catKey].exams;
+            if (allExams.length > 1) {
+                switcher.style.display = 'flex';
+                switcher.innerHTML = allExams.map((ex, i) => `
+                    <button class="topic-chip ${i === examIdx ? 'active' : ''}" onclick="openExamDetail('${catKey}', ${i})">
+                        ${ex.name.length > 34 ? ex.name.slice(0, 34) + '…' : ex.name}
+                    </button>
+                `).join('');
+            } else {
+                switcher.style.display = 'none';
+                switcher.innerHTML = '';
+            }
+
             const tabBtns = document.querySelectorAll('.tab-btn');
             tabBtns.forEach(b => b.classList.remove('active'));
             if (catKey === 'current_affairs') {
@@ -2115,11 +2158,29 @@
             document.getElementById('playerScoreBadge').innerText = "Score: 0";
             document.getElementById('playerSetTitle').innerText = `Set ${setIndex + 1} • ${examObj.name}`;
 
+            let optionsList = '';
+            for (let s = 0; s < 50; s++) {
+                optionsList += `<option value="${s}" ${s === setIndex ? 'selected' : ''}>Set ${s + 1}</option>`;
+            }
+            const setNavHtml = `
+                <div class="set-nav-bar">
+                    <button class="set-nav-btn" onclick="openPyqSetPlayer(${setIndex - 1})" ${setIndex <= 0 ? 'disabled' : ''}>
+                        <i class="fa-solid fa-chevron-left"></i> Prev Set
+                    </button>
+                    <select class="set-jump-select" onchange="openPyqSetPlayer(parseInt(this.value, 10))" aria-label="Jump to Set">
+                        ${optionsList}
+                    </select>
+                    <button class="set-nav-btn" onclick="openPyqSetPlayer(${setIndex + 1})" ${setIndex >= 49 ? 'disabled' : ''}>
+                        Next Set <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            `;
+
             const qContainer = document.getElementById('pyqQuestionsContainer');
             if (!setObj || !setObj.questions || setObj.questions.length === 0) {
-                qContainer.innerHTML = `<div class="info-block"><h4>Is Set ke questions jald hi update kiye jayenge!</h4></div>`;
+                qContainer.innerHTML = setNavHtml + `<div class="info-block"><h4>Is Set ke questions jald hi update kiye jayenge!</h4></div>` + setNavHtml;
             } else {
-                let qHtml = `<div class="info-block"><h4>${setObj.setTitle}</h4><p>Har sawal ka sahi option chunein—turant green/red result aur detailed explanation khulega.</p></div>`;
+                let qHtml = setNavHtml + `<div class="info-block"><h4>${setObj.setTitle}</h4><p>Har sawal ka sahi option chunein—turant green/red result aur detailed explanation khulega.</p></div>`;
                 setObj.questions.forEach((item, qIdx) => {
                     let optsHtml = item.options.map((opt, oIdx) => `
                         <button class="mock-opt-btn" id="q_${qIdx}_opt_${oIdx}" onclick="answerMockQuestion(${qIdx}, ${oIdx}, ${item.answer})">
@@ -2137,7 +2198,7 @@
                         </div>
                     `;
                 });
-                qContainer.innerHTML = qHtml;
+                qContainer.innerHTML = qHtml + setNavHtml;
             }
 
             const playerPage = document.getElementById('pyqSetPlayerPage');
