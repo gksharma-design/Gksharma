@@ -311,10 +311,50 @@
         .quiz-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 0.82rem; }
         .next-q-btn { background: var(--grad-gold); color: #1c1917; border: none; padding: 7px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; }
 
+        /* GK SHARMA FREE STUDY CAPSULES & REVISION NOTES STORE */
+        .store-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+        .product-card {
+            background: white; border-radius: 14px; overflow: hidden; border: 1px solid #e7e5e4;
+            box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between;
+            transition: 0.25s;
+        }
+        .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .prod-thumb { height: 115px; background: var(--grad-main); color: white; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; }
+        .prod-thumb.alt-1 { background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%); }
+        .prod-thumb.alt-2 { background: linear-gradient(135deg, #881337 0%, #e11d48 100%); }
+        .prod-thumb.alt-3 { background: linear-gradient(135deg, #78350f 0%, #d97706 100%); }
+        .discount-tag { background: #fef08a; color: #854d0e; font-size: 0.7rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; width: fit-content; }
+        .prod-body { padding: 14px; }
+        .prod-body h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; line-height: 1.3; }
+        .rating-row { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; font-size: 0.75rem; }
+        .star-badge { background: #15803d; color: white; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
+        .prod-desc { font-size: 0.78rem; color: var(--text-sub); margin-bottom: 12px; }
+        .price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+        .price-free { font-size: 1.05rem; font-weight: 800; color: #15803d; }
+        .price-old { font-size: 0.8rem; text-decoration: line-through; color: #a8a29e; }
         .btn-download {
             display: block; width: 100%; text-align: center; background: var(--grad-main);
             color: white; padding: 9px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; border: none; cursor: pointer;
         }
+
+        /* GK SHARMA CONCEPT VIDEO CLASSES */
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+        .video-card {
+            background: white; border-radius: 14px; overflow: hidden;
+            box-shadow: var(--shadow-sm); border: 1px solid #e7e5e4;
+        }
+        .video-banner {
+            height: 145px; background: var(--grad-dark); display: flex; flex-direction: column;
+            align-items: center; justify-content: center; color: white; padding: 15px; text-align: center;
+        }
+        .play-circle {
+            width: 46px; height: 46px; background: var(--grad-main); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+            margin-bottom: 8px; box-shadow: 0 0 0 6px rgba(234, 88, 12, 0.3);
+        }
+        .video-info { padding: 14px; }
+        .video-info h4 { font-size: 0.92rem; font-weight: 700; margin-bottom: 5px; }
+        .video-info span { font-size: 0.75rem; color: var(--text-sub); }
 
         /* FULL-SCREEN PAGE VIEW */
         .fullscreen-page {
@@ -493,9 +533,9 @@
                         <div class="stat-box"><h3>100%</h3><span>Free Access</span></div>
                     </div>
                 </div>
-                <button onclick="openExamList('ssc')" style="border:none; cursor:pointer; text-align:center; background:#fff1f2; color:#be123c; padding:9px; border-radius:8px; font-size:0.8rem; font-weight:700;">
-                    🏛️ Explore SSC Exams & 50 PYQ Sets →
-                </button>
+                <a href="#video-hub" style="text-align:center; background:#fff1f2; color:#be123c; padding:9px; border-radius:8px; font-size:0.8rem; font-weight:700; text-decoration:none;">
+                    🎥 Watch Concept Video Classes →
+                </a>
             </div>
         </div>
 
@@ -538,7 +578,7 @@
                 <div class="hub-icon"><i class="fa-solid fa-newspaper"></i></div>
                 <h3>Current Affairs</h3>
                 <p>National, Sports, Awards, Defence</p>
-                <span class="hub-tag">6 Capsules + Quiz →</span>
+                <span class="hub-tag">Capsules + Quiz →</span>
             </div>
         </div>
 
@@ -562,7 +602,7 @@
         <!-- CURRENT AFFAIRS 2026 CAPSULES + QUICK QUIZ -->
         <div class="sec-header" id="editorial-section">
             <h2>Current Affairs 2026 Capsules & Live GK Booster</h2>
-            <span class="sec-link" onclick="openExamList('current_affairs')">View All 6 Topics →</span>
+            <span class="sec-link" onclick="openExamList('current_affairs')">View All Topics →</span>
         </div>
 
         <div class="editorial-quiz-grid">
@@ -617,11 +657,161 @@
             </div>
         </div>
 
+        <!-- ========================================================== -->
+        <!-- RESTORED: GK SHARMA FREE STUDY CAPSULES & REVISION NOTES   -->
+        <!-- ========================================================== -->
+        <div class="sec-header" id="pdf-store">
+            <h2>GK Sharma Free Study Capsules & Revision Notes</h2>
+            <span class="sec-link">Instant Reader</span>
+        </div>
+
+        <div class="store-grid">
+            <!-- Card 1: Railway -->
+            <div class="product-card searchable" data-cat="railway">
+                <div>
+                    <div class="prod-thumb">
+                        <span class="discount-tag">100% FREE • TRENDING</span>
+                        <h3>RRB NTPC & ALP 2026 Brahmastra</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>Railway General Science & Static GK Master Capsule</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">4.9 ★</span>
+                            <span>(2,450 Students)</span>
+                        </div>
+                        <p class="prod-desc">Physics, Chemistry, Biology & Railway Static GK one-liners with exam key points.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹199</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <button onclick="openExamList('railway')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Railway Notes</button>
+                </div>
+            </div>
+
+            <!-- Card 2: SSC -->
+            <div class="product-card searchable" data-cat="ssc">
+                <div>
+                    <div class="prod-thumb alt-1">
+                        <span class="discount-tag">SSC SPECIAL</span>
+                        <h3>SSC CGL / CHSL History & Polity Tonic</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>Indian History, Constitution & Geography Complete Notes</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">4.8 ★</span>
+                            <span>(1,890 Students)</span>
+                        </div>
+                        <p class="prod-desc">Important Articles, Amendments, Modern History & Static GK in Hindi & English.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹249</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <button onclick="openExamList('ssc')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open SSC Notes</button>
+                </div>
+            </div>
+
+            <!-- Card 3: Class 1 to 10 -->
+            <div class="product-card searchable" data-cat="school">
+                <div>
+                    <div class="prod-thumb alt-2">
+                        <span class="discount-tag">SCHOOL TUITION</span>
+                        <h3>Class 1 to 10 All-In-One Revision</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>Maths Formulas, Science & Social Studies Key Notes</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">5.0 ★</span>
+                            <span>(1,320 Parents & Students)</span>
+                        </div>
+                        <p class="prod-desc">Chapter-wise NCERT key points, geometry/algebra formulas & revision notes.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹149</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <button onclick="openExamList('school')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Class 1–10 Notes</button>
+                </div>
+            </div>
+
+            <!-- Card 4: Banking -->
+            <div class="product-card searchable" data-cat="banking">
+                <div>
+                    <div class="prod-thumb alt-3">
+                        <span class="discount-tag">IBPS & SBI</span>
+                        <h3>Banking & Financial Awareness</h3>
+                    </div>
+                    <div class="prod-body">
+                        <h4>RBI Policy, D-SIBs List & Economic Terms Digest</h4>
+                        <div class="rating-row">
+                            <span class="star-badge">4.8 ★</span>
+                            <span>(980 Aspirants)</span>
+                        </div>
+                        <p class="prod-desc">Complete coverage of RBI circulars, Union Budget, GDP & Banking terms.</p>
+                        <div class="price-row">
+                            <span class="price-free">FREE</span>
+                            <span class="price-old">₹299</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="padding: 0 14px 14px 14px;">
+                    <button onclick="openExamList('banking')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Banking Notes</button>
+                </div>
+            </div>
+        </div>
+
         <!-- ADSTERRA SLOT 2: NATIVE BANNER -->
         <div class="ad-wrapper">
             <span class="ad-tag">Recommended Study Resources</span>
             <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/b00a5a947f83e6495e69aadf5d4c7f00"></script>
             <div id="container-b00a5a947f83e6495e69aadf5d4c7f00"></div>
+        </div>
+
+        <!-- ========================================================== -->
+        <!-- RESTORED: GK SHARMA CONCEPT VIDEO CLASSES                  -->
+        <!-- ========================================================== -->
+        <div class="sec-header" id="video-hub">
+            <h2>GK Sharma Concept Video Classes</h2>
+            <a href="https://www.facebook.com/share/1HowU8pvW7/" target="_blank" class="sec-link">Watch on Page →</a>
+        </div>
+        <div class="video-grid">
+            <div class="video-card searchable" data-cat="all">
+                <div class="video-banner">
+                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                    <strong>Current Affairs Burning Issues 2026</strong>
+                </div>
+                <div class="video-info">
+                    <h4>Complete Monthly Current Affairs Marathon</h4>
+                    <span><i class="fa-regular fa-eye"></i> GK Sharma Official • All Competitive Exams</span>
+                </div>
+            </div>
+            <div class="video-card searchable" data-cat="railway">
+                <div class="video-banner" style="background: linear-gradient(135deg, #450a0a, #991b1b);">
+                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                    <strong>RRB NTPC & SSC History Special</strong>
+                </div>
+                <div class="video-info">
+                    <h4>Indian National Movement (1857–1947) Full Class</h4>
+                    <span><i class="fa-regular fa-eye"></i> GK Sharma Official • Static GK Series</span>
+                </div>
+            </div>
+            <div class="video-card searchable" data-cat="school">
+                <div class="video-banner" style="background: linear-gradient(135deg, #431407, #9a3412);">
+                    <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                    <strong>Maths Calculation & Short Tricks</strong>
+                </div>
+                <div class="video-info">
+                    <h4>Fast Multiplication, Square & Cube Root Tricks</h4>
+                    <span><i class="fa-regular fa-eye"></i> For School & Competitive Students</span>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -688,7 +878,7 @@
                 <a href="javascript:void(0)" onclick="openExamList('railway')">Railway RRB (NTPC, ALP, Group D)</a>
                 <a href="javascript:void(0)" onclick="openExamList('ssc')">SSC (CGL, CHSL, MTS, GD)</a>
                 <a href="javascript:void(0)" onclick="openExamList('banking')">IBPS & SBI Banking Exams</a>
-                <a href="javascript:void(0)" onclick="openExamList('current_affairs')">Current Affairs 2026</a>
+                <a href="javascript:void(0)" onclick="openExamList('school')">Class 1 to 10 Study Notes</a>
             </div>
             <div>
                 <h3>Connect With Us</h3>
@@ -705,7 +895,7 @@
         <a href="javascript:void(0)" onclick="closeAllFullScreens()" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
         <a href="javascript:void(0)" onclick="openExamList('railway')" class="nav-link"><i class="fa-solid fa-train"></i>Railway</a>
         <a href="javascript:void(0)" onclick="openExamList('ssc')" class="nav-link"><i class="fa-solid fa-landmark"></i>SSC</a>
-        <a href="javascript:void(0)" onclick="openExamList('banking')" class="nav-link"><i class="fa-solid fa-building-columns"></i>Banking</a>
+        <a href="javascript:void(0)" onclick="closeAllFullScreens(); location.href='#pdf-store'" class="nav-link"><i class="fa-solid fa-book-open"></i>Notes</a>
         <a href="javascript:void(0)" onclick="openExamList('current_affairs')" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current</a>
     </nav>
 
@@ -969,9 +1159,6 @@
                 ]
             },
 
-            // =====================================================================
-            // CURRENT AFFAIRS 2026 (ALL 6 DETAILED TOPICS RESTORED + 50 QUIZ SETS)
-            // =====================================================================
             current_affairs: {
                 title: "📰 Current Affairs 2026 — Exam-Oriented Capsules",
                 exams: [
@@ -1214,7 +1401,6 @@
 
             const tabBtns = document.querySelectorAll('.tab-btn');
             tabBtns.forEach(b => b.classList.remove('active'));
-            // Agar current_affairs hai toh direct Detailed Notes tab kholein taaki article turant dikhe
             if (catKey === 'current_affairs') {
                 tabBtns[3].classList.add('active');
                 renderExamTab('notes');
