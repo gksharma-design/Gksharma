@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
         :root {
-            /* Rich Multi-Stop Sunset, Crimson & Gold Gradient (No Blue) */
             --grad-main: linear-gradient(135deg, #881337 0%, #c2410c 50%, #d97706 100%);
             --grad-dark: linear-gradient(135deg, #1c1917 0%, #292524 60%, #451a03 100%);
             --grad-card: linear-gradient(180deg, #ffffff 0%, #fffbeb 100%);
@@ -215,7 +214,7 @@
             padding: 16px;
         }
 
-        /* PREMIUM HERO SLIDER / BANNER */
+        /* HERO SECTION */
         .hero-grid {
             display: grid;
             grid-template-columns: 2fr 1fr;
@@ -282,6 +281,8 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            border: none;
+            cursor: pointer;
             box-shadow: 0 4px 14px rgba(194, 65, 12, 0.4);
         }
 
@@ -296,7 +297,6 @@
             text-decoration: none;
         }
 
-        /* HERO SIDE CARD */
         .hero-side {
             background: var(--grad-card);
             border-radius: 16px;
@@ -365,6 +365,7 @@
             font-size: 0.82rem;
             font-weight: 700;
             text-decoration: none;
+            cursor: pointer;
         }
 
         /* EXAM HUB GRID */
@@ -425,6 +426,7 @@
             background: #ffedd5;
             padding: 3px 10px;
             border-radius: 20px;
+            display: inline-block;
         }
 
         /* ADSTERRA CLEAN AD CONTAINERS */
@@ -483,6 +485,11 @@
             justify-content: space-between;
             align-items: flex-start;
             gap: 12px;
+            cursor: pointer;
+        }
+
+        .article-row:hover h4 {
+            color: #be123c;
         }
 
         .article-row:last-child {
@@ -503,6 +510,7 @@
             font-weight: 700;
             margin-bottom: 4px;
             line-height: 1.35;
+            transition: 0.2s;
         }
 
         .article-row p {
@@ -517,7 +525,8 @@
             border-radius: 8px;
             font-size: 0.78rem;
             font-weight: 700;
-            text-decoration: none;
+            border: none;
+            cursor: pointer;
             white-space: nowrap;
         }
 
@@ -633,17 +642,9 @@
             position: relative;
         }
 
-        .prod-thumb.alt-1 {
-            background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%);
-        }
-
-        .prod-thumb.alt-2 {
-            background: linear-gradient(135deg, #881337 0%, #e11d48 100%);
-        }
-
-        .prod-thumb.alt-3 {
-            background: linear-gradient(135deg, #78350f 0%, #d97706 100%);
-        }
+        .prod-thumb.alt-1 { background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%); }
+        .prod-thumb.alt-2 { background: linear-gradient(135deg, #881337 0%, #e11d48 100%); }
+        .prod-thumb.alt-3 { background: linear-gradient(135deg, #78350f 0%, #d97706 100%); }
 
         .discount-tag {
             background: #fef08a;
@@ -717,6 +718,8 @@
             border-radius: 8px;
             font-size: 0.84rem;
             font-weight: 700;
+            border: none;
+            cursor: pointer;
             text-decoration: none;
         }
 
@@ -776,6 +779,164 @@
             color: var(--text-sub);
         }
 
+        /* 2-STEP FULL SCREEN / MODAL READER WINDOWS */
+        .portal-window {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(28, 25, 23, 0.82);
+            backdrop-filter: blur(5px);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 16px;
+        }
+
+        .portal-window.open {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .window-box {
+            background: #ffffff;
+            width: 100%;
+            max-width: 820px;
+            border-radius: 18px;
+            overflow: hidden;
+            margin: 20px auto 60px auto;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+            animation: slideUp 0.25s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(25px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .window-header {
+            background: var(--grad-main);
+            color: white;
+            padding: 16px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .window-header h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+        }
+
+        .win-close-btn {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 0.82rem;
+        }
+
+        .window-body {
+            padding: 20px;
+        }
+
+        .topic-list-card {
+            background: #fafaf9;
+            border: 1px solid #e7e5e4;
+            border-left: 5px solid #ea580c;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .topic-list-card:hover {
+            background: #fff1f2;
+            border-left-color: #881337;
+            transform: translateX(4px);
+        }
+
+        .topic-list-card h4 {
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #1c1917;
+            margin-bottom: 4px;
+        }
+
+        .topic-list-card span {
+            font-size: 0.76rem;
+            color: #ea580c;
+            font-weight: 600;
+        }
+
+        /* ARTICLE READER STYLING */
+        .article-content h2 {
+            font-size: 1.35rem;
+            color: #881337;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .article-date-tag {
+            display: inline-block;
+            background: #fef3c7;
+            color: #92400e;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 16px;
+        }
+
+        .article-section-block {
+            background: #fafaf9;
+            border: 1px solid #e7e5e4;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+
+        .article-section-block h4 {
+            font-size: 1.02rem;
+            color: #c2410c;
+            margin-bottom: 8px;
+        }
+
+        .article-section-block p {
+            font-size: 0.9rem;
+            line-height: 1.65;
+            color: #292524;
+            margin-bottom: 10px;
+        }
+
+        .exam-key-box {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            padding: 10px 14px;
+            border-radius: 6px;
+            font-size: 0.84rem;
+            color: #451a03;
+        }
+
+        .exam-key-box ul {
+            margin-left: 18px;
+            margin-top: 4px;
+        }
+
+        .exam-key-box li {
+            margin-bottom: 4px;
+        }
+
         /* FOOTER */
         footer {
             background: #1c1917;
@@ -828,6 +989,7 @@
             text-decoration: none;
             font-size: 0.72rem;
             font-weight: 600;
+            cursor: pointer;
         }
 
         .nav-link.active, .nav-link:hover {
@@ -847,7 +1009,7 @@
     <div class="news-ticker">
         <span class="ticker-badge">LATEST UPDATE</span>
         <marquee behavior="scroll" direction="left">
-            🔥 RRB NTPC Graduate & Undergraduate 2026 Crash Course PDF Uploaded | SSC CGL & CHSL Tier-1 Practice Sets | JSSC & JPSC Jharkhand GK Special Notes | Class 1 to 10 All Subject Worksheets Free Download!
+            🔥 November 2026 Complete Exam-Oriented Current Affairs Articles Uploaded | RRB NTPC & ALP Static GK Notes | SSC CGL & CHSL Tier-1 Capsules | JSSC & JPSC Jharkhand GK Master Notes | Class 1 to 10 Study Notes!
         </marquee>
     </div>
 
@@ -872,7 +1034,7 @@
                 </div>
             </div>
             <div class="search-wrapper">
-                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search RRB NTPC, SSC CGL, IBPS Banking, JSSC, Class 10 Maths PDF...">
+                <input type="text" id="globalSearch" onkeyup="searchPortal()" placeholder="Search Current Affairs, RRB NTPC, SSC CGL, Banking, JSSC, Class 10 Notes...">
                 <button onclick="searchPortal()"><i class="fa-solid fa-magnifying-glass"></i></button>
             </div>
         </div>
@@ -880,12 +1042,13 @@
 
     <!-- HORIZONTAL FILTER PILLS -->
     <div class="category-strip">
-        <span class="cat-pill active" onclick="filterByCategory('all', this)">🔥 All Courses & PDFs</span>
-        <span class="cat-pill" onclick="filterByCategory('railway', this)">🚆 Railway (RRB)</span>
-        <span class="cat-pill" onclick="filterByCategory('ssc', this)">🏛️ SSC Exams</span>
-        <span class="cat-pill" onclick="filterByCategory('banking', this)">🏦 Banking (IBPS/SBI)</span>
-        <span class="cat-pill" onclick="filterByCategory('state', this)">🗺️ State (JSSC/JPSC)</span>
-        <span class="cat-pill" onclick="filterByCategory('school', this)">📚 Class 1–10 Tuition</span>
+        <span class="cat-pill active" onclick="filterByCategory('all', this)">🔥 All Courses & Notes</span>
+        <span class="cat-pill" onclick="openTopicWindow('current_affairs')">📰 Current Affairs (2026)</span>
+        <span class="cat-pill" onclick="openTopicWindow('railway')">🚆 Railway (RRB)</span>
+        <span class="cat-pill" onclick="openTopicWindow('ssc')">🏛️ SSC Exams</span>
+        <span class="cat-pill" onclick="openTopicWindow('banking')">🏦 Banking (IBPS/SBI)</span>
+        <span class="cat-pill" onclick="openTopicWindow('state')">🗺️ State (JSSC/JPSC)</span>
+        <span class="cat-pill" onclick="openTopicWindow('school')">📚 Class 1–10 Tuition</span>
     </div>
 
     <div class="container">
@@ -895,9 +1058,9 @@
             <div class="hero-main">
                 <span class="hero-badge">⚡ 2026 EXAM SPECIAL EDITION</span>
                 <h1>Crack SSC, Railway, Banking & Board Exams with Smart Notes</h1>
-                <p>Daily Current Affairs, Previous Year Question Banks, Short-Trick Formula Sheets, aur Class 1–10 Complete Study Material — 100% Free & Student-Friendly.</p>
+                <p>Topic-wise Daily Current Affairs Articles, Exam Key Points, Previous Year Question Banks, aur Class 1–10 Complete Study Material — 100% Free.</p>
                 <div class="hero-cta-group">
-                    <a href="#pdf-store" class="btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download Free PDFs</a>
+                    <button onclick="openTopicWindow('current_affairs')" class="btn-primary"><i class="fa-solid fa-newspaper"></i> Read Current Affairs Topics</button>
                     <a href="#live-quiz" class="btn-outline"><i class="fa-solid fa-bolt"></i> Play Daily GK Quiz</a>
                 </div>
             </div>
@@ -914,7 +1077,7 @@
                         </div>
                         <div class="stat-box">
                             <h3>250+</h3>
-                            <span>Free Study PDFs</span>
+                            <span>Exam Articles</span>
                         </div>
                         <div class="stat-box">
                             <h3>6+ Yrs</h3>
@@ -932,47 +1095,47 @@
             </div>
         </div>
 
-        <!-- EXAM HUB -->
+        <!-- EXAM HUB (Click any card to open Topic Window!) -->
         <div class="sec-header">
-            <h2>Target Exam & Study Categories</h2>
-            <a href="#pdf-store" class="sec-link">Explore All →</a>
+            <h2>Target Exam & Study Categories (Touch to Open Topics)</h2>
+            <span class="sec-link" onclick="openTopicWindow('current_affairs')">All Topics →</span>
         </div>
         <div class="exam-hub">
-            <div class="hub-card searchable" data-cat="railway" onclick="filterByCategory('railway', document.querySelectorAll('.cat-pill')[1])">
+            <div class="hub-card searchable" data-cat="all" onclick="openTopicWindow('current_affairs')">
+                <div class="hub-icon"><i class="fa-solid fa-newspaper"></i></div>
+                <h3>Current Affairs</h3>
+                <p>National, Sports, Awards, Defence</p>
+                <span class="hub-tag">8 Exam Topics Open →</span>
+            </div>
+            <div class="hub-card searchable" data-cat="railway" onclick="openTopicWindow('railway')">
                 <div class="hub-icon"><i class="fa-solid fa-train-subway"></i></div>
                 <h3>Railway (RRB)</h3>
                 <p>NTPC, ALP, Technician, Group D</p>
-                <span class="hub-tag">45+ Notes & PYQs</span>
+                <span class="hub-tag">Open RRB Notes →</span>
             </div>
-            <div class="hub-card searchable" data-cat="ssc" onclick="filterByCategory('ssc', document.querySelectorAll('.cat-pill')[2])">
+            <div class="hub-card searchable" data-cat="ssc" onclick="openTopicWindow('ssc')">
                 <div class="hub-icon"><i class="fa-solid fa-landmark"></i></div>
                 <h3>SSC Exams</h3>
                 <p>CGL, CHSL, MTS, CPO, GD</p>
-                <span class="hub-tag">60+ Practice Sets</span>
+                <span class="hub-tag">Open SSC Notes →</span>
             </div>
-            <div class="hub-card searchable" data-cat="banking" onclick="filterByCategory('banking', document.querySelectorAll('.cat-pill')[3])">
+            <div class="hub-card searchable" data-cat="banking" onclick="openTopicWindow('banking')">
                 <div class="hub-icon"><i class="fa-solid fa-building-columns"></i></div>
                 <h3>Banking & Insurance</h3>
-                <p>IBPS PO/Clerk, SBI, RRB</p>
-                <span class="hub-tag">Quant & Reasoning</span>
+                <p>IBPS PO/Clerk, SBI, RBI</p>
+                <span class="hub-tag">Open Banking Notes →</span>
             </div>
-            <div class="hub-card searchable" data-cat="state" onclick="filterByCategory('state', document.querySelectorAll('.cat-pill')[4])">
+            <div class="hub-card searchable" data-cat="state" onclick="openTopicWindow('state')">
                 <div class="hub-icon"><i class="fa-solid fa-map-location-dot"></i></div>
                 <h3>State Exams</h3>
                 <p>JSSC, JPSC, State Police</p>
-                <span class="hub-tag">Jharkhand GK Special</span>
+                <span class="hub-tag">Open Jharkhand GK →</span>
             </div>
-            <div class="hub-card searchable" data-cat="school" onclick="filterByCategory('school', document.querySelectorAll('.cat-pill')[5])">
+            <div class="hub-card searchable" data-cat="school" onclick="openTopicWindow('school')">
                 <div class="hub-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                 <h3>Class 1 to 10</h3>
                 <p>Maths, Science, SST, GK</p>
-                <span class="hub-tag">Worksheets & Revision</span>
-            </div>
-            <div class="hub-card searchable" data-cat="all" onclick="location.href='#editorial-section'">
-                <div class="hub-icon"><i class="fa-solid fa-newspaper"></i></div>
-                <h3>Current Affairs</h3>
-                <p>Daily, Weekly & Monthly</p>
-                <span class="hub-tag">Updated Daily</span>
+                <span class="hub-tag">Open Tuition Notes →</span>
             </div>
         </div>
 
@@ -996,43 +1159,43 @@
         <!-- EDITORIAL + INTERACTIVE QUIZ -->
         <div class="sec-header" id="editorial-section">
             <h2>Daily Current Affairs, Editorial & Live Quiz</h2>
-            <span class="sec-link">2026 Edition</span>
+            <span class="sec-link" onclick="openTopicWindow('current_affairs')">View All 8 Topics →</span>
         </div>
 
         <div class="editorial-quiz-grid">
-            <!-- Left: Articles -->
+            <!-- Left: Direct Clickable Current Affairs Topics -->
             <div class="drishti-panel">
-                <div class="article-row searchable" data-cat="all">
+                <div class="article-row searchable" data-cat="all" onclick="openArticleReader('current_affairs', 0)">
                     <div>
-                        <span class="art-meta">📌 National & International • Today</span>
-                        <h4>Top 20 Daily Current Affairs One-Liners (Hindi + English)</h4>
-                        <p>Important appointments, summits, sports awards & government schemes for RRB & SSC.</p>
+                        <span class="art-meta">🇮🇳 National & Cabinet Schemes • Nov 2026</span>
+                        <h4>PM Surya Ghar Award, Critical Mineral & VGF Energy Schemes</h4>
+                        <p>Union Cabinet ke ₹17,000+ Cr ke bade faisle aur RRB/SSC exam key points.</p>
                     </div>
-                    <a href="#pdf-store" class="btn-read">Read Capsule</a>
+                    <button class="btn-read">Read Article</button>
                 </div>
-                <div class="article-row searchable" data-cat="ssc">
+                <div class="article-row searchable" data-cat="all" onclick="openArticleReader('current_affairs', 1)">
                     <div>
-                        <span class="art-meta">📜 Static GK & History</span>
-                        <h4>Ancient & Modern Indian History: Most Repeated 100 Questions</h4>
-                        <p>Harappa civilization se lekar 1947 tak ke exam-oriented crisp notes.</p>
+                        <span class="art-meta">🏆 Sports & Championships • Nov 2026</span>
+                        <h4>SAFF Championship, ICC Updates, Lakshya Sen & Youth Olympics</h4>
+                        <p>Khel jagat ke sabhi 2026 winners, hosts aur mascots ki complete list.</p>
                     </div>
-                    <a href="#pdf-store" class="btn-read">Read Notes</a>
+                    <button class="btn-read">Read Article</button>
                 </div>
-                <div class="article-row searchable" data-cat="state">
+                <div class="article-row searchable" data-cat="all" onclick="openArticleReader('current_affairs', 2)">
                     <div>
-                        <span class="art-meta">🗺️ Jharkhand & Geography</span>
-                        <h4>Indian Geography & Jharkhand General Knowledge Master Digest</h4>
-                        <p>Rivers, national parks, minerals & JSSC/JPSC high-yield facts.</p>
+                        <span class="art-meta">👔 Appointments & Awards • Nov 2026</span>
+                        <h4>IBBI Chairperson, National Sports Board, Nobel 2026 & Arjuna Awards</h4>
+                        <p>Nayi niyuktiyan aur rashtriya-antarrashtriya puraskaron ka exam capsule.</p>
                     </div>
-                    <a href="#pdf-store" class="btn-read">Read Notes</a>
+                    <button class="btn-read">Read Article</button>
                 </div>
-                <div class="article-row searchable" data-cat="banking">
+                <div class="article-row searchable" data-cat="all" onclick="openArticleReader('current_affairs', 3)">
                     <div>
-                        <span class="art-meta">💹 Economy & Banking Awareness</span>
-                        <h4>RBI Monetary Policy, Repo Rate & Banking Terms Simplified</h4>
-                        <p>IBPS PO, Clerk aur SBI exams ke liye complete financial awareness.</p>
+                        <span class="art-meta">🛡️ Defence, Science & Reports • Nov 2026</span>
+                        <h4>Barak Missile Deal, Garuda Shakti 2026, WHO TB Report & CNGC13</h4>
+                        <p>Raksha abhyas, ISRO/vigyan khoj aur mahatvapurna index/reports.</p>
                     </div>
-                    <a href="#pdf-store" class="btn-read">Read Notes</a>
+                    <button class="btn-read">Read Article</button>
                 </div>
             </div>
 
@@ -1053,14 +1216,13 @@
             </div>
         </div>
 
-        <!-- GK SHARMA FREE PDF & STUDY STORE -->
+        <!-- GK SHARMA FREE STUDY CAPSULES & REVISION STORE -->
         <div class="sec-header" id="pdf-store">
-            <h2>GK Sharma Free PDF & Revision Booklet Store</h2>
-            <span class="sec-link">Instant Download</span>
+            <h2>GK Sharma Free Study Capsules & Revision Notes</h2>
+            <span class="sec-link">Instant Reader</span>
         </div>
 
         <div class="store-grid">
-            <!-- Card 1 -->
             <div class="product-card searchable" data-cat="railway">
                 <div>
                     <div class="prod-thumb">
@@ -1068,12 +1230,12 @@
                         <h3>RRB NTPC & ALP 2026 Brahmastra</h3>
                     </div>
                     <div class="prod-body">
-                        <h4>Railway General Science & GK 1000+ PYQ Bank</h4>
+                        <h4>Railway General Science & Static GK Master Capsule</h4>
                         <div class="rating-row">
                             <span class="star-badge">4.9 ★</span>
                             <span>(2,450 Students)</span>
                         </div>
-                        <p class="prod-desc">Physics, Chemistry, Biology & Static GK solved papers with crisp explanations.</p>
+                        <p class="prod-desc">Physics, Chemistry, Biology & Railway Static GK one-liners with exam key points.</p>
                         <div class="price-row">
                             <span class="price-free">FREE</span>
                             <span class="price-old">₹199</span>
@@ -1081,24 +1243,23 @@
                     </div>
                 </div>
                 <div style="padding: 0 14px 14px 14px;">
-                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                    <button onclick="openTopicWindow('railway')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Railway Notes</button>
                 </div>
             </div>
 
-            <!-- Card 2 -->
             <div class="product-card searchable" data-cat="ssc">
                 <div>
                     <div class="prod-thumb alt-1">
                         <span class="discount-tag">SSC SPECIAL</span>
-                        <h3>SSC CGL / CHSL Maths & GS Tonic</h3>
+                        <h3>SSC CGL / CHSL History & Polity Tonic</h3>
                     </div>
                     <div class="prod-body">
-                        <h4>Complete Arithmetic & Advance Maths Formula Book</h4>
+                        <h4>Indian History, Constitution & Geography Complete Notes</h4>
                         <div class="rating-row">
                             <span class="star-badge">4.8 ★</span>
                             <span>(1,890 Students)</span>
                         </div>
-                        <p class="prod-desc">Trigonometry, Geometry, Percentage & Profit-Loss short tricks in Hindi & English.</p>
+                        <p class="prod-desc">Important Articles, Amendments, Modern History & Static GK in Hindi & English.</p>
                         <div class="price-row">
                             <span class="price-free">FREE</span>
                             <span class="price-old">₹249</span>
@@ -1106,24 +1267,23 @@
                     </div>
                 </div>
                 <div style="padding: 0 14px 14px 14px;">
-                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                    <button onclick="openTopicWindow('ssc')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open SSC Notes</button>
                 </div>
             </div>
 
-            <!-- Card 3 -->
             <div class="product-card searchable" data-cat="school">
                 <div>
                     <div class="prod-thumb alt-2">
                         <span class="discount-tag">SCHOOL TUITION</span>
-                        <h3>Class 1 to 10 All-In-One Worksheets</h3>
+                        <h3>Class 1 to 10 All-In-One Revision</h3>
                     </div>
                     <div class="prod-body">
-                        <h4>Maths, Science & Social Studies Chapter Revision Pack</h4>
+                        <h4>Maths Formulas, Science & Social Studies Key Notes</h4>
                         <div class="rating-row">
                             <span class="star-badge">5.0 ★</span>
                             <span>(1,320 Parents & Students)</span>
                         </div>
-                        <p class="prod-desc">Step-by-step practice worksheets, NCERT key points & exam revision booklets.</p>
+                        <p class="prod-desc">Chapter-wise NCERT key points, geometry/algebra formulas & revision notes.</p>
                         <div class="price-row">
                             <span class="price-free">FREE</span>
                             <span class="price-old">₹149</span>
@@ -1131,24 +1291,23 @@
                     </div>
                 </div>
                 <div style="padding: 0 14px 14px 14px;">
-                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                    <button onclick="openTopicWindow('school')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Class 1–10 Notes</button>
                 </div>
             </div>
 
-            <!-- Card 4 -->
             <div class="product-card searchable" data-cat="banking">
                 <div>
                     <div class="prod-thumb alt-3">
                         <span class="discount-tag">IBPS & SBI</span>
-                        <h3>Banking Awareness & DI Booster</h3>
+                        <h3>Banking & Financial Awareness</h3>
                     </div>
                     <div class="prod-body">
-                        <h4>6 Months Current Affairs + Financial Awareness PDF</h4>
+                        <h4>RBI Policy, D-SIBs List & Economic Terms Digest</h4>
                         <div class="rating-row">
                             <span class="star-badge">4.8 ★</span>
                             <span>(980 Aspirants)</span>
                         </div>
-                        <p class="prod-desc">Complete coverage of RBI circulars, Union Budget, Economic Survey & Puzzle tricks.</p>
+                        <p class="prod-desc">Complete coverage of RBI circulars, Union Budget, GDP & Banking terms.</p>
                         <div class="price-row">
                             <span class="price-free">FREE</span>
                             <span class="price-old">₹299</span>
@@ -1156,7 +1315,7 @@
                     </div>
                 </div>
                 <div style="padding: 0 14px 14px 14px;">
-                    <a href="#" class="btn-download"><i class="fa-solid fa-download"></i> Download PDF Now</a>
+                    <button onclick="openTopicWindow('banking')" class="btn-download"><i class="fa-solid fa-book-open"></i> Open Banking Notes</button>
                 </div>
             </div>
         </div>
@@ -1208,19 +1367,49 @@
 
     </div>
 
+    <!-- ========================================== -->
+    <!-- WINDOW 1: TOPIC LIST MODAL                 -->
+    <!-- ========================================== -->
+    <div id="topicListWindow" class="portal-window" onclick="closeOnOutside(event, 'topicListWindow')">
+        <div class="window-box">
+            <div class="window-header">
+                <h3 id="topicWindowTitle">Category Topics</h3>
+                <button class="win-close-btn" onclick="closeWindow('topicListWindow')"><i class="fa-solid fa-xmark"></i> Close</button>
+            </div>
+            <div class="window-body" id="topicListContainer">
+                <!-- Topics dynamically injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- WINDOW 2: FULL ARTICLE READER MODAL        -->
+    <!-- ========================================== -->
+    <div id="articleReaderWindow" class="portal-window" onclick="closeOnOutside(event, 'articleReaderWindow')">
+        <div class="window-box">
+            <div class="window-header">
+                <button class="win-close-btn" id="backToTopicsBtn"><i class="fa-solid fa-arrow-left"></i> Back to Topics</button>
+                <button class="win-close-btn" onclick="closeWindow('articleReaderWindow')"><i class="fa-solid fa-xmark"></i> Close</button>
+            </div>
+            <div class="window-body article-content" id="articleReaderBody">
+                <!-- Full Article dynamically injected here -->
+            </div>
+        </div>
+    </div>
+
     <!-- MEGA FOOTER -->
     <footer>
         <div class="footer-grid">
             <div>
                 <h3>GK SHARMA EDUCATION</h3>
-                <p>Dedicated learning platform for SSC, Railway, Banking, State Exams (JSSC/JPSC) and Class 1–10 school students. Crisp notes, daily current affairs & free PDFs.</p>
+                <p>Dedicated learning platform for SSC, Railway, Banking, State Exams (JSSC/JPSC) and Class 1–10 school students. Crisp notes, daily current affairs & free study capsules.</p>
             </div>
             <div>
                 <h3>Exam Categories</h3>
-                <a href="#pdf-store">Railway RRB NTPC & Group D</a>
-                <a href="#pdf-store">SSC CGL, CHSL & MTS</a>
-                <a href="#pdf-store">IBPS & SBI Banking</a>
-                <a href="#pdf-store">Class 1 to 10 Worksheets</a>
+                <a href="javascript:void(0)" onclick="openTopicWindow('current_affairs')">2026 Current Affairs Topics</a>
+                <a href="javascript:void(0)" onclick="openTopicWindow('railway')">Railway RRB NTPC & Group D</a>
+                <a href="javascript:void(0)" onclick="openTopicWindow('ssc')">SSC CGL, CHSL & MTS</a>
+                <a href="javascript:void(0)" onclick="openTopicWindow('school')">Class 1 to 10 Study Notes</a>
             </div>
             <div>
                 <h3>Connect With Us</h3>
@@ -1237,15 +1426,365 @@
     <!-- APP BOTTOM NAVIGATION -->
     <nav class="bottom-nav">
         <a href="#" class="nav-link active"><i class="fa-solid fa-house"></i>Home</a>
-        <a href="#editorial-section" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current Affairs</a>
+        <a href="javascript:void(0)" onclick="openTopicWindow('current_affairs')" class="nav-link"><i class="fa-solid fa-newspaper"></i>Current Affairs</a>
         <a href="#live-quiz" class="nav-link"><i class="fa-solid fa-bolt"></i>Live Quiz</a>
-        <a href="#pdf-store" class="nav-link"><i class="fa-solid fa-file-pdf"></i>PDF Store</a>
+        <a href="#pdf-store" class="nav-link"><i class="fa-solid fa-book-open"></i>Notes</a>
         <a href="#video-hub" class="nav-link"><i class="fa-solid fa-circle-play"></i>Videos</a>
     </nav>
 
-    <!-- JAVASCRIPT FOR SEARCH, FILTER & INTERACTIVE QUIZ -->
+    <!-- JAVASCRIPT: 2-STEP WINDOW ENGINE + COMPLETE EXAM-ORIENTED ARTICLES -->
     <script>
-        // 1. Live Search Function
+        // ==========================================================
+        // YAHAN APNE NAYE TOPICS AUR ARTICLES ADD/EDIT KAR SAKTE HAIN
+        // ==========================================================
+        const studyPortalData = {
+            current_affairs: {
+                title: "📰 Current Affairs 2026 — Exam-Oriented Topics",
+                topics: [
+                    {
+                        title: "1. National Affairs & Government Schemes (राष्ट्रीय एवं सरकारी योजनाएं)",
+                        subtitle: "PM Surya Ghar Award, Cabinet Approvals, Organic Fisheries & Surangam",
+                        date: "November 2026 • SSC, RRB & Banking Special",
+                        sections: [
+                            {
+                                heading: "1. भारतीय रेलवे को मिला 'PM Surya Ghar Excellence Award 2026'",
+                                body: "सौर ऊर्जा को बढ़ावा देने और रेलवे स्टेशनों व भवनों पर रूफटॉप सोलर लगाने के लिए भारतीय रेलवे को PM Surya Ghar Excellence Award 2026 से सम्मानित किया गया है।",
+                                points: [
+                                    "PM Surya Ghar: Muft Bijli Yojana की शुरुआत फरवरी 2024 में हुई थी।",
+                                    "इस योजना का कुल बजट परिव्यय (Outlay) ₹75,021 करोड़ है।",
+                                    "लक्ष्य: 1 करोड़ घरों को प्रति माह 300 यूनिट तक मुफ्त बिजली उपलब्ध कराना।"
+                                ]
+                            },
+                            {
+                                heading: "2. केंद्रीय मंत्रिमंडल के बड़े फैसले (Cabinet Approvals November 2026)",
+                                body: "केंद्रीय मंत्रिमंडल ने Critical Mineral Processing को बढ़ावा देने के लिए ₹2,814 करोड़ की Capex Support Scheme और Grid-Scale Energy Storage के लिए ₹14,500 करोड़ की Viability Gap Funding (VGF) योजना को मंजूरी दी है।",
+                                points: [
+                                    "सिक्किम का सोरेंग (Soreng) जिला भारत का पहला 'Organic Fisheries Cluster' बना है।",
+                                    "Pradhan Mantri Matsya Sampada Yojana (PMMSY) 2020 में ₹20,050 करोड़ के बजट के साथ शुरू हुई थी।",
+                                    "केरल के कासरगोड जिले की 8 ग्राम पंचायतों ने पारंपरिक भूमिगत जल सुरंग 'सुरंगम (Surangam)' को पुनर्जीवित करने की पहल शुरू की है।"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        title: "2. Sports & Tournaments 2026 (खेल जगत एवं प्रतियोगिताएं)",
+                        subtitle: "SAFF Championship, ICC Chairman, Lakshya Sen, Youth Olympics",
+                        date: "November 2026 • Most Expected Sports GK",
+                        sections: [
+                            {
+                                heading: "1. भारत ने जीता 10वां SAFF Championship खिताब",
+                                body: "ढाका में खेले गए रोमांचक फाइनल मुकाबले में भारतीय फुटबॉल टीम ने पाकिस्तान को 2–1 से हराकर अपना 10वां SAFF Championship खिताब जीत लिया है। इसके अलावा भारत ने अंडर-19 एशिया कप 2026 भी जीता है।",
+                                points: [
+                                    "जय शाह (Jay Shah) को दूसरे कार्यकाल के लिए फिर से ICC Chairman नियुक्त किया गया है।",
+                                    "भारत 2029 में ICC Champions Trophy की मेजबानी और 2031 में बांग्लादेश के साथ ODI World Cup की सह-मेजबानी करेगा।",
+                                    "युवा बल्लेबाज वैभव सूर्यवंशी ने सबसे तेज List-A दोहरा शतक लगाकर इतिहास रचा।"
+                                ]
+                            },
+                            {
+                                heading: "2. बैडमिंटन, शूटिंग और यूथ ओलंपिक अपडेट्स",
+                                body: "भारतीय बैडमिंटन स्टार लक्ष्य सेन ने Kumamoto Masters Japan 2026 और Hylo Open 2026 का पुरुष एकल खिताब जीता है। वहीं नई दिल्ली को Thomas & Uber Cup 2028 का मेजबान घोषित किया गया है।",
+                                points: [
+                                    "ओलंपिक पदक विजेता मनु भाकर को 2026–2030 कार्यकाल के लिए ISSF Athletes Committee में चुना गया है।",
+                                    "गुंजन और एल. अंबेकर मीतेई ने Youth Olympics 2026 में भारत के लिए बॉक्सिंग में पहला स्वर्ण पदक जीता।",
+                                    "तेलंगाना में होने वाले 8वें Khelo India Youth Games 2026 का शुभंकर (Mascot) 'नीलमणि (Neelamani)' रखा गया है।"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        title: "3. Important Appointments 2026 (प्रमुख राष्ट्रीय एवं अंतरराष्ट्रीय नियुक्तियां)",
+                        subtitle: "IBBI Chairperson, National Sports Board, UNICEF Advocate & ECB",
+                        date: "November 2026 • One-Liner Revision",
+                        sections: [
+                            {
+                                heading: "प्रमुख नवीनतम नियुक्तियां (Latest Appointments)",
+                                body: "प्रतियोगी परीक्षाओं (खासकर Banking और SSC) में हाल ही में हुई नियुक्तियों से 1 से 2 प्रश्न निश्चित रूप से पूछे जाते हैं:",
+                                points: [
+                                    "IBBI के अगले अध्यक्ष (Chairperson): IIIPI के प्रबंध निदेशक राहुल मदान (Rahul Madan) को नामित किया गया।",
+                                    "National Sports Board के अध्यक्ष: सेवानिवृत्त IAS अधिकारी देवेश चतुर्वेदी (Devesh Chaturvedi) नियुक्त हुए।",
+                                    "UNICEF India की सेलिब्रिटी एडवोकेट: भारतीय महिला क्रिकेटर स्मृति मंधाना (Smriti Mandhana) को बनाया गया।",
+                                    "यूरोपीय सेंट्रल बैंक (ECB) के अध्यक्ष: पाब्लो हर्नांडेज़ डी कॉस (Pablo Hernández de Cos) क्रिस्टीन लेगार्ड का स्थान लेंगे।"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        title: "4. Awards & Honours 2026 (प्रमुख पुरस्कार एवं सम्मान)",
+                        subtitle: "Nobel Prize 2026 Winners, National Sports Awards & Miss Universe",
+                        date: "November 2026 • Static + Current GK",
+                        sections: [
+                            {
+                                heading: "1. नोबेल पुरस्कार 2026 (Nobel Prize 2026 Winners List)",
+                                body: "2026 के नोबेल पुरस्कारों की घोषणा कर दी गई है, जो सभी आगामी रेलवे और SSC परीक्षाओं के लिए अत्यंत महत्वपूर्ण हैं:",
+                                points: [
+                                    "अर्थशास्त्र (Economics): रॉबर्ट ई. हॉल (Robert E. Hall) और माइकल वुडफोर्ड (Michael Woodford)।",
+                                    "साहित्य (Literature): कनाडाई लेखिका एनी कार्सन (Anne Carson)।",
+                                    "रसायन विज्ञान (Chemistry): हेनरी कगन (Henri Kagan) और केंसो सोई (Kenso Soai)।",
+                                    "भौतिकी (Physics): फ्रांसिस हाल्ज़ेन (Francis Halzen) — IceCube Neutrino Observatory के लिए।"
+                                ]
+                            },
+                            {
+                                heading: "2. राष्ट्रीय खेल पुरस्कार एवं अन्य सम्मान",
+                                body: "राष्ट्रपति द्रौपदी मुर्मू ने राष्ट्रीय खेल पुरस्कार प्रदान किए, जिसमें एथलीट तेजस्विन शंकर और शतरंज खिलाड़ी दिव्या देशमुख को अर्जुन पुरस्कार (Arjuna Award) से सम्मानित किया गया।",
+                                points: [
+                                    "Miss Universe 2026: प्यूर्टो रिको की जेनिफर बैरेटो (Jennifer Barreto) ने 75वां मिस यूनिवर्स खिताब जीता।",
+                                    "अंतरराष्ट्रीय बाल शांति पुरस्कार 2026 और बुकर पुरस्कार से जुड़े तथ्य भी परीक्षा के लिए दोहराएं।"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        title: "5. Defence, Science & Indexes 2026 (रक्षा अभ्यास, विज्ञान एवं रिपोर्ट)",
+                        subtitle: "Barak Missile, Garuda Shakti, WHO TB Report & Plant Protein CNGC13",
+                        date: "November 2026 • Science & Defence Special",
+                        sections: [
+                            {
+                                heading: "1. रक्षा सौदे एवं प्रमुख सैन्य अभ्यास (Military Exercises)",
+                                body: "रक्षा मंत्रालय ने बराक मिसाइल प्रणाली (Barak Missile System) को अपग्रेड करने के लिए इज़राइल एयरोस्पेस इंडस्ट्रीज (IAI) के साथ ₹1,976.40 करोड़ के अनुबंध पर हस्ताक्षर किए हैं।",
+                                points: [
+                                    "Garuda Shakti 2026: भारत और इंडोनेशिया के विशेष बलों का 11वां संयुक्त अभ्यास इंडोनेशिया में शुरू हुआ।",
+                                    "Nomadic Elephant 2026: भारत और मंगोलिया के बीच संयुक्त सैन्य अभ्यास।",
+                                    "भारतीय नौसेना ने पैन-इंडिया तटीय रक्षा अभ्यास 'सी विजिल (Sea Vigil)' के 5वें संस्करण का आयोजन किया।"
+                                ]
+                            },
+                            {
+                                heading: "2. विज्ञान एवं महत्वपूर्ण रिपोर्ट्स (Reports & Science)",
+                                body: "नई दिल्ली स्थित नेशनल इंस्टीट्यूट ऑफ प्लांट जीनोम रिसर्च (NIPGR) के वैज्ञानिकों ने पौधों के रक्षा अलार्म सिस्टम में 'CNGC13' नामक एक नए प्रोटीन की खोज की है।",
+                                points: [
+                                    "WHO Global Tuberculosis Report 2026: भारत में 2015 के बाद से टीबी (TB) मृत्यु दर में 38% की कमी दर्ज की गई है।",
+                                    "NITI Aayog Multidimensional Poverty Index: भारत में बहुआयामी गरीबी अनुपात घटकर 11.28% (2013-14 में 29.17% से) रह गया है।"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        title: "6. Important Days & Themes (नवंबर माह के महत्वपूर्ण दिवस)",
+                        subtitle: "Constitution Day, Janjatiya Gaurav Divas, National Milk Day & Education Day",
+                        date: "November 2026 • Quick Revision",
+                        sections: [
+                            {
+                                heading: "नवंबर के सबसे ज्यादा पूछे जाने वाले दिवस",
+                                body: "हर परीक्षा में कम से कम 1 प्रश्न महत्वपूर्ण राष्ट्रीय और अंतरराष्ट्रीय दिवसों से पूछा जाता है:",
+                                points: [
+                                    "5 नवंबर: विश्व सुनामी जागरूकता दिवस (World Tsunami Awareness Day)।",
+                                    "11 नवंबर: राष्ट्रीय शिक्षा दिवस (National Education Day) — मौलाना अबुल कलाम आज़ाद की जयंती।",
+                                    "14 नवंबर: बाल दिवस (Children's Day) एवं विश्व मधुमेह दिवस (World Diabetes Day)।",
+                                    "15 नवंबर: जनजातीय गौरव दिवस (Janjatiya Gaurav Divas) — भगवान बिरसा मुंडा जयंती एवं झारखंड स्थापना दिवस।",
+                                    "26 नवंबर: संविधान दिवस (Constitution Day) एवं राष्ट्रीय दुग्ध दिवस (डॉ. वर्गीज कुरियन की जयंती)।"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+
+            railway: {
+                title: "🚆 Railway (RRB NTPC, ALP & Group D) Notes",
+                topics: [
+                    {
+                        title: "1. Railway General Science: Physics & Chemistry Top One-Liners",
+                        subtitle: "SI Units, Mirrors, Lenses, Acids & Alloys for RRB CBT-1",
+                        date: "RRB Special • High-Yield Science Notes",
+                        sections: [
+                            {
+                                heading: "भौतिक एवं रसायन विज्ञान के सबसे महत्वपूर्ण तथ्य",
+                                body: "रेलवे भर्ती बोर्ड (RRB) की परीक्षाओं में सामान्य विज्ञान (General Science) से 25 से 30 प्रश्न सीधे पूछे जाते हैं:",
+                                points: [
+                                    "लेंस की क्षमता (Power of Lens) का SI मात्रक डायोप्टर (Dioptre) होता है।",
+                                    "वाहनों के हेडलाइट में अवतल दर्पण (Concave Mirror) और साइड मिरर में उत्तल दर्पण (Convex Mirror) का उपयोग होता है।",
+                                    "पीतल (Brass) तांबा (Cu) और जस्ता (Zn) की मिश्रधातु है, जबकि कांसा (Bronze) तांबा और टिन (Sn) से बनता है।",
+                                    "खाने का सोडा (Baking Soda) का रासायनिक नाम सोडियम बाइकार्बोनेट (NaHCO3) है।"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        title: "2. Indian Railways Static GK & History Capsule",
+                        subtitle: "Railway Zones, Headquarters, Vande Bharat & Firsts in India",
+                        date: "RRB NTPC & Technician Special",
+                        sections: [
+                            {
+                                heading: "भारतीय रेलवे से जुड़े परीक्षा उपयोगी प्रश्न",
+                                body: "भारत में पहली रेल 16 अप्रैल 1853 को मुंबई से ठाणे के बीच (34 किमी) लॉर्ड डलहौजी के शासनकाल में चली थी।",
+                                points: [
+                                    "भारतीय रेलवे को कुल 19 जोन (Metro Railway Kolkata सहित) में बांटा गया है।",
+                                    "दक्षिण तटीय रेलवे (South Coast Railway) का मुख्यालय विशाखापत्तनम में है।",
+                                    "विश्व का सबसे लंबा रेलवे प्लेटफॉर्म श्री सिद्धारूढ़ स्वामीजी हुबली स्टेशन (कर्नाटक) में स्थित है।"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+
+            ssc: {
+                title: "🏛️ SSC (CGL, CHSL, MTS & GD) Notes",
+                topics: [
+                    {
+                        title: "1. Indian Constitution: Most Important Articles (महत्वपूर्ण अनुच्छेद)",
+                        subtitle: "Fundamental Rights, President, Parliament & Emergency Provisions",
+                        date: "SSC Polity Capsule",
+                        sections: [
+                            {
+                                heading: "संविधान के बार-बार पूछे जाने वाले अनुच्छेद",
+                                body: "SSC परीक्षाओं में भारतीय राजव्यवस्था (Polity) से अनुच्छेदों और संशोधनों पर सीधा प्रश्न आता है:",
+                                points: [
+                                    "अनुच्छेद 17: अस्पृश्यता का अंत (Abolition of Untouchability)।",
+                                    "अनुच्छेद 32: संवैधानिक उपचारों का अधिकार (डॉ. भीमराव अंबेडकर ने इसे संविधान की आत्मा कहा)।",
+                                    "अनुच्छेद 110: धन विधेयक (Money Bill) की परिभाषा।",
+                                    "अनुच्छेद 280: वित्त आयोग (Finance Commission) का गठन।",
+                                    "अनुच्छेद 352, 356, 360: क्रमशः राष्ट्रीय आपातकाल, राष्ट्रपति शासन और वित्तीय आपातकाल।"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+
+            banking: {
+                title: "🏦 Banking & Financial Awareness (IBPS / SBI)",
+                topics: [
+                    {
+                        title: "1. RBI Monetary Policy & Banking Terms Simplified",
+                        subtitle: "Repo Rate, Reverse Repo, CRR, SLR & D-SIBs List 2026",
+                        date: "Banking Awareness Capsule",
+                        sections: [
+                            {
+                                heading: "रिज़र्व बैंक ऑफ इंडिया (RBI) और मौद्रिक नीति",
+                                body: "भारतीय रिज़र्व बैंक की स्थापना 1 अप्रैल 1935 को हिल्टन यंग आयोग की सिफारिश पर हुई थी और इसका राष्ट्रीयकरण 1 जनवरी 1949 को हुआ।",
+                                points: [
+                                    "Repo Rate: वह दर जिस पर RBI वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है।",
+                                    "CRR (Cash Reserve Ratio): बैंकों को अपनी कुल जमा का एक निश्चित प्रतिशत नकद रूप में RBI के पास रखना होता है।",
+                                    "D-SIBs (Domestic Systemically Important Banks): SBI, HDFC Bank और ICICI Bank भारत के प्रमुख D-SIBs बैंक हैं।"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+
+            state: {
+                title: "🗺️ State Exams (JSSC, JPSC & Jharkhand GK)",
+                topics: [
+                    {
+                        title: "1. Jharkhand General Knowledge: History, Minerals & National Parks",
+                        subtitle: "JSSC CGL, Police & JPSC Prelims Master Capsule",
+                        date: "Jharkhand GK Special",
+                        sections: [
+                            {
+                                heading: "झारखंड सामान्य ज्ञान के प्रमुख बिंदु",
+                                body: "झारखंड राज्य का गठन 15 नवंबर 2000 को बिहार के दक्षिणी हिस्से को अलग करके भारत के 28वें राज्य के रूप में किया गया था।",
+                                points: [
+                                    "झारखंड की उपराजधानी दुमका है और औद्योगिक राजधानी जमशेदपुर है।",
+                                    "बेतला राष्ट्रीय उद्यान (Betla National Park) लातेहार जिले में स्थित है, जहाँ 1932 में विश्व की पहली बाघ गणना हुई थी।",
+                                    "धनबाद को 'भारत की कोयला राजधानी (Coal Capital of India)' कहा जाता है।"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+
+            school: {
+                title: "📚 Class 1 to 10 Tuition Notes & Formulas",
+                topics: [
+                    {
+                        title: "1. Class 6–10 Mathematics Important Algebra & Mensuration Formulas",
+                        subtitle: "Quick Revision Sheet for School Exams & Board Preparation",
+                        date: "School Tuition Notes • NCERT Based",
+                        sections: [
+                            {
+                                heading: "बीजगणित (Algebra) और क्षेत्रमिति (Mensuration) के सूत्र",
+                                body: "कक्षा 6 से 10 तक के विद्यार्थियों के लिए परीक्षा से पहले दोहराने योग्य सबसे ज़रूरी गणितीय सूत्र:",
+                                points: [
+                                    "(a + b)² = a² + 2ab + b²  |  (a - b)² = a² - 2ab + b²",
+                                    "a² - b² = (a + b)(a - b)",
+                                    "वृत्त का क्षेत्रफल (Area of Circle) = πr²  |  परिधि (Circumference) = 2πr",
+                                    "बेलन का आयतन (Volume of Cylinder) = πr²h  |  शंकु का आयतन = (1/3)πr²h"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        };
+
+        // ==========================================================
+        // WINDOW 1: OPEN CATEGORY TOPICS LIST
+        // ==========================================================
+        function openTopicWindow(categoryKey) {
+            const catData = studyPortalData[categoryKey];
+            if (!catData) return;
+
+            document.getElementById('topicWindowTitle').innerText = catData.title;
+            const container = document.getElementById('topicListContainer');
+            container.innerHTML = "";
+
+            catData.topics.forEach((topic, index) => {
+                const card = document.createElement('div');
+                card.className = 'topic-list-card';
+                card.onclick = () => openArticleReader(categoryKey, index);
+                card.innerHTML = `
+                    <div>
+                        <h4>${topic.title}</h4>
+                        <span><i class="fa-regular fa-file-lines"></i> ${topic.subtitle}</span>
+                    </div>
+                    <button class="btn-read">Padhein →</button>
+                `;
+                container.appendChild(card);
+            });
+
+            document.getElementById('articleReaderWindow').classList.remove('open');
+            document.getElementById('topicListWindow').classList.add('open');
+        }
+
+        // ==========================================================
+        // WINDOW 2: OPEN FULL ARTICLE READER
+        // ==========================================================
+        function openArticleReader(categoryKey, topicIndex) {
+            const catData = studyPortalData[categoryKey];
+            const topic = catData.topics[topicIndex];
+
+            document.getElementById('backToTopicsBtn').onclick = () => openTopicWindow(categoryKey);
+
+            let html = `
+                <span class="article-date-tag">${topic.date}</span>
+                <h2>${topic.title}</h2>
+                <p style="font-size:0.85rem; color:#57534e; margin-bottom:18px;">${topic.subtitle}</p>
+            `;
+
+            topic.sections.forEach(sec => {
+                let pointsHtml = sec.points.map(pt => `<li>${pt}</li>`).join('');
+                html += `
+                    <div class="article-section-block">
+                        <h4>${sec.heading}</h4>
+                        <p>${sec.body}</p>
+                        <div class="exam-key-box">
+                            <strong><i class="fa-solid fa-star"></i> Exam Key Points:</strong>
+                            <ul>${pointsHtml}</ul>
+                        </div>
+                    </div>
+                `;
+            });
+
+            document.getElementById('articleReaderBody').innerHTML = html;
+            document.getElementById('topicListWindow').classList.remove('open');
+            document.getElementById('articleReaderWindow').classList.add('open');
+        }
+
+        function closeWindow(winId) {
+            document.getElementById(winId).classList.remove('open');
+        }
+
+        function closeOnOutside(event, winId) {
+            if (event.target.id === winId) {
+                closeWindow(winId);
+            }
+        }
+
+        // ==========================================================
+        // LIVE SEARCH & FILTER
+        // ==========================================================
         function searchPortal() {
             let query = document.getElementById('globalSearch').value.toLowerCase();
             let items = document.querySelectorAll('.searchable');
@@ -1255,7 +1794,6 @@
             });
         }
 
-        // 2. Category Filter Function
         function filterByCategory(category, element) {
             document.querySelectorAll('.cat-pill').forEach(pill => pill.classList.remove('active'));
             if(element) element.classList.add('active');
@@ -1271,7 +1809,9 @@
             });
         }
 
-        // 3. Working Interactive Quiz Data
+        // ==========================================================
+        // INTERACTIVE QUIZ
+        // ==========================================================
         const quizData = [
             {
                 q: "Q1. भारतीय संविधान के किस अनुच्छेद में 'धन विधेयक' (Money Bill) की परिभाषा दी गई है?",
@@ -1279,9 +1819,9 @@
                 answer: 1
             },
             {
-                q: "Q2. रेलवे बोर्ड की पहली महिला अध्यक्ष और CEO कौन बनी थीं?",
-                options: ["जया वर्मा सिन्हा", "सोमा मंडल", "माधबी पुरी बुच", "रेखा शर्मा"],
-                answer: 0
+                q: "Q2. 10वां SAFF Championship 2026 खिताब भारत ने किस देश को हराकर जीता?",
+                options: ["बांग्लादेश", "नेपाल", "पाकिस्तान", "मालदीव"],
+                answer: 2
             },
             {
                 q: "Q3. भारत में मौद्रिक नीति (Monetary Policy) कौन जारी करता है?",
@@ -1289,9 +1829,9 @@
                 answer: 2
             },
             {
-                q: "Q4. सिंधु घाटी सभ्यता का प्रसिद्ध बंदरगाह स्थल 'लोथल' किस राज्य में स्थित है?",
-                options: ["राजस्थान", "हरियाणा", "गुजरात", "पंजाब"],
-                answer: 2
+                q: "Q4. भारतीय रेलवे को 2026 में किस योजना के तहत उत्कृष्टता पुरस्कार मिला?",
+                options: ["PM Surya Ghar Yojana", "PM Kusum Yojana", "Ujala Yojana", "Make in India"],
+                answer: 0
             }
         ];
 
@@ -1339,7 +1879,6 @@
             loadQuiz();
         }
 
-        // Start Quiz on Load
         loadQuiz();
     </script>
 </body>
